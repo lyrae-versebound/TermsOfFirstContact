@@ -9,7 +9,7 @@ Use the [decisions](DECISIONS.md) for direction, the released page for what read
 - Other firms declined. A brilliant young lawyer volunteered because he loves Earth. His partner goes for him. Both take their work seriously.
 - Both Greys use thought-controlled Morphic Field Manipulators. Anthropologists can blend in completely. The partners choose a [visibly alien cosplay](CAST.md#playing-the-pair). He notices the exact era she chose and misses the romantic invitation.
 - The [judge’s species](CAST.md#a-species-of-lawyers-and-judges) had a natural aptitude for intergalactic law. It evolves unusually fast and has spent tens of thousands of years evolving as lawyers and judges. Newly hatched larvae are attorneys. Every individual eventually enters the final life stage as a judge.
-- Our judge last appeared in court in person as a larval attorney prosecuting playground disputes. Once he became a judge, he chose to preside remotely at every hearing. Very late in Earth’s case, he breaks that habit for the first time. He is close to retirement. This could be his final case.
+- Our judge prosecuted playground disputes as a newly hatched larva. He went on to argue much bigger cases during his long larval stage. Once he became a judge, he chose to preside remotely at every hearing. Very late in Earth’s case, he breaks that habit for the first time. He is close to retirement. This could be his final case.
 - Michael “Mickey” DeVino has just retired from politics as governor of Ohio. He earns provisional admission, then becomes the first human to pass the intergalactic bar. His party stays unmentioned. He and the judge become best friends after the case.
 
 ## Known to the writers

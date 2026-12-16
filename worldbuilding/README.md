@@ -49,7 +49,9 @@ For a newly contacted civilization, try a provision allowing local counsel. The 
 
 Their exceptional aptitude for intergalactic law predates their long professional history. **The species evolves unusually fast.** Tens of thousands of years of practice as lawyers and judges have shaped its evolution. The original reason for that aptitude is open.
 
-**An individual hatches as a larval attorney and ultimately becomes a judge.** The judiciary is the final stage of every individual’s life cycle. Becoming a judge gave [our presiding justice](../notes/CAST.md#a-species-of-lawyers-and-judges) the option to work remotely. He’s taken it every time. The rights hearing on Earth brings him back into a courtroom for the first time since he prosecuted playground disputes as a larva.
+**The larval stage lasts long enough for a full legal career.** [Our presiding justice](../notes/CAST.md#a-species-of-lawyers-and-judges) prosecuted playground disputes as a new hatchling. He was still a larva when he went on to argue much bigger cases in court.
+
+Every member of the species becomes a judge in the final stage of life. That gave him the option to work remotely. He took it for every hearing until the rights argument on Earth.
 
 ## What the settlement would buy
 

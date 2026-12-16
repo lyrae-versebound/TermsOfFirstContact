@@ -96,13 +96,13 @@ His species was already unusually well suited to intergalactic law, for reasons 
 
 Within **one lifetime**, the legal roles follow the individual’s development.
 
-| Life stage | What it means |
+| Point in his life | What it means |
 |---|---|
-| Newly hatched larva | Already an **attorney**. Our judge was prosecuting playground disagreements at that age. |
-| Between hatching and the bench | We haven’t named any intervening stages or assigned them jobs. |
+| Newly hatched larva | Already an **attorney**. His first cases were playground disputes. |
+| Later in the same long larval stage | He took on bigger and more complex cases as he gained experience. By his last appearance in court as a larva, he was a seasoned attorney. |
 | Final life stage | **Every member of the species becomes a judge.** Reaching the bench is a biological milestone. Retirement can follow. |
 
-The last time he **set foot in a courtroom**, he was a larval attorney prosecuting playground disputes. Becoming a judge gave him the option to preside remotely. He took it. He’s conducted every hearing that way ever since.
+Becoming a judge gave him the option to preside remotely. He took it. By the time Earth gets served, he hasn’t set foot in a courtroom since his days arguing cases as an attorney.
 
 ### In court, more or less
 
