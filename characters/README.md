@@ -9,6 +9,12 @@ Use these two sheets together for the lawyers’ first appearance. Each shows a 
 | [![Mulder in a navy suit, adjusting his patterned tie as he carries a briefcase down the ramp.](../art/characters/alien-mulder-50-50.png)](../art/characters/alien-mulder-50-50.png) | [![Scully in a dark pantsuit, head tilted and arms folded at the foot of the ramp.](../art/characters/alien-scully-50-50.png)](../art/characters/alien-scully-50-50.png) |
 | Swept chestnut hair, defined nose, cheek mole, crooked half-smile. Pale blue shirt, burgundy tie, worn leather briefcase. | Side-parted copper bob, arched brow, sculpted cheekbones, muted red lips. Ivory blouse, small gold studs and a fine cross necklace. |
 
+## Approved close-up
+
+[![Scully and Mulder looking off to the left, both in their 50/50 forms.](../art/characters/alien-mulder-and-scully-close-up.png)](../art/characters/alien-mulder-and-scully-close-up.png)
+
+Use this portrait for their relative placement and expressions in close-up. Keep Mulder’s mole on his anatomical right cheek. It is barely visible from this angle.
+
 ## Drawing the pair
 
 Keep the silver-grey skin, slightly enlarged skulls, slender necks and glossy black eyes without visible whites. Let the eyelids, brows and angle of the head carry the expression. Both wear a small gold scales-of-justice pin.

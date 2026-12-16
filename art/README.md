@@ -11,6 +11,10 @@
 
 [Compare the approved pair](../characters/README.md) · [Alien Mulder](characters/alien-mulder-50-50.png) · [Alien Scully](characters/alien-scully-50-50.png)
 
+## Approved portrait
+
+[Alien Mulder and Alien Scully · Close-up](characters/alien-mulder-and-scully-close-up.png) shows both lawyers in their default cosplay, with Scully on the left and Mulder in the foreground on the right.
+
 ## Visual direction
 
 The 1024 × 1536 prologue is a 2:3 portrait page. Ink rules and warm paper gutters keep the panels distinct. Warm light against a cold dusk establishes the lab. Violet, gold and deep blue carry the final cut to the register. Preserve that distinction when returning to either location.
@@ -26,3 +30,4 @@ The prologue uses AI-generated illustration developed with Tekno. Use the approv
 - Reading PDF `ca4b0ad36e1c470e4f7298573ed6267418786ea4a08e6ab635b9c0c0a972c05d`
 - Alien Mulder 50/50 PNG `37d02ac2868e665763a0afe364e3753a5300344cbe8b7edcfb3a0ecfcfb082bf`
 - Alien Scully 50/50 PNG `cf5d31c46a4256ee3e04e729cc6a236495b48859cc960f9e0990dc2007305e4e`
+- Approved close-up PNG `5ca773474aa2e1ace8602ebd66019ccb2cab4088c9349253f4115149f51829f8`
