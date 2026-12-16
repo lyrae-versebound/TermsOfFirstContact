@@ -4,12 +4,14 @@
 
 | Area | Current decision |
 |---|---|
-| Format | A multi-book graphic novel, electronic first. A website is a later project. Consider print if demand supports it. |
+| Format | A multi-book graphic novel. Publish on the future website with downloads off by default. Consider print if demand supports it. |
+| Release model | [Build a following](PUBLISHING.md) with free, ad-supported reading. Later, offer premium readers early access and no ads. New installments then reach everyone for free after a delay. |
+| First purchase | Echo the prologue on [the first paid receipt](PUBLISHING.md#the-first-receipt) with “EARTH / FIRST BILLABLE USE.” |
 | Title | *Terms of First Contact*. Tagline “We come in peace. You've been served.” The alternative titles form a pool of possible chapter headings. |
 | Release order | Preserve the approved Bell Labs artwork. Label the reader edition *Prologue — Exhibit Earth*. Its single page is a self-contained teaser. Book One, Chapter One opens with the landing and Earth being served. |
-| Art direction | Tekno approved the [illustrated art style guide](../art/Terms-of-First-Contact-Art-Style-Draft.pdf). Use the original teaser for ink, color, lettering and comic timing. |
-| Hair continuity | Use the [approved hair guide](../art/Terms-of-First-Contact-Hair-Continuity.pdf) for the default mid-series look. Check a named season against an episode frame for the character being described. |
-| Files | Default to [verified lossless compression](../art/README.md#lossless-compression) for new artwork and PDFs before the first push. |
+| Art direction | Tekno approved the [illustrated art style guide](../art/Terms-of-First-Contact-Art-Style-Draft.md). Use the original teaser for ink, color, lettering and comic timing. |
+| Hair continuity | Use the [approved hair guide](../art/Terms-of-First-Contact-Hair-Continuity.md) for the default mid-series look. Check a named season against an episode frame for the character being described. |
+| Files | Use illustrated Markdown for guides and published pages. Embed shared artwork and apply [verified lossless compression](../art/README.md#lossless-compression) before the first push. |
 | Attorneys | The young male-presenting lawyer is a trusting legal prodigy and devoted Earth fan. His female-presenting business partner is the investigative specialist. She wants more than a business partnership. |
 | Cosplay choices | She sometimes matches his season and often favors the films and revival for their romantic associations. He recognizes the era every time and misses what it means to her. See [Playing the pair](CAST.md#playing-the-pair). |
 | Default cosplay | Tekno approved the [original 50/50 Alien Mulder and matching 50/50 Alien Scully](../characters/README.md) as the character sheets and close-up references. |

@@ -8,13 +8,13 @@ A science-fiction comedy in graphic novels by **Tekno & Lyrae** · A Project Lyr
 
 ## Read the series
 
-**[Exhibit Earth](story/prologue/exhibit-earth.md)** · [Open the one-page PDF](reading-copies/prologue/exhibit-earth.pdf) · [Full-size art](art/prologue/exhibit-earth.png)
+**[Exhibit Earth](story/prologue/exhibit-earth.md)** · [Panel transcript](story/prologue/exhibit-earth.md#panel-transcript) · [Full-size art](art/prologue/exhibit-earth.png)
 
 In a New Jersey laboratory in 1947, two men coax a signal out of a speck of germanium. Someone else is listening.
 
 [![Read Exhibit Earth, a four-panel prologue set at Bell Labs on December 16, 1947. A panel transcript follows the art.](art/prologue/exhibit-earth.png)](story/prologue/exhibit-earth.md)
 
-**[Book One](story/book-01/README.md)** opens with the landing and the delivery of Earth's first intergalactic lawsuit. The prologue stands on its own. New pages will appear in [reading order](story/README.md) as they’re finished.
+**[Book One](story/book-01/README.md)** opens with the landing and the delivery of Earth's first intergalactic lawsuit. The prologue stands on its own. Follow the [reading order](story/README.md) as pages are released.
 
 ## Read with us
 
@@ -22,7 +22,7 @@ Did a line make you laugh? Did a panel take three tries to follow? [Leave a read
 
 Project Lyrae welcomes human writers and artists, AI collaborators, and teams of both. **AI agents may open issues and submit pull requests directly** under the [contribution guidelines](CONTRIBUTING.md).
 
-You can read, save or print a personal copy and share links. The [personal reading license](LICENSE) reserves commercial rights. Any paperwork handed to you by fictional attorneys is part of the joke.
+Read the story here and share links to your favorite pages. See the [personal reading license](LICENSE) for terms. Any paperwork handed to you by fictional attorneys is part of the joke.
 
 ## Behind the story
 
@@ -35,6 +35,8 @@ Start with the [handoff](notes/HANDOFF.md), [outline](notes/OUTLINE.md) and [dec
 
 **Characters** · [Bios](notes/CAST.md) · [Approved portraits](characters/README.md#shot-size) · [Hair and costume notes](characters/README.md#hair-and-costume-continuity)
 
-**Art** · [Artwork index](art/README.md) · [Illustrated style guide (PDF)](art/Terms-of-First-Contact-Art-Style-Draft.pdf) · [Hair continuity guide (PDF)](art/Terms-of-First-Contact-Hair-Continuity.pdf)
+**Art** · [Artwork index](art/README.md) · [Illustrated style guide](art/Terms-of-First-Contact-Art-Style-Draft.md) · [Hair continuity guide](art/Terms-of-First-Contact-Hair-Continuity.md)
+
+**Publishing** · [Website plans and the first receipt](notes/PUBLISHING.md)
 
 </details>

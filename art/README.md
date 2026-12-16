@@ -1,17 +1,16 @@
 # Artwork and editions
 
-**[Illustrated art style guide (PDF)](Terms-of-First-Contact-Art-Style-Draft.pdf)** · **[Hair continuity guide (PDF)](Terms-of-First-Contact-Hair-Continuity.pdf)** · [Character references](../characters/README.md)
+**[Illustrated art style guide](Terms-of-First-Contact-Art-Style-Draft.md)** · **[Hair continuity guide](Terms-of-First-Contact-Hair-Continuity.md)** · [Character references](../characters/README.md)
 
-Use the original *Exhibit Earth* teaser for the page treatment and the approved portraits for the lawyers’ likenesses. The three-page guide covers ink and color, drawing the pair at panel size, and timing a visual joke. It retains the “Review Draft 01” heading of the version Tekno approved.
+Use the original *Exhibit Earth* teaser for the page treatment and the approved portraits for the lawyers’ likenesses. The illustrated guide covers ink and color, drawing the pair at panel size, and timing a visual joke.
 
-The one-page hair guide pairs the reference photo with the stone wall portrait. It also links to a Season 4 still for checking the [earlier opening draft](../notes/opening-draft.md). The approved page retains its original “Private Visual Reference” footer. This repository copy is public.
+The hair guide pairs the reference photo with the stone wall portrait. It also links to a Season 4 still for checking the [earlier opening draft](../notes/opening-draft.md).
 
 | File | Use |
 |---|---|
 | [Original approved page](archive/exhibit-earth-original.png) | Preserved exactly as selected, including “Chapter One.” This is the archival copy. |
 | [Standalone prologue](prologue/exhibit-earth.png) | Reader art. The revised heading is “Prologue.” A generative lettering pass also introduced small drawing and texture variations. |
-| [Reading copy](../reading-copies/prologue/exhibit-earth.pdf) | Single-page PDF with an invisible text layer for searching. |
-| [Panel transcript](../story/prologue/exhibit-earth.md) | Text alternative, reading order, dialogue and sound effects. |
+| [Illustrated reading copy](../story/prologue/exhibit-earth.md) | The full page with a searchable [panel transcript](../story/prologue/exhibit-earth.md#panel-transcript), dialogue and sound effects. |
 
 ## Official character sheets
 
@@ -35,21 +34,20 @@ The prologue uses AI-generated illustration developed with Tekno. Use the approv
 
 ## Lossless compression
 
-Optimize new images and PDFs before their first commit. Work on a copy and keep the smaller version when it passes these checks.
+Write the page or guide in Markdown and embed the artwork by relative path. Optimize new images before their first commit. Work on a copy and keep the smaller version when it passes these checks.
 
 - For images, compare dimensions, decoded pixels, transparency and color profiles. Preserve credits and rights metadata.
-- For PDFs, compare the artwork at native resolution, page sizes, text, links and bookmarks. Render both copies at the same size and inspect the pages. Keep the text searchable.
+- Check that each image displays in the rendered Markdown. Include descriptive alt text and keep dialogue and captions searchable.
 - If the original is smaller or a check fails, keep the original. Commit one verified copy and link to it from the other guides. Record the SHA-256 of the file that goes into Git.
 
 Keep archived originals intact. Skip compression-only updates to files already in Git history. Each revision can add another large file to every clone.
 
 ## SHA-256
 
-- Art style guide PDF `27229c0c14ae108a7444da52c7b4e4b000b44a8c656d84f4c54158b5c0479217`
-- Hair continuity PDF `ccff53fcb6e078627f30a2840350605894172aeea629b85b01308ab6be7c8365`
 - Original PNG `f6809816879b05a18c78eabead79ff6ecd18b845098542e4ad68468b6e3a7628`
 - Prologue PNG `9d259bde26c1ad676ac1448af2ced79360561d76809675b6d4bdfde4ea8bac05`
-- Reading PDF `ca4b0ad36e1c470e4f7298573ed6267418786ea4a08e6ab635b9c0c0a972c05d`
+- [Teaser palette](references/exhibit-earth-palette.svg) `cc2b25d9e1c6d2d73c05c58dedb2b530b448af36e0e258ec7a3d225568852f1d`
+- [Hair reference photo](references/stone-wall-hair.webp) `4f134d5265de1207217d02cec86b0c59767f697312eea382b3e1687ab5b8db51`
 - Alien Mulder 50/50 PNG `37d02ac2868e665763a0afe364e3753a5300344cbe8b7edcfb3a0ecfcfb082bf`
 - Alien Scully 50/50 PNG `cf5d31c46a4256ee3e04e729cc6a236495b48859cc960f9e0990dc2007305e4e`
 - Approved close-up PNG `5ca773474aa2e1ace8602ebd66019ccb2cab4088c9349253f4115149f51829f8`

@@ -2,4 +2,4 @@
 *.yml text eol=lf
 LICENSE text eol=lf
 *.png binary
-*.pdf binary
+*.webp binary

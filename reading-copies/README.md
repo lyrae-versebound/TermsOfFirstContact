@@ -1,7 +1,9 @@
-# Digital reading copies
+# Reading copies
 
-| Edition | PDF | Accessible text |
+Each illustrated page includes a searchable transcript with the dialogue, captions, sound effects and panel descriptions.
+
+| Edition | Read | Skip to the text |
 |---|---|---|
-| Prologue · Exhibit Earth | [One page](prologue/exhibit-earth.pdf) | [Panel transcript](../story/prologue/exhibit-earth.md#panel-transcript) |
+| Standalone prologue | [Exhibit Earth](../story/prologue/exhibit-earth.md) | [Panel transcript](../story/prologue/exhibit-earth.md#panel-transcript) |
 
-The PDF follows the published artwork. The transcript includes visual descriptions. [Reading order](../story/README.md) tracks book releases separately.
+[Reading order](../story/README.md) · [Series home](../README.md)

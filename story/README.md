@@ -2,7 +2,7 @@
 
 ## Standalone prologue
 
-[**Exhibit Earth**](prologue/exhibit-earth.md) · [PDF](../reading-copies/prologue/exhibit-earth.pdf) · One page
+[**Exhibit Earth**](prologue/exhibit-earth.md) · [Panel transcript](prologue/exhibit-earth.md#panel-transcript) · One page
 
 Murray Hill, New Jersey. December 16, 1947.
 

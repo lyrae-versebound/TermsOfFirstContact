@@ -2,7 +2,7 @@
 
 *Standalone prologue · December 16, 2026 · One page*
 
-[Full-size art](../../art/prologue/exhibit-earth.png) · [PDF](../../reading-copies/prologue/exhibit-earth.pdf) · [Skip to the panel transcript](#panel-transcript)
+[Full-size art](../../art/prologue/exhibit-earth.png) · [Skip to the panel transcript](#panel-transcript)
 
 ![Exhibit Earth. The moment a laboratory experiment succeeds in New Jersey, a distant cash register prints a receipt.](../../art/prologue/exhibit-earth.png)
 

@@ -16,4 +16,4 @@ assignees: ""
 
 **My question or suggested correction**
 
-<!-- If the PNG, transcript and PDF differ, say which one you read. For a historical correction, a source link helps. -->
+<!-- If the illustrated page and transcript differ, say which one you read. For a historical correction, a source link helps. -->

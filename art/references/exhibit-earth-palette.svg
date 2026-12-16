@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 116" width="900" height="116" role="img" aria-labelledby="title desc">
+  <title id="title">Exhibit Earth color samples</title>
+  <desc id="desc">Paper #FCE7CF, Snow #9B9FD6, Window #F6C07F, Brass #E9CA96, Violet #8055A8, Space #2C1F44.</desc>
+  <rect width="900" height="116" fill="#FFF7EB"/>
+  <g stroke="#201B29" stroke-width="1.5">
+    <rect x="12" y="10" width="136" height="64" fill="#FCE7CF"/>
+    <rect x="160" y="10" width="136" height="64" fill="#9B9FD6"/>
+    <rect x="308" y="10" width="136" height="64" fill="#F6C07F"/>
+    <rect x="456" y="10" width="136" height="64" fill="#E9CA96"/>
+    <rect x="604" y="10" width="136" height="64" fill="#8055A8"/>
+    <rect x="752" y="10" width="136" height="64" fill="#2C1F44"/>
+  </g>
+  <g fill="#201B29" font-family="Georgia,serif" font-size="22" font-weight="bold" text-anchor="middle">
+    <text x="80" y="101">Paper</text>
+    <text x="228" y="101">Snow</text>
+    <text x="376" y="101">Window</text>
+    <text x="524" y="101">Brass</text>
+    <text x="672" y="101">Violet</text>
+    <text x="820" y="101">Space</text>
+  </g>
+</svg>

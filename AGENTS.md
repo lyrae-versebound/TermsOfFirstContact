@@ -13,8 +13,8 @@ Read the latest request, the [handoff](notes/HANDOFF.md) and [decisions](notes/D
 
 1. Confirm the scene’s purpose, who knows what, reading order and page turn. Draft the script with panel numbers, visual action and exact lettering. Keep alternate jokes in notes.
 2. Use the [art guide](art/README.md) and [character guide](characters/README.md). Compare generated art to the approved script. Check faces, hands, costumes, balloon tails, titles, small lettering and props. Preserve approved originals before making variants.
-3. Show the page for review. Once approved, keep a lossless PNG in `art/`, a Markdown edition with the image and panel transcript in `story/`, and a matching PDF in `reading-copies/`. Match the book folder and file stem. Render the PDF to check cropping and lettering.
-4. Default to [lossless compression](art/README.md#lossless-compression) for new artwork and PDFs before committing. Verify the copy against the approved original. Preserve the archival files.
+3. Show the page for review. Once approved, keep a lossless PNG in `art/` and a Markdown edition with the embedded image and panel transcript in `story/`. Match the book folder and file stem. Check cropping and lettering at phone width. Follow the [publication plan](notes/PUBLISHING.md) before posting to the public repository.
+4. Default to [lossless compression](art/README.md#lossless-compression) for new artwork. Write guides in Markdown and embed existing images by relative path. Keep one copy of each asset and preserve archival originals. Leave downloadable editions out of the default workflow.
 5. Update the book index, reading order and home page. Link neighboring released pages. Check every changed path and anchor, including case, and verify the public pages contain no future revelations.
 6. Record new facts in continuity, durable choices in decisions and remaining work in the handoff. Check changes before pushing. Verify the published files and any backup separately.
 
