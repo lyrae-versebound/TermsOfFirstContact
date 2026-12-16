@@ -6,9 +6,9 @@
 
 ## Start here
 
-Open at UN headquarters in New York City. Let the prepared landing area tell us the visitors were expected. The [Secretary-General](CAST.md#the-un-secretary-general) receives the papers and later recruits DeVino. Save the [earlier two-page script](opening-draft.md) for later.
+Read the [full page-one script](book-01-page-01.md) first. Open at UN headquarters in New York City. Let the prepared landing area tell us the visitors were expected. The [Secretary-General](CAST.md#the-un-secretary-general) receives the papers and later recruits DeVino. Save the [earlier two-page script](opening-draft.md) for later.
 
-The [current one-page outline](OUTLINE.md#page-one) splits the reveal into two smaller panels, 4A and 4B. Keep panel 5 for the handshake and service, with the robot wheeling stacks of paper and labeled cardboard file boxes covered in Post-its down the ramp. Pick up with [question 3, the four balloons in panel 5](QUESTIONS.md#before-the-first-numbered-page), then discuss the ship.
+The welcome breaks off in panel 3. Hold the silent reaction in 4A. Reveal the Greys in 4B. Keep the original four balloons in panel 5, about 40% of the page, with the handshake in front and the robot struggling down the ramp behind Mulder. Pick up with [question 4, the spacecraft](QUESTIONS.md#before-the-first-numbered-page). The company car is a suggestion.
 
 Collaborate with Tekno on the scene and layout before generating new artwork. Start with the [approved art style guide](../art/Terms-of-First-Contact-Art-Style-Draft.md) and the [partners’ bios](CAST.md). Pick [each lawyer’s cosplay era](../characters/README.md#hair-and-costume-continuity) before drawing the reveal. Check both looks against the [hair continuity guide](../art/Terms-of-First-Contact-Hair-Continuity.md).
 

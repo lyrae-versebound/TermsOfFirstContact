@@ -50,7 +50,7 @@ These are Lyrae’s descriptions of the story from the original discussion. No c
 
 **Current [one-page cold open](OUTLINE.md#page-one).** Start with the landing and the excitement of first contact. Think interrupted broadcasts, world leaders, scientists close to tears. Split the shock and the reveal of the two Greys across two smaller panels, 4A and 4B. In panel 5 he shakes the representative’s hand and Earth gets served. Behind him, a robot struggles down the ramp with an alien wheelbarrow full of paper stacks and cardboard file boxes, complete with Post-its and labels. [See the handshake first, the paper a beat later.](../art/Terms-of-First-Contact-Art-Style-Draft.md#a-test-for-the-landing) Save the longer buildup for later.
 
-**Original exchange.** He has waited his whole life to say the first line. The [fictional UN Secretary-General](CAST.md#the-un-secretary-general) receives the papers, as in the [original pitch](../origins/Founding-Conversation.md#the-lawsuit-itself). How many words fit is still open.
+**Original exchange.** He has waited his whole life to say the first line. The [fictional UN Secretary-General](CAST.md#the-un-secretary-general) receives the papers, as in the [original pitch](../origins/Founding-Conversation.md#the-lawsuit-itself). The [current script](book-01-page-01.md#panel-script) puts the greeting in 4B and keeps all four balloons in 5. The [shorter question](book-01-page-01.md#saved-for-later) is an unused alternative.
 
 > **Mulder** · Greetings! We come in peace.
 >

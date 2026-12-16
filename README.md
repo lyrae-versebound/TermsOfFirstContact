@@ -33,7 +33,7 @@ Read the story here and share links to your favorite pages. See the [personal re
 
 Start with the [handoff](notes/HANDOFF.md), [outline](notes/OUTLINE.md) and [decisions](notes/DECISIONS.md). The [founding conversation](origins/Founding-Conversation.md) includes discarded ideas as well as early discoveries. See [AGENTS.md](AGENTS.md) for the editorial workflow.
 
-**Story** · [Saved scenes and dialogue](notes/SCENES.md) · [Case file](worldbuilding/README.md) · [Canon](notes/CANON.md) · [Continuity](notes/CONTINUITY.md) · [Open questions](notes/QUESTIONS.md)
+**Story** · [Book One, page one script](notes/book-01-page-01.md) · [Saved scenes and dialogue](notes/SCENES.md) · [Case file](worldbuilding/README.md) · [Canon](notes/CANON.md) · [Continuity](notes/CONTINUITY.md) · [Open questions](notes/QUESTIONS.md)
 
 **Characters** · [Bios](notes/CAST.md) · [Approved portraits](characters/README.md#shot-size) · [Hair and costume notes](characters/README.md#hair-and-costume-continuity)
 

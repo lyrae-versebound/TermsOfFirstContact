@@ -14,7 +14,7 @@ Play the [landing and service](SCENES.md#service-on-earth) like a television col
 
 ### Page one
 
-*Working outline · Six panels on one page.* Tekno split the original panel 4 into two smaller panels. Keep the labels **4A and 4B** while we discuss the layout so **5** still means the handshake. The split is settled. The framing of the two shots and the lettering are open.
+**[Full page script, performance notes and lettering](book-01-page-01.md)** · Six panels on one page. Tekno split the original panel 4 into two smaller panels. Keep the labels **4A and 4B** so **5** still means the handshake.
 
 **1 · The landing.** Large, cinematic, full width. The spacecraft touches down at United Nations headquarters in New York City. International flags whip violently in the displaced air. Hundreds of reporters, dignitaries, scientists and spectators crowd behind the barriers. The press pens are in place. A ceremonial red carpet ends exactly where the ramp will touch down. Something humanity has dreamed about for centuries is finally happening. No dialogue.
 
@@ -24,14 +24,14 @@ Play the [landing and service](SCENES.md#service-on-earth) like a television col
 
 > **Secretary-General** · On behalf of the people of Earth, I would like to welcome you to—
 
-**4A and 4B · The reveal.** One possible cut for the two smaller panels follows.
+**4A and 4B · The reveal.** Let us see the reaction before we see the lawyers.
 
 - **4A.** Stay on the Secretary-General. He’s stopped speaking. Everyone is staring. Let the silence hang for one small panel.
 - **4B.** Show what they see. Two unmistakable Greys step out in impeccable suits, instantly recognizable as Mulder and Scully. For a full-length reveal use the [60% human / 40% Grey reference](../characters/README.md#shot-size). Mulder is practically bursting with excitement. He’s waited his entire life to deliver this line. Scully glances affectionately at him. She knows how much it means to him.
 
 > **Alien Mulder** · Greetings! We come in peace.
 
-**5 · The handshake.** Largest panel on the page. Mulder enthusiastically shakes the Secretary-General’s hand. Try the full exchange before cutting any of it.
+**5 · The handshake.** The largest panel takes approximately 40% of the page. Mulder enthusiastically shakes the Secretary-General’s hand. Keep the full exchange, four balloons and 21 words.
 
 > **Alien Mulder** · Are you authorized to accept service on behalf of the inhabitants of this planet?
 >
@@ -47,7 +47,7 @@ The first load is only the index to the summary of the introduction. The box lab
 
 **Proposed page turn.** Title and credits. *Terms of First Contact* · “We come in peace. You've been served.”
 
-Keep the [earlier two-page script](opening-draft.md) for later. The [balloon space and spacecraft](QUESTIONS.md#before-the-first-numbered-page) are still up for discussion.
+Keep the [earlier two-page script](opening-draft.md) for later. Discuss [the spacecraft](QUESTIONS.md#before-the-first-numbered-page) next. Check the [lettering at phone size](book-01-page-01.md#reading-the-last-panel) once the page is drawn.
 
 The rest of the case can unfold in stages. Only the opening is assigned to Book One so far.
 

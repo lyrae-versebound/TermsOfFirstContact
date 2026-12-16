@@ -1,0 +1,186 @@
+# Terms of First Contact · Book One · Page One
+
+*Chapter One · Cold open · Tekno & Lyrae · December 16, 2026*
+
+**Working script for the writers, artist and letterer.** One page, six panels, six speech balloons. The dialogue and the order of the reveals are agreed. The spacecraft design and the finished artwork are still open.
+
+[Panel script](#panel-script) · [Page turn](#page-turn) · [What to catch on a second reading](#what-to-catch-on-a-second-reading) · [Art and lettering](#art-and-lettering) · [Saved for later](#saved-for-later)
+
+> Humanity discovers it isn't alone in the universe.
+>
+> Approximately seven minutes later, humanity discovers it's being sued.
+
+That’s the [pitch](SCENES.md#seven-minutes). Leave the clock off the page. [Exhibit Earth](../story/prologue/exhibit-earth.md) stands on its own as the prologue. A reader who starts here should get to experience first contact with everyone standing behind the barriers.
+
+## Panel script
+
+Keep Tekno’s numbering. The original fourth panel splits into **4A** and **4B**. The handshake is still **5**. Only the words after the speaker names go in the balloons.
+
+### 1 · The landing
+
+*Large, cinematic, full width. No dialogue.*
+
+United Nations headquarters, New York City. The spacecraft touches down.
+
+The displaced air snaps a whole row of international flags horizontal. Hundreds of people have gathered around the designated landing area. Dignitaries in position. Scientists and spectators behind barriers. Television cameras trained on the ship from a packed press enclosure.
+
+A ceremonial red carpet runs out toward the spacecraft and ends at a very particular patch of ground. In panel 3 the foot of the ramp will come down precisely there.
+
+Something humanity has dreamed about for centuries is finally happening. Give the ship and the crowd the full grandeur of that moment. Stay outside the ship.
+
+### 2 · Humanity
+
+*Among the people behind the barriers. No dialogue.*
+
+Tears are streaming down a scientist’s face. An excited television reporter is doing everything possible to maintain professional composure. Phones go up all around them.
+
+In the press enclosure, a reporter holds his notes in his teeth so he can steady his camera with both hands.
+
+Everyone wants a record of the next few seconds.
+
+### 3 · The anticipation
+
+*The ramp descends. Brilliant light spills through the opening.*
+
+The [Secretary-General](CAST.md#the-un-secretary-general) steps forward. He’s an accomplished diplomat, dignified and visibly moved. He’s about to become the first human to welcome representatives of an extraterrestrial civilization on behalf of Earth.
+
+He discreetly wipes his sweaty palm against his trousers in preparation for the historic handshake. Keep that hand in view.
+
+> **Secretary-General** · On behalf of the people of Earth, I would like to welcome you to—
+
+End the balloon on the dash. Hold the visitors out of sight.
+
+### 4A · The reaction
+
+*First of the two smaller panels. Complete silence.*
+
+Stay on the Secretary-General. His mouth is still forming the last “to” of his welcome.
+
+Behind him, everyone is staring.
+
+Give that look a panel of its own. No caption, sound effect, ellipsis balloon or glimpse of what they’re looking at.
+
+### 4B · The reveal
+
+*Second small panel. Now show what they see.*
+
+Two unmistakable Greys step out in impeccable suits. They look exactly like two aliens who have gone to extraordinary lengths to dress as Fox Mulder and Dana Scully.
+
+Alien Mulder is practically bursting with excitement. He’s spent years studying this planet, watching its television, learning its customs and rehearsing his first words to humanity. He’s finally standing here. He gets to say it.
+
+> **Alien Mulder** · Greetings! We come in peace.
+
+For one beat, Scully is looking at **him**. There’s an entire planet in front of her, and she wants to see his face when he says that line. Let the affection show in the glance. He misses it completely.
+
+Keep the robot and its cargo out of the shot.
+
+### 5 · The handshake
+
+*The largest panel, full width, approximately 40% of the page. Four balloons, 21 words.*
+
+Mulder enthusiastically shakes the hand the Secretary-General so carefully dried in panel 3. The cameras have their historic photograph.
+
+> **Alien Mulder** · Are you authorized to accept service on behalf of the inhabitants of this planet?
+>
+> **Secretary-General** · I… suppose so?
+>
+> **Alien Mulder** · WONDERFUL!
+>
+> **Alien Scully** · You've been served.
+
+**The faces.** Mulder’s delight is completely genuine. He’s just shaken hands with an actual human being, and the gentleman appears to be able to help him with a pressing professional matter. Give the Secretary-General the beginnings of a relieved smile. For a fraction of a second he might think the encounter is going exceptionally well.
+
+Scully delivers the last line with the professional matter-of-factness of someone confirming a dental appointment.
+
+**Behind Mulder.** A small robot is struggling to maneuver the alien equivalent of an enormous wheelbarrow down the ramp. Leave enough of the ramp clear to see what it’s carrying.
+
+Stacks of actual paper. Cardboard file boxes, the kind Earth lawyers bring to court. Labels on the ends of the boxes. Post-it notes sticking out of the stacks. Amid all that extraordinary technology, somebody has been very busy with ordinary office supplies.
+
+Let the reader see the handshake first and discover the robot a beat later. The paperwork is there in the background of humanity’s first official photograph with extraterrestrials.
+
+**End the page here.** No reaction panel after Scully. No close-up of the box label. Let the reader go back and look.
+
+## Page turn
+
+The proposed turn goes straight to the title and credits, like the end of a television teaser.
+
+**TERMS OF FIRST CONTACT**\
+*We come in peace. You've been served.*\
+**Tekno & Lyrae** · A Project Lyrae story
+
+## What to catch on a second reading
+
+### The red carpet
+
+The visitors gave advance notice. The designated landing area, assembled dignitaries, press pens, cameras and exact meeting of ramp and carpet do all the explaining. Leave the message, its timing and the arrangements off the page. The hosts have prepared a magnificent welcome. They have no idea what the visitors do for a living.
+
+Mulder picked the UN for a reason. Where else could he find representatives of so many nations gathered in the very country where the alleged infringement began? He’s probably quite pleased with his choice.
+
+### Seven words
+
+“On behalf of the people of Earth…”
+
+Representatives of dozens of nations have painstakingly reviewed and approved the Secretary-General’s opening statement. Every human listening hears a historic diplomatic greeting. Mulder hears the first seven words and internally celebrates.
+
+**He’s found his guy.**
+
+On a second reading, the Secretary-General practically volunteers before he even sees the lawyers. Mulder still asks the formal question. The Secretary-General’s hesitant answer is on camera, along with the handshake.
+
+Those seven words will occupy attorneys for years. For the first several chapters the Secretary-General can quite reasonably insist he was authorized to **welcome extraterrestrials on behalf of humanity**. Whether he could **accept service** on behalf of the entire planet is a separate, disputed question. Leave the court to decide it.
+
+He stays with the story. He helps organize Earth’s defense and personally recruits [Michael “Mickey” DeVino](CAST.md#michael-mickey-devino), the former governor of Ohio who had *just* retired.
+
+### Two people who have rehearsed this moment
+
+The Secretary-General has spent his career preparing for historic negotiations. Mulder has spent a good part of his life imagining, in exquisite detail, the moment he gets to visit Earth. Both men mean every word of their greetings. Only one of them gets to finish.
+
+Scully considers this assignment a colossal waste of time. She came for him. The glance in 4B and the effortless return to business in 5 tell us a great deal about [their partnership](CAST.md#playing-the-pair) before either one has said a word to the other.
+
+### The label we can’t quite read yet
+
+The boxes need visible labels. Save the legible close-up for later, when the reader has had time to appreciate the size of the delivery.
+
+> **INDEX TO THE SUMMARY OF THE INTRODUCTION**\
+> **Volume 1**
+
+All that paper, and they haven’t even delivered the introduction. The intergalactic legal system is 1,000 times as advanced as Earth’s. Naturally, it has 10,000 times the paperwork.
+
+Space out the [later discoveries](SCENES.md#the-paperwork). Three planets are being terraformed to grow genetically engineered, extremely fast-growing trees for the rest of the filing. Earth may have to build a few data centers for the electronic copy. Nobody needs to explain any of this during the handshake.
+
+## Art and lettering
+
+Follow [the original teaser’s treatment](../art/Terms-of-First-Contact-Art-Style-Draft.md#the-look-of-exhibit-earth). Rich painted color under crisp ink, black panel borders, narrow warm-paper gutters and a fine grain. Use white oval balloons with italic serif lettering. Let the light spilling from the hatch lead us to the visitors. Try the joined hands as the brightest point in the last panel.
+
+| [The reveal at a distance](../art/characters/alien-mulder-and-scully-full-body-60-40.png) | [The faces up close](../art/characters/alien-mulder-and-scully-stone-wall-50-50.png) |
+|---|---|
+| [![The two Greys in their approved full-length Mulder and Scully cosplay.](../art/characters/alien-mulder-and-scully-full-body-60-40.png)](../art/characters/alien-mulder-and-scully-full-body-60-40.png) | [![The approved close portrait with Mulder’s loose forelock and Scully’s side-parted copper bob.](../art/characters/alien-mulder-and-scully-stone-wall-50-50.png)](../art/characters/alien-mulder-and-scully-stone-wall-50-50.png) |
+| **60% human / 40% Grey.** Use for full-length and wider views, especially when the pair are small in 4B. | **50% human / 50% Grey.** Use when the faces fill the shot. The stone wall portrait sets the everyday mid-series hair. |
+
+These are likeness references. Draw the expressions and poses for this scene. The partners keep the same Morphic Field settings throughout. Preserve their silver-grey skin, enlarged skulls, slender necks, glossy black eyes and little gold scales-of-justice pins. Keep Mulder’s mole on his anatomical right cheek.
+
+Check the [character sheets](../characters/README.md) for his pale blue shirt, patterned burgundy tie and worn briefcase, and her dark pantsuit, ivory blouse, gold studs and fine cross necklace. Track each partner’s [chosen era](../art/Terms-of-First-Contact-Hair-Continuity.md) separately. No season is named on this page.
+
+### Reading the last panel
+
+Keep all four balloons in one image. Mulder’s fourteen-word question needs the most room. The three-word reply, the single delighted “WONDERFUL!” and Scully’s three words should each get a distinct beat. There’s something wonderfully absurd about the formality of “the inhabitants of this planet” in the middle of a handshake.
+
+| Panel | Balloons | Words | What must read even when the page is small |
+|---|---:|---:|---|
+| 1 | 0 | 0 | The ship, the flags and a welcome laid out in advance |
+| 2 | 0 | 0 | The tears, raised phones and reporter’s notes |
+| 3 | 1 | 14 | The palm against the trousers and the interrupted welcome |
+| 4A | 0 | 0 | Everyone looking at the same thing, still out of view |
+| 4B | 1 | 5 | He looks at humanity. She looks at him. |
+| 5 | 4 | 21 | Handshake first. Paperwork a beat later. |
+| **Page** | **6** | **40** | **Scully gets the last word.** |
+
+At phone width, follow the tails in order from Mulder to the Secretary-General, back to Mulder, then to Scully. Check that the reader can see their expressions, the joined hands and the robot’s path down the ramp. Keep Scully’s balloon clear of the file boxes. The tiny labels can wait. The punchline has to read at a glance.
+
+## Saved for later
+
+- **Question 4, the spacecraft.** Still open. Imagine humanity witnessing the most technologically extraordinary vehicle it has ever encountered. To the lawyers it could be the intergalactic equivalent of a company car. Meanwhile, Scully is mildly annoyed because the firm wouldn’t approve the upgrade to business class. Keep this idea for [the ship discussion](QUESTIONS.md#before-the-first-numbered-page).
+- **Other landing sites we considered.** Roswell would return the lawyers to the scene of the alleged infringement. The White House lawn would let Mulder live out a favorite science-fiction image. The Hague appealed to the lawyers in them. An Ohio cornfield would start the Ohio jokes embarrassingly early. We chose the UN in New York.
+- **The earlier two-page version.** Keep [the moment inside the ship](opening-draft.md) when she straightens his tie. “How do I look?” / “Season four.” The smile he gives her is worth every episode. The reporter with the notes in his teeth made it into this opening. The hovering platform and the close-up of the label belong to the earlier draft.
+- **The shorter question.** “Are you authorized to accept service on their behalf?” would bring the handshake down to sixteen words. Keep it with the alternatives. The full version above is the one to letter.
+
+[Story outline](OUTLINE.md#page-one) · [Continuity](CONTINUITY.md) · [Writers’ desk](HANDOFF.md)

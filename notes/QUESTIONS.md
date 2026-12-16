@@ -2,10 +2,9 @@
 
 ## Before the first numbered page
 
-The first two choices for the [one-page cold open](OUTLINE.md#page-one) are settled. The ship lands at UN headquarters in New York and the [Secretary-General](CAST.md#the-un-secretary-general) receives the papers.
+The first three choices for the [one-page cold open](book-01-page-01.md) are settled. The ship lands at UN headquarters in New York. The [Secretary-General](CAST.md#the-un-secretary-general) receives the papers. The handshake keeps all four balloons and gets approximately 40% of the page.
 
-3. **The handshake.** Can the full four-balloon exchange fit in the bottom third of the page or a little more? Check at phone size. Leave the robot, paper stacks, labeled cardboard boxes and Post-its visible behind Mulder.
-4. **The ship.** Is the most extraordinary craft humanity has ever seen the intergalactic equivalent of a company car? Save the possibility that Scully is mildly annoyed because the firm wouldn’t approve the upgrade to business class.
+**Question 4 · The ship.** Is the most extraordinary craft humanity has ever seen the intergalactic equivalent of a company car? Save the possibility that Scully is mildly annoyed because the firm wouldn’t approve the upgrade to business class.
 
 Before drawing, settle these details too.
 
