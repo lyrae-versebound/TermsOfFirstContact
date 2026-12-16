@@ -17,13 +17,17 @@ Use these two sheets together for the lawyers’ features, clothing and accessor
 
 Use this portrait for their relative placement and expressions in close-up. Keep Mulder’s mole on his anatomical right cheek. It is barely visible from this angle.
 
+[![Mulder on the left and Scully on the right beside a stone wall. Blue light outlines their hair and shoulders.](../art/characters/alien-mulder-and-scully-stone-wall-50-50.png)](../art/characters/alien-mulder-and-scully-stone-wall-50-50.png)
+
+The stone wall portrait shows the pair from the other side. Mulder’s right cheek and mole are in view here. Use the highlights along their hair and shoulders to separate the dark suits from the background.
+
 **Full-body and wider shots · 60% human / 40% Grey**
 
 [![Scully folds her arms beside Mulder, who stands with his hands at his belt. Blue mist rises behind them.](../art/characters/alien-mulder-and-scully-full-body-60-40.png)](../art/characters/alien-mulder-and-scully-full-body-60-40.png)
 
 At full length, the black eyes dominate the 50/50 faces. A little more of Mulder’s nose and jaw and Scully’s brows and cheekbones helps readers recognize them at a glance. Tekno chose this version after comparing 50%, 60% and 70% human likeness in the same pose.
 
-Check the faces at the size readers will see them, especially on a phone. If the likeness gets lost, use the wider shot as a guide. Both portraits depict the same cosplay with the same Morphic Field settings.
+Check the faces at the size readers will see them, especially on a phone. If the likeness gets lost, use the wider shot as a guide. All three portraits depict the same cosplay with the same Morphic Field settings.
 
 ## Drawing the pair
 
