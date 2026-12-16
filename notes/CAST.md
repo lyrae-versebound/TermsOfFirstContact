@@ -1,14 +1,34 @@
 # Cast · full spoilers
 
+“Alien Mulder” and “Alien Scully” are working names for two Grey attorneys in business together. They chose their favorite Earth television partnership for their usual cosplay. Their own names remain open.
+
 ## The young attorney · “Alien Mulder”
 
-He is a prodigy in comparative law and a superfan of twentieth- and early twenty-first-century Earth. He can catch a mismatch in two countries’ filing rules and miss a very deliberate choice of costume. He is eager, trusting, and serious about his obligations. His habit of extending trust frequently pays off. The hardest part of the conspiracy is believing his client would do it.
+Every other firm approached about suing Earth turned it down. He jumped at the chance. He’s spent years studying the popular culture of the twentieth and early twenty-first centuries, and now he gets to shake hands with a human. He has rehearsed what to say.
+
+He’s a young prodigy in comparative law. His brief has to hold up under intergalactic law, international agreements and the domestic laws of the countries he’s suing. He owes his client the best case he can build, even against his favorite planet. One of his finest pieces of lawyering gives humanity a reason to unite.
+
+He takes people at their word. Often enough, they live up to it. When his partner uncovers what the client wants, the hardest part for him is believing anyone would use his work that way. DeVino becomes someone he can turn to for advice.
+
+He notices every choice she makes as Scully. He can tell when she’s matched his season and when she’s gone years ahead of him. He’s delighted that she cares enough to get the details right. As far as he can tell, she really likes the show.
 
 ## His business partner · “Alien Scully”
 
-Corporate law, forensic accounting, investigation. She considers the case a waste of time and has already packed. She loves parts of Earth culture for herself. She learns his favorites because she likes watching him recognize them. Give her professional discoveries room to breathe. The courtship stays in gestures.
+She considers the case a waste of time and has already packed. She’s going for him.
 
-The two nicknames describe their preferred cosplay. Their personal names remain open. See [visual continuity](../characters/README.md).
+Her specialties are corporate law, forensic accounting and investigation. While he works out how to bring all of Earth into court, she asks why their client needs every last person included. She’s the first to see where the deal leads. Give her room to follow the evidence and make the discovery herself.
+
+She has her own favorites in Earth culture. She knows his in extraordinary detail, partly for the pleasure of watching his face when he recognizes one. She’d like them to be more than business partners.
+
+Sometimes she matches his chosen season of *The X-Files* right down to the haircut. Given her pick, she leans toward the later years, especially the films and the revival. She likes the idea of two people who work side by side for years and eventually get together. She’s hoping it takes them fewer seasons.
+
+## Playing the pair
+
+Let him get the reference exactly right. Give her a moment to see whether he’s going to get the rest of it. Readers who have never seen the show should be able to tell which answer she was hoping for.
+
+In the [earlier opening draft](opening-draft.md), she straightens his tie and identifies his season. He hears a compliment about his costume. She knows him well enough to give him that particular compliment.
+
+[Approved portraits](../characters/README.md#shot-size) · [Hair and costume continuity](../characters/README.md#hair-and-costume-continuity)
 
 ## Michael “Mickey” DeVino
 

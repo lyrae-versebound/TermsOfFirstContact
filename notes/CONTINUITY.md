@@ -16,8 +16,8 @@ The prologue does not establish who owned the system in 1947. Keep the later acq
 
 | Character | Knows | Has yet to learn |
 |---|---|---|
-| Young lawyer | The client’s public case and his own preparation | The hidden commercial objective and his partner’s feelings |
-| Partner | The stated terms of the engagement and his enthusiasm | Why the company insists on total coverage |
+| Young lawyer | The client’s public case, his own preparation and which version of Scully his partner chose | The hidden commercial objective and the feelings behind her fondness for later years |
+| Partner | The stated terms of the engagement, his enthusiasm and her own hopes for the partnership | Why the company insists on total coverage |
 | Public on Earth | No official extraterrestrial contact yet | The visitors’ profession, the suit and its scale |
 | DeVino | He has retired | How short his retirement will be |
 | Judge | Lawsuits like this are generally tedious | What the human advocate will bring to this one |

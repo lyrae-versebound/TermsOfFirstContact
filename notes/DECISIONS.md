@@ -7,7 +7,9 @@
 | Format | A multi-book graphic novel, electronic first. A website is a later project. Consider print if demand supports it. |
 | Title | *Terms of First Contact*. Tagline “We come in peace. You've been served.” The alternative titles form a pool of possible chapter headings. |
 | Release order | Preserve the approved Bell Labs artwork. Label the reader edition *Prologue — Exhibit Earth*. Its single page is a self-contained teaser. Book One, Chapter One opens with the landing and Earth being served. |
-| Attorneys | The young male-presenting lawyer is a trusting legal prodigy and devoted Earth fan. His female-presenting business partner is the investigative specialist. She enjoys playing his counterpart for him and wants more. He misses the hints. |
+| Art direction | Tekno approved the [illustrated art style guide](../art/Terms-of-First-Contact-Art-Style-Draft.pdf). Use the original teaser for ink, color, lettering and comic timing. |
+| Attorneys | The young male-presenting lawyer is a trusting legal prodigy and devoted Earth fan. His female-presenting business partner is the investigative specialist. She wants more than a business partnership. |
+| Cosplay choices | She sometimes matches his season and often favors the films and revival for their romantic associations. He recognizes the era every time and misses what it means to her. See [Playing the pair](CAST.md#playing-the-pair). |
 | Default cosplay | Tekno approved the [original 50/50 Alien Mulder and matching 50/50 Alien Scully](../characters/README.md) as the character sheets and close-up references. |
 | Shot size | Use [60% human / 40% Grey for full-body and wider shots](../characters/README.md#shot-size). The stronger human likeness keeps the cosplay recognizable when faces are small. |
 | Earth’s counsel | Michael “Mickey” DeVino, newly retired former governor of Ohio. He is fictional. Keep his party unspecified, even when reporters press. He becomes Earth’s first intergalactically certified attorney. |

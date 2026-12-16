@@ -1,5 +1,9 @@
 # Artwork and editions
 
+**[Illustrated art style guide · approved draft (PDF)](Terms-of-First-Contact-Art-Style-Draft.pdf)** · [Character references](../characters/README.md)
+
+Use the original *Exhibit Earth* teaser for the page treatment and the approved portraits for the lawyers’ likenesses. The three-page guide covers ink and color, drawing the pair at panel size, and timing a visual joke. It retains the “Review Draft 01” heading of the version Tekno approved.
+
 | File | Use |
 |---|---|
 | [Original approved page](archive/exhibit-earth-original.png) | Preserved exactly as selected, including “Chapter One.” This is the archival copy. |
@@ -29,6 +33,7 @@ The prologue uses AI-generated illustration developed with Tekno. Use the approv
 
 ## SHA-256
 
+- Art style guide PDF `27229c0c14ae108a7444da52c7b4e4b000b44a8c656d84f4c54158b5c0479217`
 - Original PNG `f6809816879b05a18c78eabead79ff6ecd18b845098542e4ad68468b6e3a7628`
 - Prologue PNG `9d259bde26c1ad676ac1448af2ced79360561d76809675b6d4bdfde4ea8bac05`
 - Reading PDF `ca4b0ad36e1c470e4f7298573ed6267418786ea4a08e6ab635b9c0c0a972c05d`

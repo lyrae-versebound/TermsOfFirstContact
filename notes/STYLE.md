@@ -9,7 +9,7 @@ In [Exhibit Earth](../story/prologue/exhibit-earth.md) two scientists get two sh
 ## Four voices
 
 - The young attorney is exact about professional language. A glimpse of an ordinary Earth object can derail him mid-sentence. His delight should be specific.
-- His partner notices the word that changed between two drafts. Her affection can live in how carefully she matches a costume.
+- His partner notices the word that changed between two drafts. He notices the season she picked. Let her reaction carry the [part he misses](CAST.md#playing-the-pair).
 - DeVino takes the time to ask one plain question. He never needs to explain why it hurts.
 - The judge sounds as though he is trying to finish a round before dark. When something matters, let him stop playing.
 
@@ -19,4 +19,4 @@ Reveal the size of the stack first, its label second, and the cost of producing 
 
 Let pop-culture references reward recognition. A reader unfamiliar with the source still needs to understand the emotional beat. Review recognizable designs before commercial release.
 
-[Artwork guide](../art/README.md) · [Characters](../characters/README.md)
+[Illustrated style guide](../art/Terms-of-First-Contact-Art-Style-Draft.pdf) · [Artwork index](../art/README.md) · [Characters](../characters/README.md)
