@@ -19,4 +19,4 @@ Reveal the size of the stack first, its label second, and the cost of producing 
 
 Let pop-culture references reward recognition. A reader unfamiliar with the source still needs to understand the emotional beat. Review recognizable designs before commercial release.
 
-[Illustrated style guide](../art/Terms-of-First-Contact-Art-Style-Draft.pdf) · [Artwork index](../art/README.md) · [Characters](../characters/README.md)
+[Illustrated style guide](../art/Terms-of-First-Contact-Art-Style-Draft.pdf) · [Hair continuity guide](../art/Terms-of-First-Contact-Hair-Continuity.pdf) · [Artwork index](../art/README.md) · [Characters](../characters/README.md)

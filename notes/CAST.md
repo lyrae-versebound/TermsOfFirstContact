@@ -28,7 +28,7 @@ Let him get the reference exactly right. Give her a moment to see whether he’s
 
 In the [earlier opening draft](opening-draft.md), she straightens his tie and identifies his season. He hears a compliment about his costume. She knows him well enough to give him that particular compliment.
 
-[Approved portraits](../characters/README.md#shot-size) · [Hair and costume continuity](../characters/README.md#hair-and-costume-continuity)
+[Approved portraits](../characters/README.md#shot-size) · [Hair and costume continuity](../characters/README.md#hair-and-costume-continuity) · [Illustrated hair guide (PDF)](../art/Terms-of-First-Contact-Hair-Continuity.pdf)
 
 ## Michael “Mickey” DeVino
 

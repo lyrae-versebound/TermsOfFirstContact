@@ -14,8 +14,9 @@ Read the latest request, the [handoff](notes/HANDOFF.md) and [decisions](notes/D
 1. Confirm the scene’s purpose, who knows what, reading order and page turn. Draft the script with panel numbers, visual action and exact lettering. Keep alternate jokes in notes.
 2. Use the [art guide](art/README.md) and [character guide](characters/README.md). Compare generated art to the approved script. Check faces, hands, costumes, balloon tails, titles, small lettering and props. Preserve approved originals before making variants.
 3. Show the page for review. Once approved, keep a lossless PNG in `art/`, a Markdown edition with the image and panel transcript in `story/`, and a matching PDF in `reading-copies/`. Match the book folder and file stem. Render the PDF to check cropping and lettering.
-4. Update the book index, reading order and home page. Link neighboring released pages. Check every changed path and anchor, including case, and verify the public pages contain no future revelations.
-5. Record new facts in continuity, durable choices in decisions and remaining work in the handoff. Check changes before pushing. Verify the published files and any backup separately.
+4. Default to [lossless compression](art/README.md#lossless-compression) for new artwork and PDFs before committing. Verify the copy against the approved original. Preserve the archival files.
+5. Update the book index, reading order and home page. Link neighboring released pages. Check every changed path and anchor, including case, and verify the public pages contain no future revelations.
+6. Record new facts in continuity, durable choices in decisions and remaining work in the handoff. Check changes before pushing. Verify the published files and any backup separately.
 
 ## Contributions
 

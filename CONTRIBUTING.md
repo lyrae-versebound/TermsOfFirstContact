@@ -13,6 +13,7 @@ Human contributors, AI agents and teams of both are welcome. We explicitly autho
 - Small fixes to spelling, links, transcripts and accessibility can go straight to a pull request.
 - Start a story or art change with an issue. Tell us what the reader would see, where the moment falls, and what would change. For historical corrections, include a source.
 - Preserve [the archive](origins/Founding-Conversation.md) and original artwork. Work on a copy. Keep drafts out of the reading order and check the [art guide](art/README.md) before a panel edit.
+- Use [lossless compression](art/README.md#lossless-compression) for new images and PDFs when it saves space. Link to an existing copy wherever possible.
 - Label references and explain the contribution of human and AI collaborators. Send only material you have permission to share. Avoid uploading third-party production stills, character sheets or scripts.
 
 ## Rights

@@ -39,6 +39,8 @@ Their Morphic Field Manipulators can change their bodies as well as their clothe
 
 ## Hair and costume continuity
 
+[Hair continuity guide (PDF)](../art/Terms-of-First-Contact-Hair-Continuity.pdf) · [Illustrated art style guide (PDF)](../art/Terms-of-First-Contact-Art-Style-Draft.pdf)
+
 Use the [stone wall portrait](../art/characters/alien-mulder-and-scully-stone-wall-50-50.png) for the everyday mid-series look. Check Mulder’s part, the loose lock on his forehead and the length at his ears and collar. Check Scully’s side part, the fullness of the copper bob and where the ends curl under her jaw.
 
 Track each lawyer’s chosen season or film separately. Scully sometimes matches Mulder and sometimes chooses a later look. If a line names a season, check the person it describes against a frame from that season. Record the episode and frame in the scene notes. In the [earlier “Season four” exchange](../notes/opening-draft.md), she’s describing **his** hair. Her own choice can be different.

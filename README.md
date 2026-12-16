@@ -33,4 +33,8 @@ You can read, save or print a personal copy and share links. The [personal readi
 
 Start with the [handoff](notes/HANDOFF.md), [outline](notes/OUTLINE.md) and [decisions](notes/DECISIONS.md). The [founding conversation](origins/Founding-Conversation.md) includes discarded ideas as well as early discoveries. See [AGENTS.md](AGENTS.md) for the editorial workflow.
 
+**Characters** · [Bios](notes/CAST.md) · [Approved portraits](characters/README.md#shot-size) · [Hair and costume notes](characters/README.md#hair-and-costume-continuity)
+
+**Art** · [Artwork index](art/README.md) · [Illustrated style guide (PDF)](art/Terms-of-First-Contact-Art-Style-Draft.pdf) · [Hair continuity guide (PDF)](art/Terms-of-First-Contact-Hair-Continuity.pdf)
+
 </details>
