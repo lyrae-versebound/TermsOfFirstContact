@@ -72,6 +72,8 @@ Use cream boxes for time and place, white ovals for dialogue and an italic serif
 
 ### A test for the landing
 
+Compare the ship to [both approved Class-7 drawings](../notes/class-7.md#approved-references). At phone width, the smaller alien scales on the navy stripe should catch the light without announcing the visitors’ profession.
+
 Try the handshake as the brightest point. Behind it, give the robot a clear stretch of ramp so the stack of paper stands out against the ship. At phone size, can you see the handshake first and discover the paperwork a beat later?
 
 ## Before a page goes to review

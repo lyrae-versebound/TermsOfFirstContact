@@ -24,6 +24,12 @@ The hair guide pairs the reference photo with the stone wall portrait. It also l
 
 [Alien Mulder and Alien Scully · Full-body](characters/alien-mulder-and-scully-full-body-60-40.png) is the approved 1254 × 1254 reference for wider shots. Use [60% human / 40% Grey](../characters/README.md#shot-size) when faces are small in the panel.
 
+## Approved Class-7 references
+
+The [UN arrival](spacecraft/class-7-un-arrival.png) shows the closed hatch, three landing supports and reflections. The [exterior sheet](spacecraft/class-7-exterior.png) shows the open ramp, insignia, scuff and parking permit. Both are official design references for Book One.
+
+For the printed or on-screen page, draw [smaller, more alien scales](../notes/class-7.md#the-scales-on-the-actual-page) on the navy stripe. Keep the two source drawings intact. Recompressing these PNGs would break their embedded provenance signatures, so the repository keeps the original files.
+
 ## Visual direction
 
 The 1024 × 1536 prologue is a 2:3 portrait page. Ink rules and warm paper gutters keep the panels distinct. Warm light against a cold dusk establishes the lab. Violet, gold and deep blue carry the final cut to the register. Preserve that distinction when returning to either location.
@@ -53,3 +59,5 @@ Keep archived originals intact. Skip compression-only updates to files already i
 - Approved close-up PNG `5ca773474aa2e1ace8602ebd66019ccb2cab4088c9349253f4115149f51829f8`
 - Approved full-body PNG `40bddcbe5977af199c67e783ae0d38d61d84958fac47bcad06a130f85da13fab`
 - Approved stone wall PNG `55a97df5280507af3ebbff9bee3f380b872f82626921a4bf96232db026ee7602`
+- Class-7 UN arrival PNG · 1672 × 941 · `6692b63f91cc38bec23be38cb08510158386076a9bade045ec5754c95144bb17`
+- Class-7 exterior PNG · 1536 × 1024 · `3ed41efa75b85eccd19d1e99259cdecdf2b1e46986887c6e165b773b23ecc063`

@@ -22,6 +22,8 @@ Keep Tekno’s numbering. The original fourth panel splits into **4A** and **4B*
 
 United Nations headquarters, New York City. The [Class-7](class-7.md#the-exterior) touches down. Its three supports emerge from seemingly solid metal. The hatch stays closed. International flags ripple in reflection across the curved silver underside.
 
+Follow the [approved arrival study](class-7.md#the-un-arrival). On the actual page, make the [gold scales smaller and more alien](class-7.md#the-scales-on-the-actual-page). At first glance, just a glint on the navy stripe.
+
 The displaced air snaps a whole row of international flags horizontal. Hundreds of people have gathered around the designated landing area. Dignitaries in position. Scientists and spectators behind barriers. Television cameras trained on the ship from a packed press enclosure.
 
 A ceremonial red carpet runs out toward the spacecraft and ends at a very particular patch of ground. In panel 3 the foot of the ramp will come down precisely there.
@@ -40,7 +42,7 @@ Everyone wants a record of the next few seconds.
 
 ### 3 · The anticipation
 
-*The broad ramp descends. Brilliant golden-white light spills through the opening.*
+*The [broad ramp](class-7.md#the-exterior-and-open-ramp) descends. Brilliant golden-white light spills through the opening.*
 
 The [Secretary-General](CAST.md#the-un-secretary-general) steps forward. He’s an accomplished diplomat, dignified and visibly moved. He’s about to become the first human to welcome representatives of an extraterrestrial civilization on behalf of Earth.
 

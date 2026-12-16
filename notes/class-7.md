@@ -2,13 +2,35 @@
 
 *Terms of First Contact · Book One · Tekno & Lyrae · December 16, 2026*
 
-**Approved concept.** The saucer, Mulder’s reason for choosing it and both scenes below belong together. The drawings are up for review. We’ll place the flashback and the parking lot later.
+**Approved by Tekno.** “Yep, that's our Class-7!” Both drawings below are official references. The saucer, Mulder’s reason for choosing it and both scenes below belong together. We’ll place the flashback and the parking lot later.
 
 > I want humanity's first official encounter with extraterrestrial technology to be absolutely breathtaking.
 >
 > And eventually, I want us to discover that the lawyers are driving the intergalactic equivalent of a silver Ford Taurus with a corporate fleet discount.
 
 That’s the brief. Draw the first panel as if it belongs on the cover of a beautifully illustrated vintage science-fiction magazine.
+
+## Approved references
+
+### The UN arrival
+
+[![The silver Class-7 descends at UN headquarters. Flags reflected in the hull curve above a crowd of onlookers, cameras and the waiting red carpet.](../art/spacecraft/class-7-un-arrival.png)](../art/spacecraft/class-7-un-arrival.png)
+
+Use this for [panel 1](book-01-page-01.md#1--the-landing). Keep the crowd’s view of the saucer, the reflected flags, the sunset catching the rim and the gap between the carpet and the ship. The hatch is closed. The people in the foreground are trying to fit the whole thing on their phones.
+
+### The exterior and open ramp
+
+[![Class-7 Circular Atmospheric Transport. The open hatch lights a broad ramp. Three detail views show the insignia and fleet markings, a scraped landing foot and an iridescent permit.](../art/spacecraft/class-7-exterior.png)](../art/spacecraft/class-7-exterior.png)
+
+Use this angle for the shape of the hatch, the light bars inside it and the room between the handrails. The left inset shows the old decal mark and the fleet glyphs, the middle one shows the scrape and the last one gives the parking permit its close-up.
+
+### The scales on the actual page
+
+**Make the gold scales a little smaller and more alien in the finished comic.** Tekno likes both pictures. The ordinary Earth scales give the game away a little too easily, especially in the arrival shot. Preserve both reference drawings as approved.
+
+At panel size the reader should catch a glint of gold on the navy stripe. Up close it should look like somebody on another world came up with the same idea of balance. After “You've been served.” a reader who turns back to the landing might recognize the family resemblance to the lawyers’ lapel pins.
+
+**Design test, still open.** Try two small gold crescents floating level on either side of a central point. Let the gaps do the work of the chains. Check the shape in the large inset, then in the landing panel at phone width. Keep the scale of the emblem subtle even if the design changes.
 
 ## The exterior
 
