@@ -7,14 +7,17 @@ Use the [decisions](DECISIONS.md) for direction, the released page for what read
 - Technology recovered after the Roswell crash underlies modern Earth technology. The markings on a fragment purport to bind the entire species by touch. The authority to do so is disputed.
 - The corporation acquired obscure, obsolete rights. Its reach extends to the Milky Way and the Magellanic Clouds. Its marketing department is very proud of “intergalactic.”
 - Other firms declined. A brilliant young lawyer volunteered because he loves Earth. His partner goes for him. Both take their work seriously.
-- Both lawyers use thought-controlled Morphic Field Manipulators. They can alter shape and dress in an instant and choose to remain visibly alien.
-- A species that evolved rapidly around law eventually matures into judges. Our judge once prosecuted playground disagreements as a larva.
-- The first human lawyer to obtain intergalactic certification is former Ohio governor Michael DeVino. His political affiliation is never established in the narrative.
+- Both Greys use thought-controlled Morphic Field Manipulators. Anthropologists can blend in completely. The partners choose a [visibly alien cosplay](CAST.md#playing-the-pair). He notices the exact era she chose and misses the romantic invitation.
+- The [judge’s species](CAST.md#a-species-of-lawyers-and-judges) had a natural aptitude for intergalactic law. It evolves unusually fast and has spent tens of thousands of years evolving as lawyers and judges. Newly hatched larvae are attorneys. Every individual eventually enters the final life stage as a judge.
+- Our judge prosecuted playground disputes as a larva. His return to Earth very late in the case is his first visit since that age. He is close to retirement. This could be his final case.
+- Michael “Mickey” DeVino has just retired from politics as governor of Ohio. He earns provisional admission, then becomes the first human to pass the intergalactic bar. His party stays unmentioned. He and the judge become best friends after the case.
 
 ## Known to the writers
 
-The client wants streaming rights to Earth’s culture and a live feed of every human life. A single agreement covering everyone, across generations, is the prize. The investigative partner sees the problem first. The prodigy’s success at unifying humanity gives the plan a chance to work.
+The client wants streaming rights to Earth’s culture and a live feed of every human life. A single agreement covering everyone, across generations, is the prize. The investigator sees the problem first. The prodigy’s success at unifying humanity gives the plan a chance to work. DeVino’s fatherly advice comes after the young attorney believes what she’s found.
+
+The Provisional United Earth Government begins with a mandate for this lawsuit alone. Its [eventual expansion](../worldbuilding/README.md#long-view) is an unintended gift from the attorneys. Keep the porch and the Alliance vote available for the ending.
 
 ## Keep separate
 
-The corporation still has to prove liability. The precise damages, tribunal, judge’s name, formal cancellation rule and the mechanics of the final decision remain open. The real transistor history is in [research](../research/1947.md). Check actual law separately when writing a jurisdiction-specific argument.
+The corporation still has to prove liability. The first person to touch the fragment, precise damages, tribunal, judge’s name, formal cancellation rule and mechanics of the final decision remain open. The [saved dialogue](SCENES.md) includes draft answers. The real transistor history is in [research](../research/1947.md). Check actual law separately when writing a jurisdiction-specific argument.

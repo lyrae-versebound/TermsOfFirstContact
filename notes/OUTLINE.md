@@ -6,27 +6,34 @@
 
 ## Book One · opening
 
-The lawyers land, make their long-awaited first contact and serve the lawsuit. For one beat, he gets to live his favorite science-fiction scene. She makes sure the papers change hands. The first stack is the index to the summary of the introduction.
+> Humanity discovers it isn't alone in the universe.
+>
+> Approximately seven minutes later, humanity discovers it's being sued.
+
+Play the [landing and service](SCENES.md#service-on-earth) like a one-page television cold open. Build up the excitement outside the ship. In the next-to-last panel, the crowd gets its first look at two unmistakable Greys dressed as Mulder and Scully. In the last, he gets his handshake and Earth gets served. Behind him a robot wheels a load of paper down the ramp. Let the reader discover the wheelbarrow.
+
+The first stack is the index to the summary of the introduction. Save its label and the [cost of printing the rest](SCENES.md#the-paperwork) for later. The [earlier two-page script](opening-draft.md) is available to draw on when we come back to the buildup.
 
 The rest of the case can unfold in stages. Only the opening is assigned to Book One so far.
 
 ## Longer arc · proposed sequence
 
-1. **Who speaks for Earth?** Governments blame one another. A retired Ohio governor earns a provisional hearing. He points out how few qualifications the plaintiff demanded of a rancher in 1947. Later he sits the examination anyway.
-2. **The small print.** The human team tests the license, translation, chain of title and patent claims separately. The judge gradually stops speeding up the recordings.
-3. **A temporary solution.** The young lawyer finds a mechanism to consolidate the litigation. Earth forms the Provisional United Earth Government. Its power is narrow and supposed to expire.
-4. **The settlement.** The investigator sees a pattern in clauses that cover people who never used the technology. Her partner struggles to believe what their client intends. DeVino gives him the advice he would give his own child.
-5. **In person.** The judge finally arrives for the question of who can surrender another person’s rights. Work out the result before illustrating the final argument.
-6. **After the case.** Another civilization needs help. A mutual defense against litigation grows into cooperation on a much larger scale. The retired friends get a quiet moment together.
+1. **Every country for itself.** Governments blame the United States for Roswell and seek individual exemptions. The prodigy takes their arguments apart jurisdiction by jurisdiction. An international defense committee starts to look like a good idea.
+2. **Who speaks for Earth?** Recently retired Ohio governor Michael DeVino [tests the plaintiff’s standard for representation](SCENES.md#considerably-overqualified). In that draft the plaintiff says a rancher bound Earth in 1947. After saying “No” three times in a row, opposing counsel happily withdraws the objection. Mickey wins provisional admission. He later sits the exam anyway.
+3. **The small print.** Test the license, translation, chain of title and patents separately. The [Tuesday argument](SCENES.md#we-received-our-translation-tuesday) could cost the judge an afternoon of golf. For the first time, that’s his idea.
+4. **The Earth Convention.** Mulder finds a procedure that could reduce Earth’s exposure, win recognition for the planet and give him a single defendant. He helps the defense understand how to use it. Everyone agrees the Provisional United Earth Government is temporary, solely for the lawsuit. [At the signing](SCENES.md#the-signing), he’s watching one of humanity’s oldest science-fiction dreams come true. She takes his hand.
+5. **The settlement.** The same clause that he thinks protects future generations makes her suspicious. She traces the [client’s business plan](../worldbuilding/README.md#what-the-settlement-would-buy). His finest legal work has put the people he adores at risk. Once he believes the evidence, DeVino gives him the advice he would give his own child.
+6. **In person.** Very late, the judge [returns to Earth](SCENES.md#all-rise) for the first time since he was a larval attorney. Can a government empowered to defend its people sign away their individual rights? The ruling and the lawyers’ next move remain open.
+7. **One more outstanding matter.** After the case, another civilization sued by the same corporation asks Earth for help. The [dissolution clause](../worldbuilding/README.md#long-view) keeps the temporary government alive. Assistance grows into a benevolent alliance that eventually unites all the galaxies. Meanwhile, two retirees become best friends.
 
 ## Two possible closing beats
 
-On an Ohio porch, the judge tries the old question. “Michael, were you a Re—” “Retiree? Yes. Twice now.”
+On [an Ohio porch](SCENES.md#the-porch), the judge tries the old question. “Michael, were you a Re—” “Retiree? Yes. Twice now.”
 
-A hundred thousand years later, the Provisional United Earth Government Intergalactic Interspecies Alliance votes unanimously to keep “Provisional” in its name. It has become a tradition.
+A hundred thousand years later, the Provisional United Earth Government Intergalactic Interspecies Alliance [votes unanimously](SCENES.md#a-hundred-thousand-years-later) to keep “Provisional” in its name. It has become a tradition.
 
 ## Chapter title pool
 
 *Earth, et al.* · *The Tort of the Worlds* · *Close Encounters of the Legal Kind* · *First Contact Constitutes Acceptance* · *First Contact: Terms and Conditions Apply* · *So Long, and Thanks for All the Royalties*
 
-[Opening draft](opening-draft.md) · [Open questions](QUESTIONS.md)
+[Cast](CAST.md) · [Saved scenes and dialogue](SCENES.md) · [Case file](../worldbuilding/README.md) · [Open questions](QUESTIONS.md)

@@ -17,6 +17,8 @@ In [Exhibit Earth](../story/prologue/exhibit-earth.md) two scientists get two sh
 
 Reveal the size of the stack first, its label second, and the cost of producing it much later. Give the Ohio jokes to the people who think they know Ohio. Give DeVino a life there. Leave the political question unfinished.
 
+For timing, see [the silent beat before Mulder withdraws the objection](SCENES.md#considerably-overqualified), [the three panels it takes the judge to putt](SCENES.md#the-nine-iron) and [the signing](SCENES.md#the-signing). When she takes his hand, leave it there.
+
 Let pop-culture references reward recognition. A reader unfamiliar with the source still needs to understand the emotional beat. Review recognizable designs before commercial release.
 
 [Illustrated style guide](../art/Terms-of-First-Contact-Art-Style-Draft.md) · [Hair continuity guide](../art/Terms-of-First-Contact-Hair-Continuity.md) · [Artwork index](../art/README.md) · [Characters](../characters/README.md)

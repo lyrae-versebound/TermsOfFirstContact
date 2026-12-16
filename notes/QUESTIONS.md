@@ -13,11 +13,19 @@
 - What authority supports a single hearing across jurisdictions? What does Earth actually authorize DeVino to do?
 - What rights did the client buy, when, and how much of the claim survives cancellation of a license?
 - Which innocuous-looking change alerts the investigator, and what independent evidence finally convinces her partner?
+- Which pieces of the [bar exam](SCENES.md#considerably-overqualified) and [Tuesday](SCENES.md#we-received-our-translation-tuesday) arguments survive drafting? How does Mulder answer on the patents?
+- Does Earth discover prior unlicensed distribution of its shows, or do we leave the countersuit as an earlier possibility?
+
+## The judge and the two attorneys
+
+- What originally made [the judge’s species](CAST.md#a-species-of-lawyers-and-judges) so well suited to intergalactic law? Do we ever show stages between larval attorney and judge?
+- What brought him to Earth as a newly hatched larva? Whose playground disputes did he prosecute? How much, if anything, do humans know about that visit?
+- What does Mickey say once the young lawyer believes his partner? What can he offer as a father figure while he still represents Earth?
 
 ## Later
 
-- How does the judge’s last hearing change the outcome without deciding every future case for every species?
+- Is this the judge’s last case? How does the hearing on personal rights affect the outcome without deciding every future case for every species?
 - Does the porch close the final book, with the Alliance as a postscript, or does the vote get the final page?
 - Before a commercial edition, which creative contributions and third-party references need clearance or replacement?
 
-[Handoff](HANDOFF.md)
+[Handoff](HANDOFF.md) · [Saved dialogue](SCENES.md) · [Case file](../worldbuilding/README.md)

@@ -1,32 +1,53 @@
 # Cast · full spoilers
 
-“Alien Mulder” and “Alien Scully” are working names for two Grey attorneys in business together. They chose their favorite Earth television partnership for their usual cosplay. Their own names remain open.
+| Who | What they wanted when this started |
+|---|---|
+| [Alien Mulder](#the-young-attorney--alien-mulder) | To visit Earth. |
+| [Alien Scully](#his-business-partner--alien-scully) | To spend time with him. |
+| [Mickey DeVino](#michael-mickey-devino) | To enjoy his retirement. |
+| [The judge](#the-presiding-judge) | To finish a round of golf. |
+
+“Alien Mulder” and “Alien Scully” are working names for two Grey attorneys in business together. He presents as male, she as female. Both love Earth’s twentieth- and early twenty-first-century culture. Their own names remain open. See [saved scenes and dialogue](SCENES.md) for the exchanges behind these bios.
 
 ## The young attorney · “Alien Mulder”
 
-Every other firm approached about suing Earth turned it down. He jumped at the chance. He’s spent years studying the popular culture of the twentieth and early twenty-first centuries, and now he gets to shake hands with a human. He has rehearsed what to say.
+Every other firm approached about suing Earth turned it down. He jumped at it. In the [draft exchange](SCENES.md#its-earth), his entire argument for taking the assignment comes down to two words. “It’s *Earth*.” He’s spent years studying the place, and now he gets to shake hands with a human. He has rehearsed what to say.
 
-He’s a young prodigy in comparative law. His brief has to hold up under intergalactic law, international agreements and the domestic laws of the countries he’s suing. He owes his client the best case he can build, even against his favorite planet. One of his finest pieces of lawyering gives humanity a reason to unite.
+He’s a **young prodigy in comparative interspecies law**. He can find an obscure precedent, build a case around it and sell it to a court. His brief has to work under intergalactic law, international agreements and each country’s domestic laws, right down to the [municipal ordinances](SCENES.md#cleveland). He’s delighted that a single species on a single planet has managed to make this so difficult.
 
-He takes people at their word. Often enough, they live up to it. When his partner uncovers what the client wants, the hardest part for him is believing anyone would use his work that way. DeVino becomes someone he can turn to for advice.
+He knows he works for a greedy patent troll. He believes even this client deserves the best representation he can give. He can fight hard for a point and beam at the human who beats him on it. He’d be honored to be served with an Earth countersuit. He might ask for an autograph.
+
+He’s also terribly trusting. It has worked out for him so often that he has very little practice doubting people. When the client insists the settlement cover every human, including future generations, he hears a promise that no child will inherit the bill. He helps Earth organize a single defense. His finest work brings humanity together and comes terrifyingly close to handing the client everything it wants.
+
+His partner finds the evidence. It takes him longer to believe it. **Only once he does** can he turn to DeVino for advice about his obligations to the client, his own conscience and the people he loves.
 
 He notices every choice she makes as Scully. He can tell when she’s matched his season and when she’s gone years ahead of him. He’s delighted that she cares enough to get the details right. As far as he can tell, she really likes the show.
+
+**Possible glimpses of the fan.** Gas stations, convenience stores and jury duty are on his sightseeing list. He wants to visit filming locations, mixes slang from incompatible decades and has strong opinions about finales. He’s researched human courtship extensively.
+
+**Possible professional history.** Other lawyers might already study his cases. The [early résumé](../origins/Founding-Conversation.md#alien-mulder--legal-prodigy) includes a population with one legal identity, statutes of limitations for people who experience time out of order and inheritance disputes after cellular division. Keep the contrast between his reputation and his youth.
 
 ## His business partner · “Alien Scully”
 
 She considers the case a waste of time and has already packed. She’s going for him.
 
-Her specialties are corporate law, forensic accounting and investigation. While he works out how to bring all of Earth into court, she asks why their client needs every last person included. She’s the first to see where the deal leads. Give her room to follow the evidence and make the discovery herself.
+She’s his equal. Her specialties are corporate law, contracts, forensic accounting and investigation. She knows how executives think and where a drafter can hide a fortune in a few harmless words. He wants to know what the law says. She wants to know what people are trying to get away with.
 
-She has her own favorites in Earth culture. She knows his in extraordinary detail, partly for the pleasure of watching his face when he recognizes one. She’d like them to be more than business partners.
+While he works out how to bring all of Earth into court, she asks why their client needs every last person included, even people who never used the technology. Give her room to follow the evidence herself. **Scully uncovers the conspiracy. Mulder thinks everything is legitimate.** By the time he believes her, two aliens dressed as their favorite investigators are investigating an extraterrestrial conspiracy.
+
+She’s a fan in her own right, though less consumed by it than he is. She remembers the obscure characters he tells her about because she listens to him. When she’s in a good mood she’ll pick the other half of whatever pair he’s started. Sometimes she goes first and [waits for him to complete the pair](SCENES.md#morticia). She’d like them to be more than business partners.
 
 Sometimes she matches his chosen season of *The X-Files* right down to the haircut. Given her pick, she leans toward the later years, especially the films and the revival. She likes the idea of two people who work side by side for years and eventually get together. She’s hoping it takes them fewer seasons.
 
 ## Playing the pair
 
+He loves *The X-Files* because Mulder and Scully investigate aliens. She’s seen how their relationship turns out.
+
+Each has a thought-controlled **Morphic Field Manipulator**. An anthropologist could pass for a local down to the last detail. These two have adjusted theirs for cosplay. They can change their bodies, shape, hair and clothing between panels without breaking off a conversation. They’re proud to be Greys and choose to look like Greys dressed as people we recognize.
+
 Let him get the reference exactly right. Give her a moment to see whether he’s going to get the rest of it. Readers who have never seen the show should be able to tell which answer she was hoping for.
 
-In the [earlier opening draft](opening-draft.md), she straightens his tie and identifies his season. He hears a compliment about his costume. She knows him well enough to give him that particular compliment.
+Use the middle years as their everyday look. In the [earlier opening draft](opening-draft.md), she straightens his tie and identifies **his** season. He hears a compliment about his costume. She knows him well enough to give him that particular compliment. He could identify her episode from the shade of her blazer and still miss the point of her taking [his hand at the signing](SCENES.md#the-signing).
 
 [Approved portraits](../characters/README.md#shot-size) · [Hair and costume continuity](../characters/README.md#hair-and-costume-continuity) · [Illustrated hair guide](../art/Terms-of-First-Contact-Hair-Continuity.md)
 
@@ -53,18 +74,60 @@ If we use the [earlier Han Solo and Leia pairing](../origins/Founding-Conversati
 
 ## Michael “Mickey” DeVino
 
-Recently retired governor of Ohio, loosely inspired by Mike DeWine. A fictional public servant with a dry sense of humor and considerable courtroom experience. He was looking forward to retirement. He earns provisional admission and later passes the intergalactic bar.
+He had **just** retired from politics as governor of Ohio. He was assured this assignment would be temporary. Michael “Mickey” DeVino is fictional, with an affectionate nod to Mike DeWine. Leave his party unstated, even in narration. Let a reporter try twice. [Save the third try for the judge.](SCENES.md#the-porch)
 
-DeVino sees the affection between the two lawyers early. He grows fond of both and gives the young attorney fatherly advice when the truth finally sinks in. He can care for opposing counsel while fighting for his own client.
+Some people who’ve never been to Ohio are sure it’s corn. Nothing but corn. Give Mickey a town, a family and somewhere he’d much rather be this afternoon. He’s grandfatherly, dry, occasionally cantankerous and patient right up to the minute he runs out of patience. No display of technological superiority will distract him from a bad premise.
 
-If anyone starts “Are you a Re—”, he can claim Reading Is Fundamental, Rebuilding Together, or retirement. Leave his party unstated.
+His courtroom gift is getting the other side to agree to every step of a very short argument. He turns the plaintiff’s own standard for representing humanity back on it, wins [provisional admission](SCENES.md#considerably-overqualified), then sits the exam anyway. He’s curious, competitive and a little offended anyone thought he couldn’t pass. He becomes **Earth’s first intergalactically certified attorney**.
+
+Mickey spots Scully’s feelings for her partner almost immediately. He grows fond of both of them and fights them every inch of the way on behalf of Earth. When the young attorney finally understands what his client has done, Mickey can give him the advice he’d give his own son. What he says is still unwritten.
+
+**Details to try.** Seventy-three, short, glasses, a slightly oversized suit and sensible shoes. County prosecutor and state attorney general are possible earlier jobs. A small Ohio town, a childhood sweetheart and an astonishing number of grandchildren. His wife calls during historic negotiations to remind him to pick something up at the grocery store. Eventually the aliens schedule around her calls.
+
+The original retired-judge pitch and the early party label are superseded. Keep the governor and the [unfinished question](SCENES.md#the-unfinished-question).
 
 ## The presiding judge
 
-His species’ last life stage is judicial. This may be his last case. He reviews recordings at high speed, often from an ornate seat whose plumbing is best revealed late. His live appearances often interrupt a golf game. He knows the briefs. His attention can be measured by how often he puts down the club.
+He is required to hear what he considers a farce. He expects the primitive civilization to fold, the patent troll to settle and his vacation to resume. He’s very nearly retired. This **may** be his last case.
 
-Save his physical appearance on Earth for the late argument over personal rights. After the case, he and DeVino become best friends. Give them time together outside a courtroom.
+### A species of lawyers and judges
+
+His species was already unusually well suited to intergalactic law, for reasons we haven’t decided. They evolve extraordinarily fast. For **tens of thousands of years**, generation after generation has practiced law and continued to evolve in that profession.
+
+Within **one lifetime**, the legal roles follow the individual’s development.
+
+| Life stage | What it means |
+|---|---|
+| Newly hatched larva | Already an **attorney**. Our judge was prosecuting playground disagreements at that age. |
+| Between hatching and the bench | We haven’t named any intervening stages or assigned them jobs. |
+| Final life stage | **Every member of the species becomes a judge.** Reaching the bench is a biological milestone. Retirement can follow. |
+
+His last visit to Earth was as a newly hatched larva. Save his return for **very late in this case**. The circumstances of that first visit, whose playground it was and what anyone on Earth knew remain open. Keep the species’ evolutionary history separate from the judge’s own age.
+
+### In court, more or less
+
+He’s an exceptionally good judge. In the [early sketch](../origins/Founding-Conversation.md#the-alien-judge), he’s practiced law for several thousand years. Possible old cases include ownership of stars, the dissolution of civilizations, the inheritance rights of resurrected ancestors and the borders of extradimensional empires. Now he has a patent dispute. He knows the briefs and would dearly love to be left alone.
+
+- **Recordings.** He reviews the proceedings remotely at tremendous speed, usually on his species’ equivalent of a toilet. For several chapters the ornate apparatus looks like a judicial throne. Then widen the shot just enough to include the paper dispenser and a little magazine rack.
+- **Live appearances.** A quick holographic call, usually from the intergalactic equivalent of a golf course. Keep the club, caddy, mute button and [conference notices](SCENES.md#the-nine-iron) available for sight gags.
+- **In person.** Save the full ceremonial figure for [the argument about personal rights](SCENES.md#all-rise). Let even the two alien lawyers be astonished.
+
+### How DeVino gets his attention
+
+| Watch him | At first | Once the case interests him | By the end |
+|---|---|---|---|
+| Playback | 128× | Rewinds an argument | Watches live |
+| Golf | Rules between shots | Postpones tee times | Cancels tournaments |
+| Earth | Forgets its name | Learns the terminology | Reads human law for pleasure |
+| DeVino | “The indigenous representative” | “Counsel” | “Michael” in private after the case |
+| Location | Hologram from the course | Sometimes his actual chambers | On Earth, in robes |
+
+[The Tuesday argument](SCENES.md#we-received-our-translation-tuesday) is the working moment he hands off his club. Respect grows during the proceedings. **They become best friends only after the case.** Give the two retirees time on an Ohio porch to complain about what’s happened to their profession.
 
 ## The client
 
-An enormous technology conglomerate with a portfolio of old patents and a very small claim to geographical grandeur. Executives’ names, public brand, and individual knowledge of the deal remain open.
+An enormous technology conglomerate and a barely intergalactic patent troll. Its marketing department counts [three galaxies](SCENES.md#three-galaxies). It buys up obscure rights to obsolete technology, including the [alien equivalent of a 1978 Ford Pinto](SCENES.md#the-1978-ford-pinto). It has hired the one attorney who can get the entire species to the same negotiating table.
+
+The invoice is the public face of the case. The [actual business plan](../worldbuilding/README.md#what-the-settlement-would-buy) stays hidden from both lawyers and the audience early on. The public brand, executives’ names and who inside the company knows the plan remain open.
+
+[Saved dialogue](SCENES.md) · [Story outline](OUTLINE.md) · [Who knows what](CONTINUITY.md) · [Open questions](QUESTIONS.md)

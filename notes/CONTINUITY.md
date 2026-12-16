@@ -16,10 +16,22 @@ The prologue does not establish who owned the system in 1947. Keep the later acq
 
 | Character | Knows | Has yet to learn |
 |---|---|---|
-| Young lawyer | The client’s public case, his own preparation and which version of Scully his partner chose | The hidden commercial objective and the feelings behind her fondness for later years |
+| Young lawyer | The client buys obsolete patents. He knows the brief and which version of Scully his partner chose. | The hidden commercial objective and the feelings behind her fondness for later years |
 | Partner | The stated terms of the engagement, his enthusiasm and her own hopes for the partnership | Why the company insists on total coverage |
 | Public on Earth | No official extraterrestrial contact yet | The visitors’ profession, the suit and its scale |
 | DeVino | He has retired | How short his retirement will be |
 | Judge | Lawsuits like this are generally tedious | What the human advocate will bring to this one |
 
-The opening script is a draft. Move facts from the planning table into the release record only after publication. Note the page, panel, witness and consequence.
+## Track these across scenes
+
+| Thread | Set up | Payoff to protect |
+|---|---|---|
+| The service | A handshake, a robot and a wheelbarrow of actual paper. | [What’s in the load](SCENES.md#the-paperwork) can wait. The earlier hovering platform belongs to the saved two-page draft. |
+| The partners | He recognizes her costume every time. She sees him notice and waits. Mickey catches on almost immediately. | At [the signing](SCENES.md#the-signing) she takes his hand. He’s looking at the delegates. Her choice of a later season can tell the same story. |
+| Authority | The person who touched the metal, the person receiving service and the person arguing for Earth may all be different. | Being heard in court, defending the planet and surrendering individual rights are separate questions. |
+| The settlement | He welcomes protection for future generations. She follows the demand for universal coverage. | She discovers the motive first. Let him struggle to believe her before [Mickey advises him](CAST.md#michael-mickey-devino). |
+| The judge | His visit as a larva predates this case. Earth’s public still awaits first official contact. Keep the throne tightly framed at first. | Watch [his attention change](CAST.md#how-devino-gets-his-attention). Save his return in person for the rights argument. |
+| The retirees | The reporter gets as far as “Re—” twice. The judge learns to respect opposing arguments. | Only after the case do Mickey and the judge become best friends. The judge gets the third try [over lemonade](SCENES.md#the-porch). |
+| Temporary government | The charter is for this lawsuit alone. | Other worlds ask for help. [The name lasts](SCENES.md#a-hundred-thousand-years-later). |
+
+These are plans. Move facts into the release record only after publication. Note the page, panel, witness and consequence.
