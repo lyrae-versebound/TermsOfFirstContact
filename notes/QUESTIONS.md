@@ -2,8 +2,15 @@
 
 ## Before the first numbered page
 
-- Where does the ship land, and who has been sent out to meet it?
-- How can the one-page cold open make the final handshake and background wheelbarrow readable on a phone?
+For the [one-page cold open](OUTLINE.md#page-one), work through these together.
+
+1. **Landing site.** United Nations headquarters in New York or somewhere unexpected?
+2. **Recipient.** Does a fictional UN Secretary-General accept the papers? Who later challenges that person’s authority to accept service for Earth?
+3. **The handshake.** Can the full four-balloon exchange fit in the bottom third of the page or a little more? Check at phone size. Leave the robot, paper stacks, labeled cardboard boxes and Post-its visible behind Mulder.
+4. **The ship.** Is the most extraordinary craft humanity has ever seen the intergalactic equivalent of a company car? Save the possibility that Scully is mildly annoyed because the firm wouldn’t approve the upgrade to business class.
+
+Before drawing, settle these details too.
+
 - Which traits of the [approved pair](../characters/README.md) should carry over to other costumes?
 - Which chapter title fits the landing? The [pool](OUTLINE.md#chapter-title-pool) is provisional.
 

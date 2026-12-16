@@ -10,9 +10,44 @@
 >
 > Approximately seven minutes later, humanity discovers it's being sued.
 
-Play the [landing and service](SCENES.md#service-on-earth) like a one-page television cold open. Build up the excitement outside the ship. In the next-to-last panel, the crowd gets its first look at two unmistakable Greys dressed as Mulder and Scully. In the last, he gets his handshake and Earth gets served. Behind him a robot wheels a load of paper down the ramp. Let the reader discover the wheelbarrow.
+Play the [landing and service](SCENES.md#service-on-earth) like a television cold open. Give the reader a chance to feel the wonder of first contact before finding out what kind of story this is.
 
-The first stack is the index to the summary of the introduction. Save its label and the [cost of printing the rest](SCENES.md#the-paperwork) for later. The [earlier two-page script](opening-draft.md) is available to draw on when we come back to the buildup.
+### Page one
+
+*Working outline · Six panels on one page.* Tekno split the original panel 4 into two smaller panels. Keep the labels **4A and 4B** while we discuss the layout so **5** still means the handshake. The split is settled. The framing of the two shots and the lettering are open.
+
+**1 · The landing.** Large, cinematic, full width. The spacecraft touches down. International flags whip violently in the displaced air. Hundreds of reporters, dignitaries, scientists and spectators crowd behind the barriers. Something humanity has dreamed about for centuries is finally happening. No dialogue.
+
+**2 · Humanity.** Tears stream down a scientist’s face. An excited reporter struggles to maintain professional composure. Phones go up. Keep the reporter who holds his notes in his teeth so he can operate his camera with both hands.
+
+**3 · The anticipation.** The ramp begins descending. Brilliant light spills from the opening. Earth’s representative steps forward and discreetly wipes his sweaty palm against his trousers in preparation for the historic handshake.
+
+> **Earth Representative** · On behalf of the people of Earth, I would like to welcome you to—
+
+**4A and 4B · The reveal.** One possible cut for the two smaller panels follows.
+
+- **4A.** Stay on the representative. He’s stopped speaking. Everyone is staring. Let the silence hang for one small panel.
+- **4B.** Show what they see. Two unmistakable Greys step out in impeccable suits, instantly recognizable as Mulder and Scully. For a full-length reveal use the [60% human / 40% Grey reference](../characters/README.md#shot-size). Mulder is practically bursting with excitement. He’s waited his entire life to deliver this line. Scully glances affectionately at him. She knows how much it means to him.
+
+> **Alien Mulder** · Greetings! We come in peace.
+
+**5 · The handshake.** Largest panel on the page. Mulder enthusiastically shakes the representative’s hand. Try the full exchange before cutting any of it.
+
+> **Alien Mulder** · Are you authorized to accept service on behalf of the inhabitants of this planet?
+>
+> **Earth Representative** · I… suppose so?
+>
+> **Alien Mulder** · WONDERFUL!
+>
+> **Alien Scully** · You've been served.
+
+**In the background, behind Mulder**, a small robot struggles to maneuver an enormous alien wheelbarrow down the ramp. Tekno wants the load to look just like the paperwork Earth lawyers bring to court. Show **stacks of actual paper and cardboard file boxes, with Post-it notes sticking out of the stacks and labels on the boxes**. Leave a clear stretch of ramp behind the robot. [See the handshake first, discover the paperwork a beat later.](../art/Terms-of-First-Contact-Art-Style-Draft.md#a-test-for-the-landing)
+
+The first load is only the index to the summary of the introduction. The box labels should be visible here. Save the moment we can read what the whole shipment contains, and the [cost of printing the rest](SCENES.md#the-paperwork), for later.
+
+**Proposed page turn.** Title and credits. *Terms of First Contact* · “We come in peace. You've been served.”
+
+Keep the [earlier two-page script](opening-draft.md) for later. The [landing site, recipient, balloon space and spacecraft](QUESTIONS.md#before-the-first-numbered-page) are still up for discussion.
 
 The rest of the case can unfold in stages. Only the opening is assigned to Book One so far.
 

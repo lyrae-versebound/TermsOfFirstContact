@@ -6,7 +6,7 @@
 
 ## Start here
 
-Open on the landing. Get the planet served. Don’t repeat Bell Labs, explain the whole patent case, or open with a long trip to Earth. The first numbered page is still available. Save the [earlier two-page script](opening-draft.md) for later. The current plan is a [one-page cold open](SCENES.md#service-on-earth). Reveal both lawyers in the penultimate panel. End on the handshake and service, with a robot wheeling a load of paper down the ramp behind them.
+Open on the landing. Get the planet served. Don’t repeat Bell Labs, explain the whole patent case, or open with a long trip to Earth. Save the [earlier two-page script](opening-draft.md) for later. The [current one-page outline](OUTLINE.md#page-one) splits the reveal into two smaller panels, 4A and 4B. Keep panel 5 for the handshake and service, with the robot wheeling stacks of paper and labeled cardboard file boxes covered in Post-its down the ramp. Start with the [four opening questions](QUESTIONS.md#before-the-first-numbered-page).
 
 Collaborate with Tekno on the scene and layout before generating new artwork. Start with the [approved art style guide](../art/Terms-of-First-Contact-Art-Style-Draft.md) and the [partners’ bios](CAST.md). Pick [each lawyer’s cosplay era](../characters/README.md#hair-and-costume-continuity) before drawing the reveal. Check both looks against the [hair continuity guide](../art/Terms-of-First-Contact-Hair-Continuity.md).
 

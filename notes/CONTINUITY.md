@@ -26,7 +26,7 @@ The prologue does not establish who owned the system in 1947. Keep the later acq
 
 | Thread | Set up | Payoff to protect |
 |---|---|---|
-| The service | A handshake, a robot and a wheelbarrow of actual paper. | [What’s in the load](SCENES.md#the-paperwork) can wait. The earlier hovering platform belongs to the saved two-page draft. |
+| The service | [Panel 5](OUTLINE.md#page-one) puts the handshake in front. Behind Mulder the robot wheels stacks of paper and cardboard file boxes down the ramp. Show the Post-its and box labels. | Save [what the labels say about the size of the filing](SCENES.md#the-paperwork) for later. The earlier hovering platform belongs to the saved two-page draft. |
 | The partners | He recognizes her costume every time. She sees him notice and waits. Mickey catches on almost immediately. | At [the signing](SCENES.md#the-signing) she takes his hand. He’s looking at the delegates. Her choice of a later season can tell the same story. |
 | Authority | The person who touched the metal, the person receiving service and the person arguing for Earth may all be different. | Being heard in court, defending the planet and surrendering individual rights are separate questions. |
 | The settlement | He welcomes protection for future generations. She follows the demand for universal coverage. | She discovers the motive first. Let him struggle to believe her before [Mickey advises him](CAST.md#michael-mickey-devino). |

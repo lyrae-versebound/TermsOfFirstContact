@@ -9,7 +9,7 @@
 | First purchase | Echo the prologue on [the first paid receipt](PUBLISHING.md#the-first-receipt) with “EARTH / FIRST BILLABLE USE.” |
 | Title | *Terms of First Contact*. Tagline “We come in peace. You've been served.” The alternative titles form a pool of possible chapter headings. |
 | Release order | Preserve the approved Bell Labs artwork. Label the reader edition *Prologue — Exhibit Earth*. Its single page is a self-contained teaser. Book One, Chapter One opens with the landing and Earth being served. |
-| Cold open | [One page](SCENES.md#service-on-earth). The crowd sees the two Greys in the penultimate panel. Finish on the handshake and service, with the robot and its wheelbarrow of paper behind them. Save the longer draft for later. |
+| Cold open | [One page, six panels](OUTLINE.md#page-one). Split the original reveal into two smaller panels, 4A and 4B. Keep 5 for the handshake and service. Behind Mulder, the robot’s wheelbarrow carries paper stacks and labeled cardboard file boxes with Post-its, just like an Earth lawyer’s paperwork. |
 | Art direction | Tekno approved the [illustrated art style guide](../art/Terms-of-First-Contact-Art-Style-Draft.md). Use the original teaser for ink, color, lettering and comic timing. |
 | Hair continuity | Use the [approved hair guide](../art/Terms-of-First-Contact-Hair-Continuity.md) for the default mid-series look. Check a named season against an episode frame for the character being described. |
 | Files | Use illustrated Markdown for guides and published pages. Embed shared artwork and apply [verified lossless compression](../art/README.md#lossless-compression) before the first push. |
