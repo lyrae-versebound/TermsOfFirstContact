@@ -1,0 +1,17 @@
+# Series decisions
+
+*Full spoilers · December 16, 2026*
+
+| Area | Current decision |
+|---|---|
+| Format | A multi-book graphic novel, electronic first. A website is a later project. Consider print if demand supports it. |
+| Title | *Terms of First Contact*. Tagline “We come in peace. You've been served.” The alternative titles form a pool of possible chapter headings. |
+| Release order | Preserve the approved Bell Labs artwork. Label the reader edition *Prologue — Exhibit Earth*. Its single page is a self-contained teaser. Book One, Chapter One opens with the landing and Earth being served. |
+| Attorneys | The young male-presenting lawyer is a trusting legal prodigy and devoted Earth fan. His female-presenting business partner is the investigative specialist. She enjoys playing his counterpart for him and wants more. He misses the hints. |
+| Earth’s counsel | Michael “Mickey” DeVino, newly retired former governor of Ohio. He is fictional. Keep his party unspecified, even when reporters press. He becomes Earth’s first intergalactically certified attorney. |
+| Judge | His species matures into judges. He is nearing retirement. Save his physical arrival for very late. He and DeVino become best friends after the case. |
+| Suit | A patent aggregator owns obsolete rights. Its private settlement objective stays hidden from the audience and both lawyers early on. |
+| Government | The Provisional United Earth Government exists solely for the lawsuit at first. Its temporary status becomes a lasting tradition across galaxies. |
+| Ending | Retain the retirement porch joke and the unanimous vote 100,000 years later as candidates. Their placement remains open. |
+
+The [original discussion](../origins/Founding-Conversation.md) records the route to these decisions, including superseded biographies and alternative scenes. The prologue change came after that conversation was archived.

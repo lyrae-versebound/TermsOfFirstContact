@@ -1,0 +1,22 @@
+# Artwork and editions
+
+| File | Use |
+|---|---|
+| [Original approved page](archive/exhibit-earth-original.png) | Preserved exactly as selected, including “Chapter One.” This is the archival copy. |
+| [Standalone prologue](prologue/exhibit-earth.png) | Reader art. The revised heading is “Prologue.” A generative lettering pass also introduced small drawing and texture variations. |
+| [Reading copy](../reading-copies/prologue/exhibit-earth.pdf) | Single-page PDF with an invisible text layer for searching. |
+| [Panel transcript](../story/prologue/exhibit-earth.md) | Text alternative, reading order, dialogue and sound effects. |
+
+## Visual direction
+
+The 1024 × 1536 prologue is a 2:3 portrait page. Ink rules and warm paper gutters keep the panels distinct. Warm light against a cold dusk establishes the lab. Violet, gold and deep blue carry the final cut to the register. Preserve that distinction when returning to either location.
+
+The chapter opener can use a different grid. Check the eye path at phone width, particularly on rows with two panels. Keep balloon tails unambiguous. Confirm all lettering against the script and retain a lossless master. Reassess the page dimensions, lettering, bleed and color for any later print edition.
+
+The prologue uses AI-generated illustration developed with Tekno. Reference the [character guide](../characters/README.md) before designing the visitors. Keep unreleased material separate from reader links.
+
+## SHA-256
+
+- Original PNG `f6809816879b05a18c78eabead79ff6ecd18b845098542e4ad68468b6e3a7628`
+- Prologue PNG `9d259bde26c1ad676ac1448af2ced79360561d76809675b6d4bdfde4ea8bac05`
+- Reading PDF `ca4b0ad36e1c470e4f7298573ed6267418786ea4a08e6ab635b9c0c0a972c05d`

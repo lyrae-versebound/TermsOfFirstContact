@@ -1,0 +1,14 @@
+# Local scratch notes
+/.local/
+
+# Editor and desktop files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Temporary production files
+*.tmp
+*.bak
+__pycache__/

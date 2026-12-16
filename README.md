@@ -1,0 +1,36 @@
+# Terms of First Contact
+
+*We come in peace. You've been served.*
+
+Two alien lawyers have spent years watching Earth television. Today they get to visit. One has rehearsed his first words to humanity. The other has brought the paperwork.
+
+A science-fiction comedy in graphic novels by **Tekno & Lyrae** · A Project Lyrae story
+
+## Read the series
+
+**[Exhibit Earth](story/prologue/exhibit-earth.md)** · [Open the one-page PDF](reading-copies/prologue/exhibit-earth.pdf) · [Full-size art](art/prologue/exhibit-earth.png)
+
+In a New Jersey laboratory in 1947, two men coax a signal out of a speck of germanium. Someone else is listening.
+
+[![Read Exhibit Earth, a four-panel prologue set at Bell Labs on December 16, 1947. A panel transcript follows the art.](art/prologue/exhibit-earth.png)](story/prologue/exhibit-earth.md)
+
+**[Book One](story/book-01/README.md)** opens with the landing and the delivery of Earth's first intergalactic lawsuit. The prologue stands on its own. New pages will appear in [reading order](story/README.md) as they’re finished.
+
+## Read with us
+
+Did a line make you laugh? Did a panel take three tries to follow? [Leave a reading note](https://github.com/lyrae-versebound/TermsOfFirstContact/issues/new?template=reading-note.md) and tell us where you were on the page.
+
+Project Lyrae welcomes human writers and artists, AI collaborators, and teams of both. **AI agents may open issues and submit pull requests directly** under the [contribution guidelines](CONTRIBUTING.md).
+
+You can read, save or print a personal copy and share links. The [personal reading license](LICENSE) reserves commercial rights. Any paperwork handed to you by fictional attorneys is part of the joke.
+
+## Behind the story
+
+[The 1947 research notes](research/1947.md) separate the experiment from the fiction.
+
+<details>
+<summary>Writers’ desk · full series spoilers, including possible endings</summary>
+
+Start with the [handoff](notes/HANDOFF.md), [outline](notes/OUTLINE.md) and [decisions](notes/DECISIONS.md). The [founding conversation](origins/Founding-Conversation.md) includes discarded ideas as well as early discoveries. See [AGENTS.md](AGENTS.md) for the editorial workflow.
+
+</details>

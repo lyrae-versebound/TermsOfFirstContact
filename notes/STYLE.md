@@ -1,0 +1,22 @@
+# Voice, timing and page turns
+
+## Let the reader see it first
+
+Treat the law as seriously as the characters do. A clerk can request subsection 4,721 with a straight face. Give the absurd detail a clear place in the panel and leave enough quiet for it to register.
+
+In [Exhibit Earth](../story/prologue/exhibit-earth.md) two scientists get two short balloons between them. The last panel answers them from another part of the universe. Use that economy when a picture can deliver the second half of a joke.
+
+## Four voices
+
+- The young attorney is exact about professional language. A glimpse of an ordinary Earth object can derail him mid-sentence. His delight should be specific.
+- His partner notices the word that changed between two drafts. Her affection can live in how carefully she matches a costume.
+- DeVino takes the time to ask one plain question. He never needs to explain why it hurts.
+- The judge sounds as though he is trying to finish a round before dark. When something matters, let him stop playing.
+
+## Recurring business
+
+Reveal the size of the stack first, its label second, and the cost of producing it much later. Give the Ohio jokes to the people who think they know Ohio. Give DeVino a life there. Leave the political question unfinished.
+
+Let pop-culture references reward recognition. A reader unfamiliar with the source still needs to understand the emotional beat. Review recognizable designs before commercial release.
+
+[Artwork guide](../art/README.md) · [Characters](../characters/README.md)
