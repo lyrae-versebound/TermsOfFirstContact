@@ -413,4 +413,6 @@ The porch and the vote are both saved. Decide together which closes the book and
 
 The reader has just made the same mistake as the person who picked up the metal. Keep this fictional notice separate from the [actual license](../LICENSE). The [first paid receipt](PUBLISHING.md#the-first-receipt) is a different callback, saved for the website.
 
+See [Future ideas](FUTURE-IDEAS.md#the-inside-front-cover) for the book version that also binds the reader’s descendants.
+
 [Cast](CAST.md) · [Case file](../worldbuilding/README.md) · [Open questions](QUESTIONS.md) · [Writers’ desk](HANDOFF.md)

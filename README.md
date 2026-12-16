@@ -39,6 +39,6 @@ Start with the [handoff](notes/HANDOFF.md), [outline](notes/OUTLINE.md) and [dec
 
 **Art** · [Artwork index](art/README.md) · [Illustrated style guide](art/Terms-of-First-Contact-Art-Style-Draft.md) · [Hair continuity guide](art/Terms-of-First-Contact-Hair-Continuity.md)
 
-**Publishing** · [Website plans and the first receipt](notes/PUBLISHING.md)
+**Publishing** · [Website plans and the first receipt](notes/PUBLISHING.md) · [Future ideas, including the inside front cover](notes/FUTURE-IDEAS.md)
 
 </details>

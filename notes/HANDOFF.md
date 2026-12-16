@@ -8,7 +8,9 @@
 
 Read the [full page-one script](book-01-page-01.md) first. Open at UN headquarters in New York City. Let the prepared landing area tell us the visitors were expected. The [Secretary-General](CAST.md#the-un-secretary-general) receives the papers and later recruits DeVino. Save the [earlier two-page script](opening-draft.md) for later.
 
-The welcome breaks off in panel 3. Hold the silent reaction in 4A. Reveal the Greys in 4B. Keep the original four balloons in panel 5, about 40% of the page, with the handshake in front and the robot struggling down the ramp behind Mulder. Pick up with [question 4, the spacecraft](QUESTIONS.md#before-the-first-numbered-page). The company car is a suggestion.
+The welcome breaks off in panel 3. Hold the silent reaction in 4A. Reveal the Greys in 4B. Keep the original four balloons in panel 5, about 40% of the page, with the handshake in front and the robot struggling down the ramp behind Mulder.
+
+Pick up with [question 4, the spacecraft](QUESTIONS.md#before-the-first-numbered-page). We’ve agreed it’s the intergalactic equivalent of a company car. Design its appearance together.
 
 Collaborate with Tekno on the scene and layout before generating new artwork. Start with the [approved art style guide](../art/Terms-of-First-Contact-Art-Style-Draft.md) and the [partners’ bios](CAST.md). Pick [each lawyer’s cosplay era](../characters/README.md#hair-and-costume-continuity) before drawing the reveal. Check both looks against the [hair continuity guide](../art/Terms-of-First-Contact-Hair-Continuity.md).
 
@@ -16,6 +18,7 @@ Choose the [approved portrait by shot size](../characters/README.md#shot-size). 
 
 ## Find a conversation again
 
+- [Future ideas](FUTURE-IDEAS.md) includes the inside front cover. By opening the book to read the notice, the reader has already agreed on behalf of their descendants and their entire species.
 - [Saved scenes and dialogue](SCENES.md) gathers the original pitch, alternate lines, visual jokes and courtroom exchanges. Start with [seven minutes](SCENES.md#seven-minutes), [the 1978 Ford Pinto](SCENES.md#the-1978-ford-pinto) or [the Tuesday argument](SCENES.md#we-received-our-translation-tuesday).
 - [Cast](CAST.md) covers the partners, DeVino, [the judge’s life cycle](CAST.md#a-species-of-lawyers-and-judges) and the client. Every member of his species aspires to the final stage, Judge. Leave the rest unsaid. His long larval career took him from playground disputes as a hatchling to major cases as an experienced attorney. The [rights hearing](SCENES.md#all-rise) is his first time presiding in person. The [continuity ledger](CONTINUITY.md#track-these-across-scenes) tracks who knows what and when a joke can pay off.
 - [The case file](../worldbuilding/README.md) follows the claims, settlement and provisional government. The company’s objective belongs in spoiler notes only. [The porch and the Alliance vote](SCENES.md#the-porch) are both in play. The last image and postscript order are open.

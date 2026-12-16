@@ -4,7 +4,7 @@
 
 The first three choices for the [one-page cold open](book-01-page-01.md) are settled. The ship lands at UN headquarters in New York. The [Secretary-General](CAST.md#the-un-secretary-general) receives the papers. The handshake keeps all four balloons and gets approximately 40% of the page.
 
-**Question 4 · The ship.** Is the most extraordinary craft humanity has ever seen the intergalactic equivalent of a company car? Save the possibility that Scully is mildly annoyed because the firm wouldn’t approve the upgrade to business class.
+**Question 4 · The ship.** The lawyers arrive in the intergalactic equivalent of a company car. What silhouette will give Earth a magnificent first contact? What small detail might give away the vehicle’s day job on a second look? Save the possibility that Scully is mildly annoyed because the firm wouldn’t approve the upgrade to business class.
 
 Before drawing, settle these details too.
 

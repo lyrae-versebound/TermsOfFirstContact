@@ -1,0 +1,29 @@
+# Future ideas
+
+*Writers’ desk · Series spoilers · Wording and placement open*
+
+## The inside front cover
+
+Give the reader exactly as much warning as the person who picked up the metal at Roswell.
+
+Put this on the inside front cover of the graphic novel. In the web edition, let the reader open the book and turn the cover to find it. In print, the binding takes care of the timing.
+
+> **IMPORTANT LEGAL NOTICE**
+>
+> By opening this book, you agree to all applicable terms and conditions on behalf of yourself, your descendants, and all present and future members of your species.
+>
+> If you do not agree to these terms, please refrain from opening this book.
+
+Set it as soberly as a copyright notice. Give the last sentence a paragraph of its own. No warning on the outside. No “I agree” button. By the time the reader gets to the instructions for declining, they’ve already opened the book.
+
+Keep the [original wording](SCENES.md#the-inside-cover) too. This draft picks up Tekno’s suggestion to include descendants, borrowing the language of [the inscription on the Roswell fragment](SCENES.md#the-writing-on-the-metal). Much later, the translation ends with “For a translation into your native language, please touch the symbol below.” Let the reader turn back to the front cover on their own.
+
+The notice is part of the fiction. The [actual reading license](../LICENSE) stays separate.
+
+## Other ideas to come back to
+
+- [The first paid receipt](PUBLISHING.md#the-first-receipt) gives the reader their own version of the last panel of *Exhibit Earth*.
+- [Inside the ship](opening-draft.md), she straightens his tie. “How do I look?” / “Season four.”
+- [Why never Leia?](CAST.md#why-never-leia) He knows exactly who Mara Jade is. He still has to ask.
+
+[Writers’ desk](HANDOFF.md) · [Saved scenes and dialogue](SCENES.md) · [Publishing plans](PUBLISHING.md)
