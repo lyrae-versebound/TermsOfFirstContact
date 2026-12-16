@@ -53,7 +53,7 @@ Hold each cut and outfit across changes in camera distance. The 50/50 and 60/40 
 |---|---|---|
 | The partners | Use the sheets above in their default forms. | What carries across other transformations? |
 | [DeVino](../notes/CAST.md#michael-mickey-devino) | Older Ohioan, glasses, comfortable in a crowded hearing room. Recently retired governor. | Fictional features, personal effects, court clothes and retirement clothes. |
-| [Judge](../notes/CAST.md#the-presiding-judge) | Cropped recordings on an apparent throne, brief live calls from the golf course. | Anatomy from [larval attorney to judge](../notes/CAST.md#a-species-of-lawyers-and-judges). Save the full ceremonial figure for his late return to Earth. |
+| [Judge](../notes/CAST.md#the-presiding-judge) | Cropped recordings on an apparent throne, brief live calls from the golf course. | Anatomy from [larval attorney to judge](../notes/CAST.md#a-species-of-lawyers-and-judges). Save the full ceremonial figure for the first time he presides in person, late in the case. |
 
 ## Before a turnaround becomes a reference
 

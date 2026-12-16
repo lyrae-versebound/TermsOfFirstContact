@@ -102,7 +102,7 @@ Within **one lifetime**, the legal roles follow the individual’s development.
 | Between hatching and the bench | We haven’t named any intervening stages or assigned them jobs. |
 | Final life stage | **Every member of the species becomes a judge.** Reaching the bench is a biological milestone. Retirement can follow. |
 
-His last visit to Earth was as a newly hatched larva. Save his return for **very late in this case**. The circumstances of that first visit, whose playground it was and what anyone on Earth knew remain open. Keep the species’ evolutionary history separate from the judge’s own age.
+The last time he **set foot in a courtroom**, he was a larval attorney prosecuting playground disputes. Becoming a judge gave him the option to preside remotely. He took it. He’s conducted every hearing that way ever since.
 
 ### In court, more or less
 
@@ -110,7 +110,7 @@ He’s an exceptionally good judge. In the [early sketch](../origins/Founding-Co
 
 - **Recordings.** He reviews the proceedings remotely at tremendous speed, usually on his species’ equivalent of a toilet. For several chapters the ornate apparatus looks like a judicial throne. Then widen the shot just enough to include the paper dispenser and a little magazine rack.
 - **Live appearances.** A quick holographic call, usually from the intergalactic equivalent of a golf course. Keep the club, caddy, mute button and [conference notices](SCENES.md#the-nine-iron) available for sight gags.
-- **In person.** Save the full ceremonial figure for [the argument about personal rights](SCENES.md#all-rise). Let even the two alien lawyers be astonished.
+- **In person.** Very late in the case, he walks into the courtroom on Earth for [the argument about personal rights](SCENES.md#all-rise). It’s the first time he’s ever presided in person. Even the two alien lawyers are astonished.
 
 ### How DeVino gets his attention
 
@@ -120,7 +120,7 @@ He’s an exceptionally good judge. In the [early sketch](../origins/Founding-Co
 | Golf | Rules between shots | Postpones tee times | Cancels tournaments |
 | Earth | Forgets its name | Learns the terminology | Reads human law for pleasure |
 | DeVino | “The indigenous representative” | “Counsel” | “Michael” in private after the case |
-| Location | Hologram from the course | Sometimes his actual chambers | On Earth, in robes |
+| Location | Hologram from the course | Sometimes calls from chambers | In the courtroom on Earth, in robes |
 
 [The Tuesday argument](SCENES.md#we-received-our-translation-tuesday) is the working moment he hands off his club. Respect grows during the proceedings. **They become best friends only after the case.** Give the two retirees time on an Ohio porch to complain about what’s happened to their profession.
 

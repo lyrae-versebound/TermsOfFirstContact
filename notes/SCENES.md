@@ -365,7 +365,7 @@ The investigator has to make the connection herself. When her partner can finall
 
 ## All rise
 
-The doors open on Earth. The bailiff looks terrified. For the first time in these proceedings, the judge is [physically in the room](../origins/Founding-Conversation.md#the-judges-character-arc).
+The courtroom doors open on Earth. The bailiff looks terrified. The last time [the judge](CAST.md#in-court-more-or-less) walked into a courtroom, he was a larva prosecuting playground disputes. Today, for the first time in his judicial career, he’s [physically in the room](../origins/Founding-Conversation.md#the-judges-character-arc).
 
 > **Bailiff** · ALL RISE!
 

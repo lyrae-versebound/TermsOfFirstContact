@@ -19,7 +19,6 @@
 ## The judge and the two attorneys
 
 - What originally made [the judge’s species](CAST.md#a-species-of-lawyers-and-judges) so well suited to intergalactic law? Do we ever show stages between larval attorney and judge?
-- What brought him to Earth as a newly hatched larva? Whose playground disputes did he prosecute? How much, if anything, do humans know about that visit?
 - What does Mickey say once the young lawyer believes his partner? What can he offer as a father figure while he still represents Earth?
 
 ## Later
