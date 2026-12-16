@@ -37,7 +37,7 @@ Start with the [handoff](notes/HANDOFF.md), [outline](notes/OUTLINE.md) and [dec
 
 **Characters** · [Bios](notes/CAST.md) · [Approved portraits](characters/README.md#shot-size) · [Hair and costume notes](characters/README.md#hair-and-costume-continuity)
 
-**Art** · [Artwork index](art/README.md) · [Illustrated style guide](art/Terms-of-First-Contact-Art-Style-Draft.md) · [Hair continuity guide](art/Terms-of-First-Contact-Hair-Continuity.md)
+**Art** · [Artwork index](art/README.md) · [The Class-7 saucer](notes/class-7.md) · [Illustrated style guide](art/Terms-of-First-Contact-Art-Style-Draft.md) · [Hair continuity guide](art/Terms-of-First-Contact-Hair-Continuity.md)
 
 **Publishing** · [Website plans and the first receipt](notes/PUBLISHING.md) · [Future ideas, including the inside front cover](notes/FUTURE-IDEAS.md)
 

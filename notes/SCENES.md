@@ -68,6 +68,10 @@ He hands over the documents.
 
 **Saved for later.** The [two-page version](opening-draft.md) has the reporter holding his notes in his teeth, the tie straightening, “How do I look?” / “Season four.” and the carton marked “INDEX TO THE SUMMARY OF THE INTRODUCTION / Volume 1.” Its hovering platform and page turn belong to that version. Keep the robot and wheelbarrow for the cold open.
 
+### The ship is cosplaying too
+
+In [the Class-7 flashback](class-7.md#the-flashback), she waits out his first answer. “I didn't want to disappoint them.” He misses the smile. Much later, [the law firm’s parking lot](class-7.md#the-parking-lot) gets one sound effect and two little amber lights.
+
 ## It’s Earth
 
 [Why they took the case](../origins/Founding-Conversation.md#why-nobody-else-would-take-the-case). The exact count and the senior partners belong to this version.

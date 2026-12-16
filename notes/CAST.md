@@ -13,6 +13,8 @@
 
 Every other firm approached about suing Earth turned it down. He jumped at it. In the [draft exchange](SCENES.md#its-earth), his entire argument for taking the assignment comes down to two words. “It’s *Earth*.” He’s spent years studying the place, and now he gets to shake hands with a human. He has rehearsed what to say.
 
+He’s even [put in a request for a flying saucer](class-7.md#the-flashback). The firm could have given them a significantly newer model. “It's their first contact. They've been drawing flying saucers for eighty years.” He looks genuinely concerned. “I didn't want to disappoint them.”
+
 He’s a **young prodigy in comparative interspecies law**. He can find an obscure precedent, build a case around it and sell it to a court. His brief has to work under intergalactic law, international agreements and each country’s domestic laws, right down to the [municipal ordinances](SCENES.md#cleveland). He’s delighted that a single species on a single planet has managed to make this so difficult.
 
 He knows he works for a greedy patent troll. He believes even this client deserves the best representation he can give. He can fight hard for a point and beam at the human who beats him on it. He’d be honored to be served with an Earth countersuit. He might ask for an autograph.
@@ -30,6 +32,8 @@ He notices every choice she makes as Scully. He can tell when she’s matched hi
 ## His business partner · “Alien Scully”
 
 She considers the case a waste of time and has already packed. She’s going for him.
+
+When she asks why he specifically requested a Class-7, he gives her the same answer he gave her about taking the case. “It's *Earth*.” This time she waits. When he tells her the rest, [she gives him that little affectionate smile](class-7.md#the-flashback) when he isn't looking.
 
 She’s his equal. Her specialties are corporate law, contracts, forensic accounting and investigation. She knows how executives think and where a drafter can hide a fortune in a few harmless words. He wants to know what the law says. She wants to know what people are trying to get away with.
 

@@ -2,7 +2,7 @@
 
 *Chapter One · Cold open · Tekno & Lyrae · December 16, 2026*
 
-**Working script for the writers, artist and letterer.** One page, six panels, six speech balloons. The dialogue and the order of the reveals are agreed. The spacecraft design and the finished artwork are still open.
+**Working script for the writers, artist and letterer.** One page, six panels, six speech balloons. The dialogue, reveal order and [Class-7 design](class-7.md) are agreed. The finished artwork is still open.
 
 [Panel script](#panel-script) · [Page turn](#page-turn) · [What to catch on a second reading](#what-to-catch-on-a-second-reading) · [Art and lettering](#art-and-lettering) · [Saved for later](#saved-for-later)
 
@@ -20,7 +20,7 @@ Keep Tekno’s numbering. The original fourth panel splits into **4A** and **4B*
 
 *Large, cinematic, full width. No dialogue.*
 
-United Nations headquarters, New York City. The spacecraft touches down.
+United Nations headquarters, New York City. The [Class-7](class-7.md#the-exterior) touches down. Its three supports emerge from seemingly solid metal. The hatch stays closed. International flags ripple in reflection across the curved silver underside.
 
 The displaced air snaps a whole row of international flags horizontal. Hundreds of people have gathered around the designated landing area. Dignitaries in position. Scientists and spectators behind barriers. Television cameras trained on the ship from a packed press enclosure.
 
@@ -40,7 +40,7 @@ Everyone wants a record of the next few seconds.
 
 ### 3 · The anticipation
 
-*The ramp descends. Brilliant light spills through the opening.*
+*The broad ramp descends. Brilliant golden-white light spills through the opening.*
 
 The [Secretary-General](CAST.md#the-un-secretary-general) steps forward. He’s an accomplished diplomat, dignified and visibly moved. He’s about to become the first human to welcome representatives of an extraterrestrial civilization on behalf of Earth.
 
@@ -178,7 +178,7 @@ At phone width, follow the tails in order from Mulder to the Secretary-General, 
 
 ## Saved for later
 
-- **Question 4, the spacecraft.** Imagine humanity witnessing the most technologically extraordinary vehicle it has ever encountered. To the lawyers it’s the intergalactic equivalent of a company car. [The look of the ship](QUESTIONS.md#before-the-first-numbered-page) is still open. Keep one possible joke for later. Scully is mildly annoyed because the firm wouldn’t approve the upgrade to business class.
+- **Question 4, the spacecraft.** Humanity witnesses the most technologically extraordinary vehicle it has ever encountered. To the lawyers it’s the intergalactic equivalent of a company car. Save [the flashback and the parking lot](class-7.md#the-ship-is-cosplaying-too) for later. The business-class upgrade joke remains a separate possibility.
 - **Other landing sites we considered.** Roswell would return the lawyers to the scene of the alleged infringement. The White House lawn would let Mulder live out a favorite science-fiction image. The Hague appealed to the lawyers in them. An Ohio cornfield would start the Ohio jokes embarrassingly early. We chose the UN in New York.
 - **The earlier two-page version.** Keep [the moment inside the ship](opening-draft.md) when she straightens his tie. “How do I look?” / “Season four.” The smile he gives her is worth every episode. The reporter with the notes in his teeth made it into this opening. The hovering platform and the close-up of the label belong to the earlier draft.
 - **The shorter question.** “Are you authorized to accept service on their behalf?” would bring the handshake down to sixteen words. Keep it with the alternatives. The full version above is the one to letter.

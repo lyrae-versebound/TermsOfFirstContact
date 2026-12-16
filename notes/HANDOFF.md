@@ -10,7 +10,7 @@ Read the [full page-one script](book-01-page-01.md) first. Open at UN headquarte
 
 The welcome breaks off in panel 3. Hold the silent reaction in 4A. Reveal the Greys in 4B. Keep the original four balloons in panel 5, about 40% of the page, with the handshake in front and the robot struggling down the ramp behind Mulder.
 
-Pick up with [question 4, the spacecraft](QUESTIONS.md#before-the-first-numbered-page). We’ve agreed it’s the intergalactic equivalent of a company car. Design its appearance together.
+Tekno approved [the Class-7 design and both later scenes](class-7.md). Review the concept art together before selecting a reference. Check the silhouette and the flags reflected in the hull, then the space for the wheelbarrow on the open ramp. Keep Mulder’s explanation and the parking lot out of the landing.
 
 Collaborate with Tekno on the scene and layout before generating new artwork. Start with the [approved art style guide](../art/Terms-of-First-Contact-Art-Style-Draft.md) and the [partners’ bios](CAST.md). Pick [each lawyer’s cosplay era](../characters/README.md#hair-and-costume-continuity) before drawing the reveal. Check both looks against the [hair continuity guide](../art/Terms-of-First-Contact-Hair-Continuity.md).
 

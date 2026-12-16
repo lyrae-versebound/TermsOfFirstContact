@@ -47,7 +47,7 @@ The first load is only the index to the summary of the introduction. The box lab
 
 **Proposed page turn.** Title and credits. *Terms of First Contact* · “We come in peace. You've been served.”
 
-Keep the [earlier two-page script](opening-draft.md) for later. Discuss [the spacecraft](QUESTIONS.md#before-the-first-numbered-page) next. Check the [lettering at phone size](book-01-page-01.md#reading-the-last-panel) once the page is drawn.
+Follow the [Class-7 staging notes](class-7.md#back-at-the-un). Save [why Mulder chose the saucer](class-7.md#the-flashback), the [parking lot](class-7.md#the-parking-lot) and the [earlier two-page script](opening-draft.md) for later. Check the [lettering at phone size](book-01-page-01.md#reading-the-last-panel) once the page is drawn.
 
 The rest of the case can unfold in stages. Only the opening is assigned to Book One so far.
 

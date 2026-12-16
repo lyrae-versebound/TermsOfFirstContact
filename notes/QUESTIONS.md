@@ -2,9 +2,9 @@
 
 ## Before the first numbered page
 
-The first three choices for the [one-page cold open](book-01-page-01.md) are settled. The ship lands at UN headquarters in New York. The [Secretary-General](CAST.md#the-un-secretary-general) receives the papers. The handshake keeps all four balloons and gets approximately 40% of the page.
+The first four choices for the [one-page cold open](book-01-page-01.md) are settled. The ship lands at UN headquarters in New York. The [Secretary-General](CAST.md#the-un-secretary-general) receives the papers. The handshake keeps all four balloons and gets approximately 40% of the page. Mulder specifically requested the [Class-7 flying saucer](class-7.md).
 
-**Question 4 · The ship.** The lawyers arrive in the intergalactic equivalent of a company car. What silhouette will give Earth a magnificent first contact? What small detail might give away the vehicle’s day job on a second look? Save the possibility that Scully is mildly annoyed because the firm wouldn’t approve the upgrade to business class.
+**Concept art review.** Which drawing should become the reference? Can we see the reflected flags on the curved underside and still recognize the saucer at phone width? Is there room on the ramp for the robot’s entire load?
 
 Before drawing, settle these details too.
 
@@ -28,6 +28,7 @@ Before drawing, settle these details too.
 
 ## Later
 
+- Where do we hear [why he chose the saucer](class-7.md#the-flashback)? How long do we wait before showing [the firm’s parking lot](class-7.md#the-parking-lot)?
 - Is this the judge’s last case? How does the hearing on personal rights affect the outcome without deciding every future case for every species?
 - Does the porch close the final book, with the Alliance as a postscript, or does the vote get the final page?
 - Before a commercial edition, which creative contributions and third-party references need clearance or replacement?

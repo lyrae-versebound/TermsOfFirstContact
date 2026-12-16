@@ -24,6 +24,8 @@ The notice is part of the fiction. The [actual reading license](../LICENSE) stay
 
 - [The first paid receipt](PUBLISHING.md#the-first-receipt) gives the reader their own version of the last panel of *Exhibit Earth*.
 - [Inside the ship](opening-draft.md), she straightens his tie. “How do I look?” / “Season four.”
+- [Why a flying saucer?](class-7.md#the-flashback) A. Scully knows they could have had a significantly newer model. Wait for the rest of his answer.
+- [The firm’s parking lot](class-7.md#the-parking-lot) · Hundreds of nearly identical saucers. **BWEEP-BWEEP!** Two little amber lights flash about thirty rows away.
 - [Why never Leia?](CAST.md#why-never-leia) He knows exactly who Mara Jade is. He still has to ask.
 
 [Writers’ desk](HANDOFF.md) · [Saved scenes and dialogue](SCENES.md) · [Publishing plans](PUBLISHING.md)
