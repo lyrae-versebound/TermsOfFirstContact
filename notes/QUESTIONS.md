@@ -2,10 +2,8 @@
 
 ## Before the first numbered page
 
-For the [one-page cold open](OUTLINE.md#page-one), work through these together.
+The first two choices for the [one-page cold open](OUTLINE.md#page-one) are settled. The ship lands at UN headquarters in New York and the [Secretary-General](CAST.md#the-un-secretary-general) receives the papers.
 
-1. **Landing site.** United Nations headquarters in New York or somewhere unexpected?
-2. **Recipient.** Does a fictional UN Secretary-General accept the papers? Who later challenges that person’s authority to accept service for Earth?
 3. **The handshake.** Can the full four-balloon exchange fit in the bottom third of the page or a little more? Check at phone size. Leave the robot, paper stacks, labeled cardboard boxes and Post-its visible behind Mulder.
 4. **The ship.** Is the most extraordinary craft humanity has ever seen the intergalactic equivalent of a company car? Save the possibility that Scully is mildly annoyed because the firm wouldn’t approve the upgrade to business class.
 
@@ -16,6 +14,7 @@ Before drawing, settle these details too.
 
 ## Before the legal argument
 
+- Who challenges the Secretary-General’s authority to accept service? How does he persuade DeVino to come out of retirement?
 - Who first touched the fragment in the fictional account? Which language could they understand? When was a usable translation delivered?
 - What authority supports a single hearing across jurisdictions? What does Earth actually authorize DeVino to do?
 - What rights did the client buy, when, and how much of the claim survives cancellation of a license?

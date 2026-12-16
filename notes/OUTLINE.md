@@ -16,26 +16,26 @@ Play the [landing and service](SCENES.md#service-on-earth) like a television col
 
 *Working outline · Six panels on one page.* Tekno split the original panel 4 into two smaller panels. Keep the labels **4A and 4B** while we discuss the layout so **5** still means the handshake. The split is settled. The framing of the two shots and the lettering are open.
 
-**1 · The landing.** Large, cinematic, full width. The spacecraft touches down. International flags whip violently in the displaced air. Hundreds of reporters, dignitaries, scientists and spectators crowd behind the barriers. Something humanity has dreamed about for centuries is finally happening. No dialogue.
+**1 · The landing.** Large, cinematic, full width. The spacecraft touches down at United Nations headquarters in New York City. International flags whip violently in the displaced air. Hundreds of reporters, dignitaries, scientists and spectators crowd behind the barriers. The press pens are in place. A ceremonial red carpet ends exactly where the ramp will touch down. Something humanity has dreamed about for centuries is finally happening. No dialogue.
 
 **2 · Humanity.** Tears stream down a scientist’s face. An excited reporter struggles to maintain professional composure. Phones go up. Keep the reporter who holds his notes in his teeth so he can operate his camera with both hands.
 
-**3 · The anticipation.** The ramp begins descending. Brilliant light spills from the opening. Earth’s representative steps forward and discreetly wipes his sweaty palm against his trousers in preparation for the historic handshake.
+**3 · The anticipation.** The ramp begins descending. Brilliant light spills from the opening. The [UN Secretary-General](CAST.md#the-un-secretary-general) steps forward and discreetly wipes his sweaty palm against his trousers in preparation for the historic handshake.
 
-> **Earth Representative** · On behalf of the people of Earth, I would like to welcome you to—
+> **Secretary-General** · On behalf of the people of Earth, I would like to welcome you to—
 
 **4A and 4B · The reveal.** One possible cut for the two smaller panels follows.
 
-- **4A.** Stay on the representative. He’s stopped speaking. Everyone is staring. Let the silence hang for one small panel.
+- **4A.** Stay on the Secretary-General. He’s stopped speaking. Everyone is staring. Let the silence hang for one small panel.
 - **4B.** Show what they see. Two unmistakable Greys step out in impeccable suits, instantly recognizable as Mulder and Scully. For a full-length reveal use the [60% human / 40% Grey reference](../characters/README.md#shot-size). Mulder is practically bursting with excitement. He’s waited his entire life to deliver this line. Scully glances affectionately at him. She knows how much it means to him.
 
 > **Alien Mulder** · Greetings! We come in peace.
 
-**5 · The handshake.** Largest panel on the page. Mulder enthusiastically shakes the representative’s hand. Try the full exchange before cutting any of it.
+**5 · The handshake.** Largest panel on the page. Mulder enthusiastically shakes the Secretary-General’s hand. Try the full exchange before cutting any of it.
 
 > **Alien Mulder** · Are you authorized to accept service on behalf of the inhabitants of this planet?
 >
-> **Earth Representative** · I… suppose so?
+> **Secretary-General** · I… suppose so?
 >
 > **Alien Mulder** · WONDERFUL!
 >
@@ -47,13 +47,13 @@ The first load is only the index to the summary of the introduction. The box lab
 
 **Proposed page turn.** Title and credits. *Terms of First Contact* · “We come in peace. You've been served.”
 
-Keep the [earlier two-page script](opening-draft.md) for later. The [landing site, recipient, balloon space and spacecraft](QUESTIONS.md#before-the-first-numbered-page) are still up for discussion.
+Keep the [earlier two-page script](opening-draft.md) for later. The [balloon space and spacecraft](QUESTIONS.md#before-the-first-numbered-page) are still up for discussion.
 
 The rest of the case can unfold in stages. Only the opening is assigned to Book One so far.
 
 ## Longer arc · proposed sequence
 
-1. **Every country for itself.** Governments blame the United States for Roswell and seek individual exemptions. The prodigy takes their arguments apart jurisdiction by jurisdiction. An international defense committee starts to look like a good idea.
+1. **Every country for itself.** Governments blame the United States for Roswell and seek individual exemptions. The prodigy takes their arguments apart jurisdiction by jurisdiction. The Secretary-General helps organize a common defense and recruits Michael DeVino while his own authority to accept service is under scrutiny.
 2. **Who speaks for Earth?** Recently retired Ohio governor Michael DeVino [tests the plaintiff’s standard for representation](SCENES.md#considerably-overqualified). In that draft the plaintiff says a rancher bound Earth in 1947. After saying “No” three times in a row, opposing counsel happily withdraws the objection. Mickey wins provisional admission. He later sits the exam anyway.
 3. **The small print.** Test the license, translation, chain of title and patents separately. The [Tuesday argument](SCENES.md#we-received-our-translation-tuesday) could cost the judge an afternoon of golf. For the first time, that’s his idea.
 4. **The Earth Convention.** Mulder finds a procedure that could reduce Earth’s exposure, win recognition for the planet and give him a single defendant. He helps the defense understand how to use it. Everyone agrees the Provisional United Earth Government is temporary, solely for the lawsuit. [At the signing](SCENES.md#the-signing), he’s watching one of humanity’s oldest science-fiction dreams come true. She takes his hand.

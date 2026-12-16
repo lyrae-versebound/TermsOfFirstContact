@@ -72,6 +72,22 @@ She sighs and slowly shakes her head. End on her face.
 
 If we use the [earlier Han Solo and Leia pairing](../origins/Founding-Conversation.md#the-morphic-field-manipulators) first, give him one extra clause. “How come you never turn into Leia **when I’m Luke**?”
 
+## The UN Secretary-General
+
+*Recurring character · Fictional · Name open*
+
+He’s a dignified, intelligent, accomplished diplomat. He’s spent his whole career preparing for historic negotiations. Now he gets to be the first human to welcome extraterrestrials on behalf of Earth. It means as much to him as the handshake means to Mulder.
+
+Representatives of dozens of nations have pored over his [welcoming remarks](OUTLINE.md#page-one) and approved every word. The first seven will occupy attorneys for years.
+
+> “On behalf of the people of Earth…”
+
+Everyone listening hears a historic greeting. Mulder hears those seven words and thinks he’s found his guy.
+
+For the first several chapters the Secretary-General keeps coming back to the precise authority he was given. He was authorized to **welcome** extraterrestrials on behalf of humanity. Whether that extended to **accepting service** for the entire species is very much in dispute.
+
+He helps organize Earth’s initial legal defense. **He’s the one who recruits [Michael “Mickey” DeVino](#michael-mickey-devino).** How he persuades a man who’s just retired to take the case is still open.
+
 ## Michael “Mickey” DeVino
 
 He had **just** retired from politics as governor of Ohio. He was assured this assignment would be temporary. Michael “Mickey” DeVino is fictional, with an affectionate nod to Mike DeWine. Leave his party unstated, even in narration. Let a reporter try twice. [Save the third try for the judge.](SCENES.md#the-porch)

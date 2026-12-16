@@ -10,6 +10,8 @@
 | Title | *Terms of First Contact*. Tagline “We come in peace. You've been served.” The alternative titles form a pool of possible chapter headings. |
 | Release order | Preserve the approved Bell Labs artwork. Label the reader edition *Prologue — Exhibit Earth*. Its single page is a self-contained teaser. Book One, Chapter One opens with the landing and Earth being served. |
 | Cold open | [One page, six panels](OUTLINE.md#page-one). Split the original reveal into two smaller panels, 4A and 4B. Keep 5 for the handshake and service. Behind Mulder, the robot’s wheelbarrow carries paper stacks and labeled cardboard file boxes with Post-its, just like an Earth lawyer’s paperwork. |
+| Landing site | Mulder picks UN headquarters in New York City. It brings the world’s representatives together in the country where the alleged infringement began. Imply advance notice only through the prepared landing area. |
+| Recipient | The [fictional UN Secretary-General](CAST.md#the-un-secretary-general) receives the papers. His authority to accept service for Earth is disputed. He returns to help organize the defense and personally recruits DeVino. |
 | Art direction | Tekno approved the [illustrated art style guide](../art/Terms-of-First-Contact-Art-Style-Draft.md). Use the original teaser for ink, color, lettering and comic timing. |
 | Hair continuity | Use the [approved hair guide](../art/Terms-of-First-Contact-Hair-Continuity.md) for the default mid-series look. Check a named season against an episode frame for the character being described. |
 | Files | Use illustrated Markdown for guides and published pages. Embed shared artwork and apply [verified lossless compression](../art/README.md#lossless-compression) before the first push. |

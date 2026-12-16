@@ -18,8 +18,9 @@ The prologue does not establish who owned the system in 1947. Keep the later acq
 |---|---|---|
 | Young lawyer | The client buys obsolete patents. He knows the brief and which version of Scully his partner chose. | The hidden commercial objective and the feelings behind her fondness for later years |
 | Partner | The stated terms of the engagement, his enthusiasm and her own hopes for the partnership | Why the company insists on total coverage |
-| Public on Earth | No official extraterrestrial contact yet | The visitors’ profession, the suit and its scale |
-| DeVino | He has retired | How short his retirement will be |
+| Public on Earth | A crowd has gathered at UN headquarters in New York for the first official welcome. | The visitors’ profession, the suit and its scale |
+| [Secretary-General](CAST.md#the-un-secretary-general) | His mandate covers welcoming the visitors on behalf of humanity. | How often he’ll have to explain those first seven words after receiving the papers |
+| DeVino | He has retired | The Secretary-General will recruit him to represent Earth. |
 | Judge | Lawsuits like this are generally tedious | What the human advocate will bring to this one |
 
 ## Track these across scenes
@@ -28,7 +29,7 @@ The prologue does not establish who owned the system in 1947. Keep the later acq
 |---|---|---|
 | The service | [Panel 5](OUTLINE.md#page-one) puts the handshake in front. Behind Mulder the robot wheels stacks of paper and cardboard file boxes down the ramp. Show the Post-its and box labels. | Save [what the labels say about the size of the filing](SCENES.md#the-paperwork) for later. The earlier hovering platform belongs to the saved two-page draft. |
 | The partners | He recognizes her costume every time. She sees him notice and waits. Mickey catches on almost immediately. | At [the signing](SCENES.md#the-signing) she takes his hand. He’s looking at the delegates. Her choice of a later season can tell the same story. |
-| Authority | The person who touched the metal, the person receiving service and the person arguing for Earth may all be different. | Being heard in court, defending the planet and surrendering individual rights are separate questions. |
+| Authority | The Secretary-General receives the papers and recruits DeVino. Who first touched the metal in 1947 remains open. | Welcoming the visitors, accepting service, arguing for Earth and signing away individual rights each raise a different question of authority. |
 | The settlement | He welcomes protection for future generations. She follows the demand for universal coverage. | She discovers the motive first. Let him struggle to believe her before [Mickey advises him](CAST.md#michael-mickey-devino). |
 | The judge’s species | Every hatchling aspires to reach the [final stage](CAST.md#a-species-of-lawyers-and-judges). | Let the audience notice that nobody ever says what happens to those who don’t. |
 | The judge | Playground disputes belong to his first days as a hatchling. By his last courtroom appearance he was an experienced attorney handling major cases, still a larva. He chose remote hearings when he became a judge. | Keep the throne tightly framed at first. Watch [his attention change](CAST.md#how-devino-gets-his-attention). Even live hearings are remote until he walks into court on Earth for the rights argument. |
