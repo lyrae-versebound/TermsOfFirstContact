@@ -51,7 +51,7 @@ Their exceptional aptitude for intergalactic law predates their long professiona
 
 **The larval stage lasts long enough for a full legal career.** [Our presiding justice](../notes/CAST.md#a-species-of-lawyers-and-judges) prosecuted playground disputes as a new hatchling. He was still a larva when he went on to argue much bigger cases in court.
 
-Every member of the species becomes a judge in the final stage of life. That gave him the option to work remotely. He took it for every hearing until the rights argument on Earth.
+Every member of the species aspires to reach the final life stage, Judge. When our judge reached it, he gained the option to work remotely. He took it for every hearing until the rights argument on Earth.
 
 ## What the settlement would buy
 

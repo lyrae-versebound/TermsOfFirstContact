@@ -100,7 +100,9 @@ Within **one lifetime**, the legal roles follow the individual’s development.
 |---|---|
 | Newly hatched larva | Already an **attorney**. His first cases were playground disputes. |
 | Later in the same long larval stage | He took on bigger and more complex cases as he gained experience. By his last appearance in court as a larva, he was a seasoned attorney. |
-| Final life stage | **Every member of the species becomes a judge.** Reaching the bench is a biological milestone. Retirement can follow. |
+| Judge | **Judge is the final life stage.** Every member of the species aspires to reach it. |
+
+**For the writers.** Be precise about that word “aspires.” Leave conspicuously unsaid what happens to those who never reach the bench.
 
 Becoming a judge gave him the option to preside remotely. He took it. By the time Earth gets served, he hasn’t set foot in a courtroom since his days arguing cases as an attorney.
 
