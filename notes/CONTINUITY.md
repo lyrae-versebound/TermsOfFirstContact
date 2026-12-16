@@ -10,7 +10,7 @@
 
 ## At the opening of Book One
 
-For the first reveal, use the [official 50/50 character sheets](../characters/README.md). These are production references. The lawyers have yet to appear on a released page.
+For the first reveal, use the [approved references by shot size](../characters/README.md#shot-size). A wide shot at 60% human / 40% Grey can cut straight to a 50/50 close-up. The lawyers keep the same Morphic Field settings throughout. They have yet to appear on a released page.
 
 The prologue does not establish who owned the system in 1947. Keep the later acquisition of old rights possible.
 

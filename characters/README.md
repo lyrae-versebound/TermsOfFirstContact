@@ -2,24 +2,34 @@
 
 *Approved by Tekno · December 16, 2026 · Default cosplay*
 
-Use these two sheets together for the lawyers’ first appearance. Each shows a close portrait and a full-length pose. Both original PNGs are 1536 × 1024. Select a sheet for full resolution.
+Use these two sheets together for the lawyers’ features, clothing and accessories. Each shows a close portrait and a full-length pose. Both original PNGs are 1536 × 1024. Select a sheet for full resolution. For faces, choose the reference by [shot size](#shot-size).
 
 | [Alien Mulder · 50% Grey / 50% Mulder](../art/characters/alien-mulder-50-50.png) | [Alien Scully · 50% Grey / 50% Scully](../art/characters/alien-scully-50-50.png) |
 |---|---|
 | [![Mulder in a navy suit, adjusting his patterned tie as he carries a briefcase down the ramp.](../art/characters/alien-mulder-50-50.png)](../art/characters/alien-mulder-50-50.png) | [![Scully in a dark pantsuit, head tilted and arms folded at the foot of the ramp.](../art/characters/alien-scully-50-50.png)](../art/characters/alien-scully-50-50.png) |
 | Swept chestnut hair, defined nose, cheek mole, crooked half-smile. Pale blue shirt, burgundy tie, worn leather briefcase. | Side-parted copper bob, arched brow, sculpted cheekbones, muted red lips. Ivory blouse, small gold studs and a fine cross necklace. |
 
-## Approved close-up
+## Shot size
+
+**Close-ups · 50% human / 50% Grey**
 
 [![Scully and Mulder looking off to the left, both in their 50/50 forms.](../art/characters/alien-mulder-and-scully-close-up.png)](../art/characters/alien-mulder-and-scully-close-up.png)
 
 Use this portrait for their relative placement and expressions in close-up. Keep Mulder’s mole on his anatomical right cheek. It is barely visible from this angle.
 
+**Full-body and wider shots · 60% human / 40% Grey**
+
+[![Scully folds her arms beside Mulder, who stands with his hands at his belt. Blue mist rises behind them.](../art/characters/alien-mulder-and-scully-full-body-60-40.png)](../art/characters/alien-mulder-and-scully-full-body-60-40.png)
+
+At full length, the black eyes dominate the 50/50 faces. A little more of Mulder’s nose and jaw and Scully’s brows and cheekbones helps readers recognize them at a glance. Tekno chose this version after comparing 50%, 60% and 70% human likeness in the same pose.
+
+Check the faces at the size readers will see them, especially on a phone. If the likeness gets lost, use the wider shot as a guide. Both portraits depict the same cosplay with the same Morphic Field settings.
+
 ## Drawing the pair
 
 Keep the silver-grey skin, slightly enlarged skulls, slender necks and glossy black eyes without visible whites. Let the eyelids, brows and angle of the head carry the expression. Both wear a small gold scales-of-justice pin.
 
-The **original 50/50 Mulder** is the approved design. The 60/40 and both 55/45 studies were experiments. The two lawyers should be recognizable together at the size of a single panel, even without labels.
+The **original 50/50 Mulder** remains the approved character sheet. His earlier solo studies with 60% or 55% Grey features were experiments. The approved full-body portrait of the pair leans the other way, toward the human characters.
 
 Their Morphic Field Manipulators can change their bodies as well as their clothes. Anthropologists use the devices to blend in completely. The lawyers deliberately dial back the effect for cosplay. Their unaltered appearances, personal names and other costumes remain open.
 

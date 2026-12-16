@@ -11,9 +11,11 @@
 
 [Compare the approved pair](../characters/README.md) · [Alien Mulder](characters/alien-mulder-50-50.png) · [Alien Scully](characters/alien-scully-50-50.png)
 
-## Approved portrait
+## Approved portraits
 
 [Alien Mulder and Alien Scully · Close-up](characters/alien-mulder-and-scully-close-up.png) shows both lawyers in their default cosplay, with Scully on the left and Mulder in the foreground on the right.
+
+[Alien Mulder and Alien Scully · Full-body](characters/alien-mulder-and-scully-full-body-60-40.png) is the approved 1254 × 1254 reference for wider shots. Use [60% human / 40% Grey](../characters/README.md#shot-size) when faces are small in the panel.
 
 ## Visual direction
 
@@ -31,3 +33,4 @@ The prologue uses AI-generated illustration developed with Tekno. Use the approv
 - Alien Mulder 50/50 PNG `37d02ac2868e665763a0afe364e3753a5300344cbe8b7edcfb3a0ecfcfb082bf`
 - Alien Scully 50/50 PNG `cf5d31c46a4256ee3e04e729cc6a236495b48859cc960f9e0990dc2007305e4e`
 - Approved close-up PNG `5ca773474aa2e1ace8602ebd66019ccb2cab4088c9349253f4115149f51829f8`
+- Approved full-body PNG `40bddcbe5977af199c67e783ae0d38d61d84958fac47bcad06a130f85da13fab`

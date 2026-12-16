@@ -8,7 +8,8 @@
 | Title | *Terms of First Contact*. Tagline “We come in peace. You've been served.” The alternative titles form a pool of possible chapter headings. |
 | Release order | Preserve the approved Bell Labs artwork. Label the reader edition *Prologue — Exhibit Earth*. Its single page is a self-contained teaser. Book One, Chapter One opens with the landing and Earth being served. |
 | Attorneys | The young male-presenting lawyer is a trusting legal prodigy and devoted Earth fan. His female-presenting business partner is the investigative specialist. She enjoys playing his counterpart for him and wants more. He misses the hints. |
-| Default cosplay | Tekno approved the [original 50/50 Alien Mulder and matching 50/50 Alien Scully](../characters/README.md). Preserve these proportions for their first appearance. |
+| Default cosplay | Tekno approved the [original 50/50 Alien Mulder and matching 50/50 Alien Scully](../characters/README.md) as the character sheets and close-up references. |
+| Shot size | Use [60% human / 40% Grey for full-body and wider shots](../characters/README.md#shot-size). The stronger human likeness keeps the cosplay recognizable when faces are small. |
 | Earth’s counsel | Michael “Mickey” DeVino, newly retired former governor of Ohio. He is fictional. Keep his party unspecified, even when reporters press. He becomes Earth’s first intergalactically certified attorney. |
 | Judge | His species matures into judges. He is nearing retirement. Save his physical arrival for very late. He and DeVino become best friends after the case. |
 | Suit | A patent aggregator owns obsolete rights. Its private settlement objective stays hidden from the audience and both lawyers early on. |
