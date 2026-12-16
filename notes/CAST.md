@@ -30,6 +30,27 @@ In the [earlier opening draft](opening-draft.md), she straightens his tie and id
 
 [Approved portraits](../characters/README.md#shot-size) · [Hair and costume continuity](../characters/README.md#hair-and-costume-continuity) · [Illustrated hair guide](../art/Terms-of-First-Contact-Hair-Continuity.md)
 
+### Why never Leia?
+
+*Tekno’s Star Wars cosplay gag · Saved for later · Placement open*
+
+Alien Mulder turns into Luke Skywalker. Alien Scully takes one look at him and turns into Mara Jade. Give him a little flash of recognition before he asks.
+
+> **Him, as Luke**\
+> “How come you never turn into Leia?”
+>
+> **Her, as Mara, visibly disgusted**\
+> “Eww! Gross!”
+>
+> **Him, genuinely puzzled**\
+> “Leia isn’t that bad looking, for a human.”
+
+She sighs and slowly shakes her head. End on her face.
+
+**For the writers only.** Leia is Luke’s twin sister. In [*Star Wars Legends*](https://www.penguinrandomhouse.com/series/NJO/star-wars-the-new-jedi-order---legends/), Mara is his wife. He knows both facts. He thinks she’s judging Leia’s looks. She’s trying to tell him which relationship she wants.
+
+If we use the [earlier Han Solo and Leia pairing](../origins/Founding-Conversation.md#the-morphic-field-manipulators) first, give him one extra clause. “How come you never turn into Leia **when I’m Luke**?”
+
 ## Michael “Mickey” DeVino
 
 Recently retired governor of Ohio, loosely inspired by Mike DeWine. A fictional public servant with a dry sense of humor and considerable courtroom experience. He was looking forward to retirement. He earns provisional admission and later passes the intergalactic bar.
