@@ -1,6 +1,6 @@
 # Book One · Chapter One · Opening draft
 
-*For review. No final chapter title, location, dialogue or character design has been approved. Page numbering starts here.*
+*Earlier two-page proposal, saved for later. Page numbers below apply only to this draft. See the [current opening plan](HANDOFF.md) and [official character sheets](../characters/README.md).*
 
 ## Page 1 · The landing
 

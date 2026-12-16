@@ -3,8 +3,8 @@
 ## Before the first numbered page
 
 - Where does the ship land, and who has been sent out to meet it?
-- Does the first page end on the greeting, leaving the stack for a page turn? How does that timing work on a phone?
-- Which silhouette, eye shape and gesture let readers recognize each partner through every transformation?
+- How can the one-page cold open make the final handshake and background wheelbarrow readable on a phone?
+- Which traits of the [approved pair](../characters/README.md) should carry over to other costumes?
 - Which chapter title fits the landing? The [pool](OUTLINE.md#chapter-title-pool) is provisional.
 
 ## Before the legal argument

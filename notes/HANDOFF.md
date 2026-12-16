@@ -6,9 +6,9 @@
 
 ## Start here
 
-Open on the landing. Get the planet served. Don’t repeat Bell Labs, explain the whole patent case, or open with a long trip to Earth. The first numbered page is still available. The [opening script](opening-draft.md) is a proposal for review.
+Open on the landing. Get the planet served. Don’t repeat Bell Labs, explain the whole patent case, or open with a long trip to Earth. The first numbered page is still available. Save the [earlier two-page script](opening-draft.md) for later. The current plan is a one-page cold open. Reveal both lawyers in the penultimate panel. End on the handshake and service, with a robot wheeling a load of paper down the ramp behind them.
 
-Agree on the two lawyers’ natural silhouettes, recurring alien traits, expressions and initial outfits before treating character designs as settled. Check the [cast](CAST.md), [art guide](../art/README.md) and [continuity](CONTINUITY.md). Render and review the opening before adding pages to the [book](../story/book-01/README.md).
+The partners’ [50/50 default cosplay sheets](../characters/README.md) are approved. Collaborate with Tekno on the scene and layout before generating new artwork. Check the [cast](CAST.md), [art guide](../art/README.md) and [continuity](CONTINUITY.md). Render and review the opening before adding pages to the [book](../story/book-01/README.md).
 
 The company’s objective belongs in spoiler notes only. The porch and the Alliance are both in play. The last image and postscript order are open. A website and print production come later.
 

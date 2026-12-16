@@ -7,16 +7,22 @@
 | [Reading copy](../reading-copies/prologue/exhibit-earth.pdf) | Single-page PDF with an invisible text layer for searching. |
 | [Panel transcript](../story/prologue/exhibit-earth.md) | Text alternative, reading order, dialogue and sound effects. |
 
+## Official character sheets
+
+[Compare the approved pair](../characters/README.md) · [Alien Mulder](characters/alien-mulder-50-50.png) · [Alien Scully](characters/alien-scully-50-50.png)
+
 ## Visual direction
 
 The 1024 × 1536 prologue is a 2:3 portrait page. Ink rules and warm paper gutters keep the panels distinct. Warm light against a cold dusk establishes the lab. Violet, gold and deep blue carry the final cut to the register. Preserve that distinction when returning to either location.
 
 The chapter opener can use a different grid. Check the eye path at phone width, particularly on rows with two panels. Keep balloon tails unambiguous. Confirm all lettering against the script and retain a lossless master. Reassess the page dimensions, lettering, bleed and color for any later print edition.
 
-The prologue uses AI-generated illustration developed with Tekno. Reference the [character guide](../characters/README.md) before designing the visitors. Keep unreleased material separate from reader links.
+The prologue uses AI-generated illustration developed with Tekno. Use the approved sheets when drawing the visitors. Keep unreleased material separate from reader links.
 
 ## SHA-256
 
 - Original PNG `f6809816879b05a18c78eabead79ff6ecd18b845098542e4ad68468b6e3a7628`
 - Prologue PNG `9d259bde26c1ad676ac1448af2ced79360561d76809675b6d4bdfde4ea8bac05`
 - Reading PDF `ca4b0ad36e1c470e4f7298573ed6267418786ea4a08e6ab635b9c0c0a972c05d`
+- Alien Mulder 50/50 PNG `37d02ac2868e665763a0afe364e3753a5300344cbe8b7edcfb3a0ecfcfb082bf`
+- Alien Scully 50/50 PNG `cf5d31c46a4256ee3e04e729cc6a236495b48859cc960f9e0990dc2007305e4e`

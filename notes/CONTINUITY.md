@@ -10,6 +10,8 @@
 
 ## At the opening of Book One
 
+For the first reveal, use the [official 50/50 character sheets](../characters/README.md). These are production references. The lawyers have yet to appear on a released page.
+
 The prologue does not establish who owned the system in 1947. Keep the later acquisition of old rights possible.
 
 | Character | Knows | Has yet to learn |
