@@ -1,6 +1,6 @@
 # Series decisions
 
-*Full spoilers · December 16, 2026*
+*Full spoilers · December 17, 2026*
 
 | Area | Current decision |
 |---|---|
@@ -16,7 +16,7 @@
 | Panel 3 · The anticipation | Tekno approved [the revised welcome](book-01-page-01.md#3--the-anticipation). His direction was “Let's have him beginning to raise his hand a bit getting ready to shake hands.” The ramp is still empty when Ben’s welcome breaks off at “to—”. |
 | Panel 4A · The reaction | Tekno approved [Ben’s silent close-up](book-01-page-01.md#4a--the-reaction). His mouth is still forming “to.” The people behind him are just as speechless. Let the reader see what stopped them in 4B. |
 | Panel 4B · The reveal | Tekno approved [the 50/50 close-up](book-01-page-01.md#4b--the-reveal) with the partners in their mid-series looks. He’s spent years rehearsing those five words. She has an entire planet to look at, and she’s watching him say them. He misses it completely. |
-| Handshake | Give panel 5 approximately 35% of the page. Keep [all four balloons](book-01-page-01.md#5--the-handshake), including “the inhabitants of this planet” and “WONDERFUL!” Stagger Otieno’s reply below the question. Keep the punchline low on the right. Behind Mulder, the robot’s wheelbarrow carries paper stacks and labeled cardboard file boxes with Post-its, just like an Earth lawyer’s paperwork. |
+| Panel 5 · The handshake | Tekno approved [the color panel](book-01-page-01.md#5--the-handshake) with Scully turned toward Ben, smiling just as she begins to speak. Kent is farther back, skidding down the ramp from the hatch. Give the handshake approximately 35% of the page. Keep all four balloons, including “the inhabitants of this planet” and “WONDERFUL!” Stagger Otieno’s reply below the question. Keep the punchline low on the right. Behind Mulder, the robot’s wheelbarrow carries paper stacks and labeled cardboard file boxes with Post-its, just like an Earth lawyer’s paperwork. |
 | Clerk Kent | The [sentient file clerk](../characters/clerk-kent.md) first appears in panel 5. Scully gave him his name in [an earlier incident involving glasses](../characters/clerk-kent.md#the-origin-of-clerk-kent). The name tag comes later, for Earth. |
 | Kent’s appearance | Tekno approved [both views on one sheet](../characters/clerk-kent.md#drawing-kent). Use the left view through the landing. No name tag on page one. Save the right view for later on Earth. Keep the gold scales in both. |
 | Down the ramp | Tekno approved [Kent and the runaway wheelbarrow](../characters/clerk-kent.md#down-the-ramp) as the reference for the background of panel 5. Keep the tipping box, skidding heels and one airborne yellow Post-it. |

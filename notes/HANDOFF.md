@@ -1,6 +1,6 @@
 # Next session · Book One, page one
 
-**Series spoilers from here.** Last editorial decision on December 16, 2026.
+**Series spoilers from here.** Last editorial decision on December 17, 2026.
 
 [Exhibit Earth](../story/prologue/exhibit-earth.md) is a standalone teaser. The original image said “Chapter One.” The prologue edition supersedes that heading. Keep the [original PNG](../art/archive/exhibit-earth-original.png) for provenance.
 
@@ -8,15 +8,15 @@
 
 Read the [full page-one script](book-01-page-01.md) first. Open at UN headquarters in New York City. Let the prepared landing area tell us the visitors were expected. [Benjamin Henry Otieno](../characters/benjamin-henry-otieno.md) receives the papers and later recruits DeVino. Save the [earlier two-page script](opening-draft.md) for later.
 
-**Pencils and color panels 1, 2, 3, 4A and 4B approved.** Use [Tekno’s selected sketch](book-01-page-01.md#approved-pencil-sketch) for the layout. Match the sunset in [The landing](book-01-page-01.md#1--the-landing) and [Humanity](book-01-page-01.md#2--humanity). In [The anticipation](book-01-page-01.md#3--the-anticipation), Ben’s hand has just left his thigh. He’s already getting ready for the handshake.
+**Tekno approved the pencils and all six individual color panels.** Review the complete page together before release. Use [Tekno’s selected sketch](book-01-page-01.md#approved-pencil-sketch) for the layout. [The landing](book-01-page-01.md#1--the-landing) runs across the top. [Humanity](book-01-page-01.md#2--humanity) and [The anticipation](book-01-page-01.md#3--the-anticipation) share the second row.
 
-Next, discuss [panel 5 · The handshake](book-01-page-01.md#5--the-handshake) with Tekno before drawing. Use [Ben’s reaction in 4A](book-01-page-01.md#4a--the-reaction) and [the partners in 4B](book-01-page-01.md#4b--the-reveal) as the immediate references. Mulder has just said “Greetings! We come in peace.” Scully’s private smile gives way to the matter-of-fact delivery of “You've been served.”
+Pair [Ben’s reaction in 4A](book-01-page-01.md#4a--the-reaction) with [the partners in 4B](book-01-page-01.md#4b--the-reveal). End with [the approved handshake](book-01-page-01.md#5--the-handshake) at full width. Scully has turned toward Ben. She’s smiling as she begins to say “You've been served.”
 
-Tekno approved [Clerk Kent’s character sheet](../characters/clerk-kent.md#drawing-kent) and [the wheelbarrow illustration](../characters/clerk-kent.md#down-the-ramp). Use the left-hand view for the landing. Fix the far shoulder and keep the escaping yellow Post-it clear of the load. Save the name tag for later on Earth. **Whether he keeps wearing it is open.** If he stops, keep [the scene where he tenderly puts it away](../characters/clerk-kent.md#if-he-ever-takes-it-off).
+Tekno approved [Clerk Kent’s character sheet](../characters/clerk-kent.md#drawing-kent) and [the wheelbarrow illustration](../characters/clerk-kent.md#down-the-ramp). In panel 5 the ramp starts at the hatch. Kent and the wheelbarrow sit farther back, with one yellow Post-it floating away. Save the name tag for later on Earth. **Whether he keeps wearing it is open.** If he stops, keep [the scene where he tenderly puts it away](../characters/clerk-kent.md#if-he-ever-takes-it-off).
 
 Tekno approved [Ben’s character sheet](../characters/benjamin-henry-otieno.md#drawing-ben) and [all six expressions](../characters/benjamin-henry-otieno.md#six-expressions). Preserve the silver mustache, blue tie, gold UN pin and the boyhood wonder in his eyes.
 
-The welcome breaks off in panel 3. Hold the silent reaction in 4A. Reveal the Greys in 4B. Keep the original four balloons in panel 5, about 35% of the page, with the handshake in front and the robot struggling down the ramp behind Mulder. Keep Otieno’s startled expression and [lower his gaze to Mulder’s eyes](book-01-page-01.md#final-art-notes).
+Check [the flag order and Ben’s gaze](book-01-page-01.md#final-art-notes) with Tekno at page size. Keep the four balloons in panel 5, about 35% of the page. Read the handshake first and discover Kent a beat later. Check that Scully’s last line stays low on the right.
 
 Tekno approved [both Class-7 references](class-7.md#approved-references). Use the UN arrival for the reflected flags and the exterior sheet for the open ramp. Use the [approved alien scales](../art/alien-scales.md) on the hull and both lawyers’ lapels in new artwork. Preserve the original portraits and ship sheets. Keep Mulder’s explanation and the parking lot out of the landing.
 

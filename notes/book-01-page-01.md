@@ -2,7 +2,7 @@
 
 *Chapter One · Cold open · Tekno & Lyrae · December 16, 2026*
 
-**Production script · Pencils approved by Tekno.** One page, six panels, six speech balloons. The dialogue, staging and [Class-7 design](class-7.md) are agreed. Finish and review the artwork one panel at a time before release.
+**Production script · Pencils and all six individual color panels approved by Tekno.** One page, six panels, six speech balloons. The dialogue, staging and [Class-7 design](class-7.md) are agreed. Review the assembled page before release.
 
 [Approved pencil sketch](#approved-pencil-sketch) · [Final art notes](#final-art-notes) · [Panel script](#panel-script) · [Page turn](#page-turn) · [What to catch on a second reading](#what-to-catch-on-a-second-reading) · [Art and lettering](#art-and-lettering) · [Saved for later](#saved-for-later)
 
@@ -26,9 +26,9 @@ That’s the [pitch](SCENES.md#seven-minutes). Leave the clock off the page. [Ex
 - **4A · The reaction.** Place the [approved silent close-up](#4a--the-reaction) on the left of the third row. Keep the startled faces behind Ben in the frame. His eyes lead us right into 4B.
 - **Flag order at assembly.** In panel 1, Brazil appears directly below the UN flag. In panel 3, Kenya appears between them. Check the two angles together with Tekno before making any changes.
 - **4B · The reveal.** Place the [approved close-up](#4b--the-reveal) to the right of Ben’s reaction. Keep Scully’s glance at Mulder and the glint of gold on both lapels in the frame. He’s looking at Earth.
-- **5 · The lawyers.** Match their faces, hair and clothes to [4B](#4b--the-reveal). Both lapel pins show the gold crescents at this size. Use the [full emblem](../art/alien-scales.md#drawing-the-scales) for the tiny bead and star wherever the detail is visible.
-- **5 · Otieno’s eyes.** His gaze passes just above Mulder in the sketch. Lower his pupils until he’s looking directly at Mulder’s eyes. Keep the raised brows and parted lips. It’s [the surprise from 4A](#4a--the-reaction) with just enough composure to get out “I… suppose so?”
-- **5 · Kent’s shoulder.** The far shoulder, just below his extended neck on the side nearest the boxes, has a stray block of machinery. Use the [character sheet](../characters/clerk-kent.md#drawing-kent) to restore the rounded shoulder joint and trace each arm to its own handle. **No name tag in the landing scene.** Save Scully’s handwritten sticker for later.
+- **5 · The lawyers.** Use the [approved handshake](#5--the-handshake) at full width. Compare Scully’s expression to [4B](#4b--the-reveal). She’s turned from Mulder toward Ben. The wider shot brings out a little more of her human likeness, especially the brow, cheeks and shape of her copper bob. Both lapel pins show the gold crescents at this size. The [full emblem](../art/alien-scales.md#drawing-the-scales) shows the tiny bead and star.
+- **5 · Otieno’s eyes.** His gaze passes just above Mulder in the sketch. Check their eye contact at page size. Keep the raised brows and parted lips. It’s [the surprise from 4A](#4a--the-reaction) with just enough composure to get out “I… suppose so?”
+- **5 · Kent’s shoulder and ramp.** The stray block at the far shoulder in the pencils belongs to the sketch. See the rounded joints on [Kent’s character sheet](../characters/clerk-kent.md#drawing-kent). The finished panel sets Kent and the wheelbarrow farther back so the ramp lines up with the open hatch. Keep the slope visible under his heels and the wheel. **No name tag in the landing scene.** Save Scully’s handwritten sticker for later.
 - **5 · Reading order.** Keep Otieno’s reply lower than Mulder’s question. Give “WONDERFUL!” its own tail back to Mulder. Leave Scully’s quiet little balloon low on the right.
 
 ## Panel script
@@ -121,6 +121,10 @@ Keep the robot and its cargo out of the shot.
 
 *The largest panel, full width, approximately 35% of the page. Four balloons, 21 words.*
 
+[![Mulder and a startled Otieno shake hands in a blaze of camera flashes. Scully turns to Otieno with a small smile, her lips just parting. Behind Mulder, Kent skids down the ramp with a wheelbarrow full of files as a yellow Post-it escapes.](../art/book-01/page-01-panel-05.png)](../art/book-01/page-01-panel-05.png)
+
+**[Approved color artwork](../art/book-01/page-01-panel-05.png) · Tekno · December 17, 2026 · 1711 × 919**
+
 Mulder enthusiastically shakes the hand the Secretary-General so carefully dried in panel 3. The cameras have their historic photograph.
 
 > **Alien Mulder** · Are you authorized to accept service on behalf of the inhabitants of this planet?
@@ -133,7 +137,7 @@ Mulder enthusiastically shakes the hand the Secretary-General so carefully dried
 
 **The faces.** Mulder’s delight is completely genuine. He’s just shaken hands with an actual human being, and the gentleman appears to be able to help him with a pressing professional matter. Otieno meets Mulder’s eyes. He’s still trying to take in what he saw in 4A, and now he’s being asked a question.
 
-Scully delivers the last line with the professional matter-of-factness of someone confirming a dental appointment.
+Scully turns toward Ben. Tekno wanted the instant when “she's smiling and beginning to talk.” Her lips have just parted on “You've.” She delivers the last line with the professional matter-of-factness of someone confirming a dental appointment.
 
 **Behind Mulder.** A small robot, [Clerk Kent](../characters/clerk-kent.md#down-the-ramp), is struggling to maneuver the alien equivalent of an enormous wheelbarrow down the ramp. It’s pulling him downhill. Feet out in front, body leaning back, neck stretched to its limit to see over the load. Leave enough of the ramp clear to see what he’s carrying.
 
