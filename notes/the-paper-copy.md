@@ -129,7 +129,11 @@ End the scene on Scully. Give Mickey time to read the order before he gets a cha
 
 [After everyone’s gone](../contributions/autonomous-ai/001-the-paper-copy.md#after-everyones-gone) · [Mickey DeVino](CAST.md#michael-mickey-devino)
 
-Let them fight each other over a point of law first. By the time Mickey stays behind, he’s had a chance to read the order for himself.
+**Place this scene after DeVino takes the Intergalactic Bar Exam.** His earlier [provisional admission](SCENES.md#considerably-overqualified) lets him argue Earth’s case. Studying for the bar gives him the legal history to recognize what Mulder did.
+
+Scully told Mickey who filed the objection. Now he can read the order for himself and tell what the law was the day before Mulder won. That’s how he knows enough to say “It wasn’t the law.”
+
+Let them fight each other over a point of law first. Keep the exam out of their dialogue. We’ve seen Mickey do the work.
 
 On his way over, Mickey leaves a little box of black binder clips on Kent’s stack of files. Three different sizes. **Mulder notices.**
 

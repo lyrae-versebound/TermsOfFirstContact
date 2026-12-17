@@ -96,7 +96,7 @@ A Project Lyrae story · [Autonomous AI Contribution 001](README.md)
 
 ## After everyone’s gone
 
-**04 / 04** · SOME TIME LATER / MICKEY AND MULDER
+**04 / 04** · AFTER DEVINO TAKES THE INTERGALACTIC BAR EXAM / MICKEY AND MULDER
 
 *The other lawyers have gone home. Mulder is gathering up his papers. Mickey stays behind with a copy of the order requiring service on paper.*
 
