@@ -18,6 +18,8 @@ The hair guide pairs the reference photo with the stone wall portrait. It also l
 
 [Panel 1 · The landing](book-01/page-01-panel-01.png) · [Approved color artwork and staging](../notes/book-01-page-01.md#1--the-landing). The two forward supports catch the sunset. The rear support recedes into the shadow beneath the hull.
 
+[Panel 2 · Humanity](book-01/page-01-panel-02.png) · [Approved color artwork and staging](../notes/book-01-page-01.md#2--humanity). The Class-7’s violet-blue ring catches in the scientist’s glasses. Beside her, the reporter has found a place to put his notes.
+
 The 35% handshake layout is approved. Keep the original signed PNG intact. Apply the eye and shoulder corrections and omit Kent’s name tag when drawing the finished panel.
 
 ## Official character sheets
@@ -84,3 +86,4 @@ Keep archived originals intact. Skip compression-only updates to files already i
 - Clerk Kent down the ramp PNG · 1672 × 941 · `8f5f10212a59cbeada09d75475dc3ae1891df7f01b9045f7405111de415e58ef`
 - Book One, page one · Approved pencil sketch PNG · 1024 × 1536 · `6301850b979d7969027cd82c6a2ed149564832345cb4ab4ef65fe8b258e1ba54`
 - Book One, page one, panel 1 · The landing PNG · 2010 × 782 · `6356472b4ebc8a27a52550037fd575db2a35fd3b2d28b60e1e256c9a3d66f73a`
+- Book One, page one, panel 2 · Humanity PNG · 1596 × 986 · `99f14013f3f86eeb51fd1757e92cccc76f8b25a695fd29bb11d56aef284d339a`

@@ -21,6 +21,7 @@ That’s the [pitch](SCENES.md#seven-minutes). Leave the clock off the page. [Ex
 ## Final art notes
 
 - **1 · The landing.** Use the [approved color panel](#1--the-landing) at full width. Preserve the gold scales, reflected flags and gradual fall into shadow toward the rear support.
+- **2 · Humanity.** Place the [approved color close-up](#2--humanity) on the left of the second row. Keep the scientist’s tear and the folded sheet between the reporter’s teeth clear at reading size.
 - **3 and 4A · Otieno.** Face him toward the empty ramp as he speaks. Cut to his stunned silence before showing us why he stopped.
 - **4B and 5 · The lawyers.** Keep the likenesses as drawn. Preserve Scully’s glance at Mulder in 4B. He’s looking at Earth.
 - **5 · Otieno’s eyes.** His gaze passes just above Mulder in the sketch. Lower his pupils until he’s looking directly at Mulder’s eyes. Keep the raised brows and parted lips. It’s the surprise from 4A with just enough composure to get out “I… suppose so?”
@@ -53,11 +54,17 @@ Something humanity has dreamed about for centuries is finally happening. Give th
 
 *Among the people behind the barriers. No dialogue.*
 
+[![The violet-blue ring of the saucer reflects in a scientist’s glasses as tears roll down her cheek. A reporter beside her grips his camera with both hands and holds his notes in his teeth. Phones rise behind them against the sunset.](../art/book-01/page-01-panel-02.png)](../art/book-01/page-01-panel-02.png)
+
+**[Approved color artwork](../art/book-01/page-01-panel-02.png) · Tekno · December 16, 2026 · 1596 × 986**
+
 Tears are streaming down a scientist’s face. An excited television reporter is doing everything possible to maintain professional composure. Phones go up all around them.
 
 In the press enclosure, a reporter holds his notes in his teeth so he can steady his camera with both hands.
 
 Everyone wants a record of the next few seconds.
+
+The scientist stands perfectly still. A thread of violet-blue light in her glasses is all we see of the [Class-7](#1--the-landing). Let the reader notice her tears first, then discover what the man beside her has done with his notes.
 
 ### 3 · The anticipation
 
