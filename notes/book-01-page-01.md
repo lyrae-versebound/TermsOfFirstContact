@@ -22,7 +22,8 @@ That’s the [pitch](SCENES.md#seven-minutes). Leave the clock off the page. [Ex
 
 - **1 · The landing.** Use the [approved color panel](#1--the-landing) at full width. Preserve the gold scales, reflected flags and gradual fall into shadow toward the rear support.
 - **2 · Humanity.** Place the [approved color close-up](#2--humanity) on the left of the second row. Keep the scientist’s tear and the folded sheet between the reporter’s teeth clear at reading size.
-- **3 and 4A · Otieno.** Face him toward the empty ramp as he speaks. Cut to his stunned silence before showing us why he stopped.
+- **3 and 4A · Otieno.** Use the [approved color panel](#3--the-anticipation) on the right of the second row. Keep the gap between Ben’s hand and his trousers visible. Cut to his stunned silence before showing us why he stopped.
+- **Flag order at assembly.** In panel 1, Brazil appears directly below the UN flag. In panel 3, Kenya appears between them. Check the two angles together with Tekno before making any changes.
 - **4B and 5 · The lawyers.** Keep the likenesses as drawn. Preserve Scully’s glance at Mulder in 4B. He’s looking at Earth.
 - **5 · Otieno’s eyes.** His gaze passes just above Mulder in the sketch. Lower his pupils until he’s looking directly at Mulder’s eyes. Keep the raised brows and parted lips. It’s the surprise from 4A with just enough composure to get out “I… suppose so?”
 - **5 · Kent’s shoulder.** The far shoulder, just below his extended neck on the side nearest the boxes, has a stray block of machinery. Use the [character sheet](../characters/clerk-kent.md#drawing-kent) to restore the rounded shoulder joint and trace each arm to its own handle. **No name tag in the landing scene.** Save Scully’s handwritten sticker for later.
@@ -68,11 +69,15 @@ The scientist stands perfectly still. A thread of violet-blue light in her glass
 
 ### 3 · The anticipation
 
-*The [broad ramp](class-7.md#the-exterior-and-open-ramp) descends. Brilliant golden-white light spills through the opening.*
+*The [broad ramp](class-7.md#the-exterior-and-open-ramp) meets the red carpet. Brilliant golden-white light spills through the opening.*
+
+[![Seen from behind, Benjamin Henry Otieno begins to raise his right hand toward the empty, brightly lit ramp. The Kenyan flag flies just below the UN flag. His welcome breaks off mid-sentence.](../art/book-01/page-01-panel-03.png)](../art/book-01/page-01-panel-03.png)
+
+**[Approved color artwork](../art/book-01/page-01-panel-03.png) · Tekno · December 16, 2026 · 1672 × 941**
 
 The UN Secretary-General, [Benjamin Henry Otieno](../characters/benjamin-henry-otieno.md), steps forward. He’s an accomplished diplomat, dignified and visibly moved. He’s about to become the first human to welcome representatives of an extraterrestrial civilization on behalf of Earth.
 
-He faces the open hatch and discreetly wipes his sweaty palm against his trousers in preparation for the historic handshake. Keep that hand in view.
+Ben discreetly wipes his sweaty palm against his trousers. Tekno picked the instant after that. Ben’s right hand has left his thigh, his elbow bends a little and his thumb begins to turn up. He’s getting ready to shake hands before anyone has even stepped out of the ship.
 
 > **Secretary-General** · On behalf of the people of Earth, I would like to welcome you to—
 
@@ -204,7 +209,7 @@ Keep all four balloons in one image. Mulder’s fourteen-word question needs the
 |---|---:|---:|---|
 | 1 | 0 | 0 | The ship, the flags and a welcome laid out in advance |
 | 2 | 0 | 0 | The tears, raised phones and reporter’s notes |
-| 3 | 1 | 14 | The palm against the trousers and the interrupted welcome |
+| 3 | 1 | 14 | Ben’s hand beginning to rise and the interrupted welcome |
 | 4A | 0 | 0 | Everyone looking at the same thing, still out of view |
 | 4B | 1 | 5 | He looks at humanity. She looks at him. |
 | 5 | 4 | 21 | Handshake first. Paperwork a beat later. |

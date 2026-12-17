@@ -20,7 +20,7 @@ Play the [landing and service](SCENES.md#service-on-earth) like a television col
 
 **2 · Humanity.** Tears stream down a scientist’s face. An excited reporter struggles to maintain professional composure. Phones go up. Keep the reporter who holds his notes in his teeth so he can operate his camera with both hands.
 
-**3 · The anticipation.** The ramp begins descending. Brilliant light spills from the opening. The [UN Secretary-General](CAST.md#the-un-secretary-general) steps forward and discreetly wipes his sweaty palm against his trousers in preparation for the historic handshake.
+**[3 · The anticipation](book-01-page-01.md#3--the-anticipation).** Brilliant light spills down the ramp as it meets the red carpet. The [UN Secretary-General](CAST.md#the-un-secretary-general) has just wiped his sweaty palm against his trousers. He starts to lift his right hand for the historic handshake.
 
 > **Secretary-General** · On behalf of the people of Earth, I would like to welcome you to—
 
