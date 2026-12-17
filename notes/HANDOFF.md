@@ -8,7 +8,7 @@
 
 Read the [full page-one script](book-01-page-01.md) first. Open at UN headquarters in New York City. Let the prepared landing area tell us the visitors were expected. [Benjamin Henry Otieno](../characters/benjamin-henry-otieno.md) receives the papers and later recruits DeVino. Save the [earlier two-page script](opening-draft.md) for later.
 
-**Pencils approved.** Use [Tekno’s selected sketch](book-01-page-01.md#approved-pencil-sketch) for the layout. Start with [panel 1](book-01-page-01.md#1--the-landing) in color. Preserve the crowd’s view, the closed hatch, the glint on the stripe and the gap at the end of the carpet. Review each finished panel together.
+**Pencils and panel 1 approved.** Use [Tekno’s selected sketch](book-01-page-01.md#approved-pencil-sketch) for the layout and [the landing](book-01-page-01.md#1--the-landing) for the sunset lighting. Next, discuss [panel 2 · Humanity](book-01-page-01.md#2--humanity) with Tekno before drawing. Keep the scientist’s tears, the raised phones and the reporter holding his notes in his teeth.
 
 Tekno approved [Clerk Kent’s character sheet](../characters/clerk-kent.md#drawing-kent) and [the wheelbarrow illustration](../characters/clerk-kent.md#down-the-ramp). Use the left-hand view for the landing. Fix the far shoulder and keep the escaping yellow Post-it clear of the load. Save the name tag for later on Earth. **Whether he keeps wearing it is open.** If he stops, keep [the scene where he tenderly puts it away](../characters/clerk-kent.md#if-he-ever-takes-it-off).
 

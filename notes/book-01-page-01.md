@@ -20,7 +20,7 @@ That’s the [pitch](SCENES.md#seven-minutes). Leave the clock off the page. [Ex
 
 ## Final art notes
 
-- **1 · The landing.** Use the top strip above for framing, roughly 2.57 times as wide as it is tall. Take the sunset, silver hull and flag reflections from the [UN arrival study](class-7.md#the-un-arrival). Keep the [new scales](../art/alien-scales.md) as subtle as the tiny glint in the pencils.
+- **1 · The landing.** Use the [approved color panel](#1--the-landing) at full width. Preserve the gold scales, reflected flags and gradual fall into shadow toward the rear support.
 - **3 and 4A · Otieno.** Face him toward the empty ramp as he speaks. Cut to his stunned silence before showing us why he stopped.
 - **4B and 5 · The lawyers.** Keep the likenesses as drawn. Preserve Scully’s glance at Mulder in 4B. He’s looking at Earth.
 - **5 · Otieno’s eyes.** His gaze passes just above Mulder in the sketch. Lower his pupils until he’s looking directly at Mulder’s eyes. Keep the raised brows and parted lips. It’s the surprise from 4A with just enough composure to get out “I… suppose so?”
@@ -35,9 +35,13 @@ Keep Tekno’s numbering. The original fourth panel splits into **4A** and **4B*
 
 *Large, cinematic, full width. No dialogue.*
 
+[![A silver saucer touches down at sunset outside UN headquarters. Flags reflect in the hull beneath tiny gold scales. Two bright supports frame the shadowed rear leg as spectators raise phones above the red carpet.](../art/book-01/page-01-panel-01.png)](../art/book-01/page-01-panel-01.png)
+
+**[Approved color artwork](../art/book-01/page-01-panel-01.png) · Tekno · December 16, 2026 · 2010 × 782**
+
 United Nations headquarters, New York City. The [Class-7](class-7.md#the-exterior) touches down. Its three supports emerge from seemingly solid metal. The hatch stays closed. International flags ripple in reflection across the curved silver underside.
 
-Follow the [approved arrival study](class-7.md#the-un-arrival). Draw the [firm’s floating scales](../art/alien-scales.md) a little smaller than the old badge. At first glance, just a glint on the navy stripe.
+The [UN arrival study](class-7.md#the-un-arrival) set the light and the crowd’s point of view. Look closely at the navy stripe for the [firm’s floating scales](../art/alien-scales.md). The two near supports catch the sunset. The belly darkens gradually toward the back so the third leg reads as farther away, as Tekno suggested.
 
 The displaced air snaps a whole row of international flags horizontal. Hundreds of people have gathered around the designated landing area. Dignitaries in position. Scientists and spectators behind barriers. Television cameras trained on the ship from a packed press enclosure.
 
