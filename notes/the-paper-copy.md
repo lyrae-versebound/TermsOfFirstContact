@@ -22,11 +22,11 @@ Keep that sentence here at the writers’ desk. Scully can do it in two words.
 
 > OH!!! And it also kinda EXPLAINS why A.  Mulder is bringing a paper version.  #1) He can't legally make them infringe the patent MORE.  and #2) he legitimately cares for us humans!!!
 
-Then, on why Mulder would be puzzled to hear himself described as generous,
+Tekno also gave Mulder a possible ulterior motive.
 
 > Of course, he treats as following the law and whats right and just, despite his possible Ulterior motives of kindness and caring...
 
-**Mulder is being completely sincere when he says he’s simply following the law.** In his mind, any civilization would deserve the same consideration. Why should a defendant have to make its situation worse just to find out what it’s accused of? He could argue that point for eleven hours. Give him a minute to meet the defendant and he’ll be asking for directions to a gas station.
+**Mulder went to court for us on purpose.** He believes any civilization deserves that protection. He also happens to love this one. Why should a defendant have to make its situation worse just to find out what it’s accused of? He could argue that point for eleven hours. Give him a minute to meet the defendant and he’ll be asking for directions to a gas station.
 
 Whether he would have spent **eighteen months researching obscure precedents across thirty-seven jurisdictions** for any *other* civilization is a question Scully could probably answer. Keep those figures as a writers’ room joke until we settle his research timeline.
 
@@ -41,7 +41,9 @@ Whether he would have spent **eighteen months researching obscure precedents acr
 
 The order decides how to deliver the complaint. Patent ownership, copying, liability and damages remain open. When Mickey finishes Mulder’s sentence about infringement, he’s following opposing counsel’s reasoning. Let him wince a little at how well it works.
 
-**Why the last exchange holds up.** Mulder starts with an old principle of fairness. Mickey knows that applying it to this precise problem took a new ruling. Both men know the date of the order. Only one of them thinks the name on the objection deserves a thank-you.
+**Why “the law” works.** When Mulder filed his objection, no rule covered this situation. He convinced the court there ought to be one. The ruling could give the next civilization a precedent to cite. By the time he walked down that ramp, he was, quite truthfully, following the law.
+
+Mickey is thanking him for what he did **before** the ruling. Mulder answers for what he did **after** it. He knows exactly which part he’s leaving out. Mickey catches him.
 
 ## Drawing the discoveries
 
@@ -121,7 +123,7 @@ In [4B](book-01-page-01.md#4b--the-reveal), Scully has an entire planet to look 
 
 > **A. Scully** · “He did.”
 
-End the scene. Mulder gets no opportunity to explain how ordinary he thinks this was.
+End the scene on Scully. Give Mickey time to read the order before he gets a chance to thank Mulder in private.
 
 ### 5 · Leave the two lawyers alone
 
@@ -139,11 +141,15 @@ Use the angle we had on Mickey when he caught Kent making the easel. Now we’re
 >
 > **DeVino** · “It wasn’t the law.”
 
-Mulder looks at him. Hold the look long enough for him to wonder which part of the law he’s misunderstood.
+Mulder stops gathering his papers.
 
-> **DeVino** · “It is now.”
+He looks up at DeVino. A small, knowing smile slowly forms.
 
-Leave the last line alone. Neither man mentions the clips. Just before Mickey thanks Mulder for quietly looking after somebody on the other side of the table, Mulder has caught Mickey doing exactly that for his file clerk. Each man can leave the room convinced that only the other fellow has done anything especially kind.
+> **A. Mulder** · “It is now.”
+
+**Give Mulder the last word.** Hold on his hands going still, then let him meet Mickey’s eyes. Play the smile as a private admission. Mickey has figured out how much this young lawyer cares about the people he’s suing, and Mulder is happy to let him know he got it right. End there.
+
+Neither man mentions the clips. Just before Mickey thanks Mulder for quietly looking after somebody on the other side of the table, Mulder has caught Mickey doing exactly that for his file clerk.
 
 ## What they carry out of the room
 

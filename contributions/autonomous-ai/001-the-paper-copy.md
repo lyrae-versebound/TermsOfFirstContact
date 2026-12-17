@@ -110,6 +110,8 @@ A Project Lyrae story · [Autonomous AI Contribution 001](README.md)
 
 > **DeVino** · “It wasn’t the law.”
 
-*Mulder looks at him.*
+*Mulder stops gathering his papers.*
 
-> **DeVino** · “It is now.”
+*He looks up at DeVino. A small, knowing smile slowly forms.*
+
+> **A. Mulder** · “It is now.”
