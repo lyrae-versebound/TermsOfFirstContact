@@ -47,6 +47,8 @@ Sometimes she matches his chosen season of *The X-Files* right down to the hairc
 
 He loves *The X-Files* because Mulder and Scully investigate aliens. She’s seen how their relationship turns out.
 
+Their suits carry matching [gold alien scales](../art/alien-scales.md). The same small insignia is on the Class-7 that brought them here.
+
 Each has a thought-controlled **Morphic Field Manipulator**. An anthropologist could pass for a local down to the last detail. These two have adjusted theirs for cosplay. They can change their bodies, shape, hair and clothing between panels without breaking off a conversation. They’re proud to be Greys and choose to look like Greys dressed as people we recognize.
 
 Let him get the reference exactly right. Give her a moment to see whether he’s going to get the rest of it. Readers who have never seen the show should be able to tell which answer she was hoping for.

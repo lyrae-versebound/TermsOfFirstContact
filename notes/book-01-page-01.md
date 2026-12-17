@@ -22,7 +22,7 @@ Keep Tekno’s numbering. The original fourth panel splits into **4A** and **4B*
 
 United Nations headquarters, New York City. The [Class-7](class-7.md#the-exterior) touches down. Its three supports emerge from seemingly solid metal. The hatch stays closed. International flags ripple in reflection across the curved silver underside.
 
-Follow the [approved arrival study](class-7.md#the-un-arrival). On the actual page, make the [gold scales smaller and more alien](class-7.md#the-scales-on-the-actual-page). At first glance, just a glint on the navy stripe.
+Follow the [approved arrival study](class-7.md#the-un-arrival). Draw the [firm’s floating scales](../art/alien-scales.md) a little smaller than the old badge. At first glance, just a glint on the navy stripe.
 
 The displaced air snaps a whole row of international flags horizontal. Hundreds of people have gathered around the designated landing area. Dignitaries in position. Scientists and spectators behind barriers. Television cameras trained on the ship from a packed press enclosure.
 
@@ -158,7 +158,9 @@ Follow [the original teaser’s treatment](../art/Terms-of-First-Contact-Art-Sty
 | [![The two Greys in their approved full-length Mulder and Scully cosplay.](../art/characters/alien-mulder-and-scully-full-body-60-40.png)](../art/characters/alien-mulder-and-scully-full-body-60-40.png) | [![The approved close portrait with Mulder’s loose forelock and Scully’s side-parted copper bob.](../art/characters/alien-mulder-and-scully-stone-wall-50-50.png)](../art/characters/alien-mulder-and-scully-stone-wall-50-50.png) |
 | **60% human / 40% Grey.** Use for full-length and wider views, especially when the pair are small in 4B. | **50% human / 50% Grey.** Use when the faces fill the shot. The stone wall portrait sets the everyday mid-series hair. |
 
-These are likeness references. Draw the expressions and poses for this scene. The partners keep the same Morphic Field settings throughout. Preserve their silver-grey skin, enlarged skulls, slender necks, glossy black eyes and little gold scales-of-justice pins. Keep Mulder’s mole on his anatomical right cheek.
+These are likeness references. Draw the expressions and poses for this scene. The partners keep the same Morphic Field settings throughout. Preserve their silver-grey skin, enlarged skulls, slender necks and glossy black eyes. Keep Mulder’s mole on his anatomical right cheek.
+
+Use the [same small gold insignia](../art/alien-scales.md#drawing-the-scales) on A. Mulder’s and A. Scully’s lapel pins as on the ship in panel 1. In 4B let the light catch the pins while Scully looks at him. In 5 the handshake gets the brightest light.
 
 Check the [character sheets](../characters/README.md) for his pale blue shirt, patterned burgundy tie and worn briefcase, and her dark pantsuit, ivory blouse, gold studs and fine cross necklace. Track each partner’s [chosen era](../art/Terms-of-First-Contact-Hair-Continuity.md) separately. No season is named on this page.
 

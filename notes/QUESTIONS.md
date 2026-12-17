@@ -4,7 +4,7 @@
 
 The first four choices for the [one-page cold open](book-01-page-01.md) are settled. The ship lands at UN headquarters in New York. The [Secretary-General](CAST.md#the-un-secretary-general) receives the papers. The handshake keeps all four balloons and gets approximately 40% of the page. Mulder specifically requested the [Class-7 flying saucer](class-7.md).
 
-**The insignia.** Both [Class-7 drawings](class-7.md#approved-references) are approved. How might another species depict a pair of scales? Check the [smaller emblem](class-7.md#the-scales-on-the-actual-page) on the ship at phone width. Does it leave the reader enough to discover on a second look?
+**Check at phone width.** Does the [approved emblem](../art/alien-scales.md) stay subtle on the ship and both lapels, leaving the reader something to discover on a second look?
 
 Before drawing, settle these details too.
 

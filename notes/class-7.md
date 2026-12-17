@@ -26,11 +26,11 @@ Use this angle for the shape of the hatch, the light bars inside it and the room
 
 ### The scales on the actual page
 
-**Make the gold scales a little smaller and more alien in the finished comic.** Tekno likes both pictures. The ordinary Earth scales give the game away a little too easily, especially in the arrival shot. Preserve both reference drawings as approved.
+**Use the [approved alien scales](../art/alien-scales.md) on the navy stripe.** Keep the badge smaller than the Earth scales in the two original drawings above. Those gave the game away a little too easily, especially in the arrival shot.
 
-At panel size the reader should catch a glint of gold on the navy stripe. Up close it should look like somebody on another world came up with the same idea of balance. After “You've been served.” a reader who turns back to the landing might recognize the family resemblance to the lawyers’ lapel pins.
+At panel size the reader should catch a glint of gold. Up close it looks like somebody on another world came up with the same idea of balance. After “You've been served.” a reader who turns back to the landing can spot the exact same insignia on the saucer and both lawyers’ lapel pins.
 
-**Design test, still open.** Try two small gold crescents floating level on either side of a central point. Let the gaps do the work of the chains. Check the shape in the large inset, then in the landing panel at phone width. Keep the scale of the emblem subtle even if the design changes.
+The two gold crescents float level. Let the gaps do the work of the chains. Check the [enlargement](../art/references/alien-scales.png) for the weights and the central diamond, then check the landing panel at phone width.
 
 ## The exterior
 

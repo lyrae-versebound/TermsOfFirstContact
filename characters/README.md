@@ -2,7 +2,7 @@
 
 *Approved by Tekno · December 16, 2026 · Default cosplay*
 
-Use these two sheets together for the lawyers’ features, clothing and accessories. Each shows a close portrait and a full-length pose. Both original PNGs are 1536 × 1024. Select a sheet for full resolution. For faces, choose the reference by [shot size](#shot-size).
+Use these two sheets together for the lawyers’ features, clothing and accessories, with one update for future panels. **Both lapel pins follow the [approved alien scales](../art/alien-scales.md).** Each sheet shows a close portrait and a full-length pose. Both original PNGs are 1536 × 1024. Select a sheet for full resolution. For faces, choose the reference by [shot size](#shot-size).
 
 | [Alien Mulder · 50% Grey / 50% Mulder](../art/characters/alien-mulder-50-50.png) | [Alien Scully · 50% Grey / 50% Scully](../art/characters/alien-scully-50-50.png) |
 |---|---|
@@ -31,7 +31,9 @@ Check the faces at the size readers will see them, especially on a phone. If the
 
 ## Drawing the pair
 
-Keep the silver-grey skin, slightly enlarged skulls, slender necks and glossy black eyes without visible whites. Let the eyelids, brows and angle of the head carry the expression. Both wear a small gold scales-of-justice pin.
+Keep the silver-grey skin, slightly enlarged skulls, slender necks and glossy black eyes without visible whites. Let the eyelids, brows and angle of the head carry the expression.
+
+**A. Mulder and A. Scully wear identical small gold pins.** Match the [firm’s insignia](../art/alien-scales.md#drawing-the-scales) on the Class-7. Facing either pin, the round bead floats over the left crescent and the star over the right. Check for accidental mirroring when the partners face one another. Preserve the original portraits as drawn.
 
 The **original 50/50 Mulder** remains the approved character sheet. His earlier solo studies with 60% or 55% Grey features were experiments. The approved full-body portrait of the pair leans the other way, toward the human characters.
 

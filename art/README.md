@@ -16,6 +16,10 @@ The hair guide pairs the reference photo with the stone wall portrait. It also l
 
 [Compare the approved pair](../characters/README.md) · [Alien Mulder](characters/alien-mulder-50-50.png) · [Alien Scully](characters/alien-scully-50-50.png)
 
+## The firm’s insignia
+
+Use the [approved alien scales](alien-scales.md) for both lapel pins and the Class-7. The [full-size detail](references/alien-scales.png) supersedes the earlier scales in the portraits and ship studies. Keep those original images intact.
+
 ## Approved portraits
 
 [Alien Mulder and Alien Scully · Close-up](characters/alien-mulder-and-scully-close-up.png) shows both lawyers in their default cosplay, with Scully on the left and Mulder in the foreground on the right.
@@ -28,7 +32,7 @@ The hair guide pairs the reference photo with the stone wall portrait. It also l
 
 The [UN arrival](spacecraft/class-7-un-arrival.png) shows the closed hatch, three landing supports and reflections. The [exterior sheet](spacecraft/class-7-exterior.png) shows the open ramp, insignia, scuff and parking permit. Both are official design references for Book One.
 
-For the printed or on-screen page, draw [smaller, more alien scales](../notes/class-7.md#the-scales-on-the-actual-page) on the navy stripe. Keep the two source drawings intact. Recompressing these PNGs would break their embedded provenance signatures, so the repository keeps the original files.
+For the printed or on-screen page, keep the [emblem small on the navy stripe](../notes/class-7.md#the-scales-on-the-actual-page). Recompressing these PNGs would break their embedded provenance signatures, so the repository keeps the original files.
 
 ## Visual direction
 
@@ -61,3 +65,4 @@ Keep archived originals intact. Skip compression-only updates to files already i
 - Approved stone wall PNG `55a97df5280507af3ebbff9bee3f380b872f82626921a4bf96232db026ee7602`
 - Class-7 UN arrival PNG · 1672 × 941 · `6692b63f91cc38bec23be38cb08510158386076a9bade045ec5754c95144bb17`
 - Class-7 exterior PNG · 1536 × 1024 · `3ed41efa75b85eccd19d1e99259cdecdf2b1e46986887c6e165b773b23ecc063`
+- Alien scales PNG · 1536 × 1024 · `9996fe3b03e81b052cf4f45e1d7c8c002d1540bb432ff299120b1dd241b714ba`

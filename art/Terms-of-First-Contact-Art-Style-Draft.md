@@ -54,7 +54,7 @@ Match the faces to the portraits. Let the [workbench scene in panel 2](#the-look
 
 Look at the scientist’s hand. A crisp outline takes us to his fingertips. A few dark strokes describe the folds of his sleeve. The equipment behind him fades into shadow.
 
-Group the hair into locks. Give the suits broad shadows and a thin edge of light. A glint on each gold lapel pin tells us the two belong together. Save individual strands and fabric texture for a closer view.
+Group the hair into locks. Give the suits broad shadows and a thin edge of light. A glint on each gold lapel pin tells us the two belong together. Both wear the same [floating crescent scales](alien-scales.md) as the Class-7. In close-up, check the bead on the left and star on the right. Save individual strands and fabric texture for a closer view.
 
 [Approved character references](../characters/README.md#shot-size) · [Hair continuity guide](Terms-of-First-Contact-Hair-Continuity.md)
 

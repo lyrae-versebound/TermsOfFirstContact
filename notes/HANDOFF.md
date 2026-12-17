@@ -10,7 +10,7 @@ Read the [full page-one script](book-01-page-01.md) first. Open at UN headquarte
 
 The welcome breaks off in panel 3. Hold the silent reaction in 4A. Reveal the Greys in 4B. Keep the original four balloons in panel 5, about 40% of the page, with the handshake in front and the robot struggling down the ramp behind Mulder.
 
-Tekno approved [both Class-7 references](class-7.md#approved-references). Use the UN arrival for the reflected flags and the exterior sheet for the open ramp. On the actual page, make the ship’s [gold scales a little smaller and more alien](class-7.md#the-scales-on-the-actual-page). The exact shape is still open. Keep Mulder’s explanation and the parking lot out of the landing.
+Tekno approved [both Class-7 references](class-7.md#approved-references). Use the UN arrival for the reflected flags and the exterior sheet for the open ramp. Use the [approved alien scales](../art/alien-scales.md) on the hull and both lawyers’ lapels in new artwork. Preserve the original portraits and ship sheets. Keep Mulder’s explanation and the parking lot out of the landing.
 
 Collaborate with Tekno on the scene and layout before generating new artwork. Start with the [approved art style guide](../art/Terms-of-First-Contact-Art-Style-Draft.md) and the [partners’ bios](CAST.md). Pick [each lawyer’s cosplay era](../characters/README.md#hair-and-costume-continuity) before drawing the reveal. Check both looks against the [hair continuity guide](../art/Terms-of-First-Contact-Hair-Continuity.md).
 
