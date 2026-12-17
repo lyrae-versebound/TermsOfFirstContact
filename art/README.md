@@ -24,6 +24,8 @@ The hair guide pairs the reference photo with the stone wall portrait. It also l
 
 [Panel 4A · The reaction](book-01/page-01-panel-04a.png) · [Approved color artwork and staging](../notes/book-01-page-01.md#4a--the-reaction). Ben’s mouth is still forming “to.” Everyone behind him has seen it too.
 
+[Panel 4B · The reveal](book-01/page-01-panel-04b.png) · [Approved color artwork and dialogue](../notes/book-01-page-01.md#4b--the-reveal). Mulder finally gets to say “Greetings! We come in peace.” Scully watches his face.
+
 The 35% handshake layout is approved. Keep the original signed PNG intact. Apply the eye and shoulder corrections and omit Kent’s name tag when drawing the finished panel.
 
 ## Official character sheets
@@ -93,3 +95,4 @@ Keep archived originals intact. Skip compression-only updates to files already i
 - Book One, page one, panel 2 · Humanity PNG · 1596 × 986 · `99f14013f3f86eeb51fd1757e92cccc76f8b25a695fd29bb11d56aef284d339a`
 - Book One, page one, panel 3 · The anticipation PNG · 1672 × 941 · `0bff9b7117f6830e97f4d6a2437a743524025f1c7885953bc6bdb4a970e09de6`
 - Book One, page one, panel 4A · The reaction PNG · 1423 × 1105 · `2b8d326f69de67ea035de5242212f3b2932b660cb604fe02211d273d7cec6502`
+- Book One, page one, panel 4B · The reveal PNG · 1974 × 797 · `77675be24beebad3ee75e0f6c08c80d01fc2f6ccb9c719c92e03d4f795bd86b1`

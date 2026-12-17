@@ -25,7 +25,8 @@ That’s the [pitch](SCENES.md#seven-minutes). Leave the clock off the page. [Ex
 - **3 · The anticipation.** Use the [approved color panel](#3--the-anticipation) on the right of the second row. Keep the gap between Ben’s hand and his trousers visible.
 - **4A · The reaction.** Place the [approved silent close-up](#4a--the-reaction) on the left of the third row. Keep the startled faces behind Ben in the frame. His eyes lead us right into 4B.
 - **Flag order at assembly.** In panel 1, Brazil appears directly below the UN flag. In panel 3, Kenya appears between them. Check the two angles together with Tekno before making any changes.
-- **4B and 5 · The lawyers.** Keep the likenesses as drawn. Preserve Scully’s glance at Mulder in 4B. He’s looking at Earth.
+- **4B · The reveal.** Place the [approved close-up](#4b--the-reveal) to the right of Ben’s reaction. Keep Scully’s glance at Mulder and the glint of gold on both lapels in the frame. He’s looking at Earth.
+- **5 · The lawyers.** Match their faces, hair and clothes to [4B](#4b--the-reveal). Both lapel pins show the gold crescents at this size. Use the [full emblem](../art/alien-scales.md#drawing-the-scales) for the tiny bead and star wherever the detail is visible.
 - **5 · Otieno’s eyes.** His gaze passes just above Mulder in the sketch. Lower his pupils until he’s looking directly at Mulder’s eyes. Keep the raised brows and parted lips. It’s [the surprise from 4A](#4a--the-reaction) with just enough composure to get out “I… suppose so?”
 - **5 · Kent’s shoulder.** The far shoulder, just below his extended neck on the side nearest the boxes, has a stray block of machinery. Use the [character sheet](../characters/clerk-kent.md#drawing-kent) to restore the rounded shoulder joint and trace each arm to its own handle. **No name tag in the landing scene.** Save Scully’s handwritten sticker for later.
 - **5 · Reading order.** Keep Otieno’s reply lower than Mulder’s question. Give “WONDERFUL!” its own tail back to Mulder. Leave Scully’s quiet little balloon low on the right.
@@ -101,6 +102,10 @@ Give that look a panel of its own. No caption, sound effect, ellipsis balloon or
 ### 4B · The reveal
 
 *Second small panel. Now show what they see.*
+
+[![Two silver-grey aliens emerge from the golden hatch in dark suits with matching gold pins. Mulder smiles out at Earth as he speaks. Scully turns her face up toward him with a private smile.](../art/book-01/page-01-panel-04b.png)](../art/book-01/page-01-panel-04b.png)
+
+**[Approved color artwork](../art/book-01/page-01-panel-04b.png) · Tekno · December 16, 2026 · 1974 × 797**
 
 Two unmistakable Greys step out in impeccable suits. They look exactly like two aliens who have gone to extraordinary lengths to dress as Fox Mulder and Dana Scully.
 
