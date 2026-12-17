@@ -28,7 +28,9 @@ Nobody acknowledges any of this. The most historically significant diplomatic ev
 
 **He is deeply concerned about that Post-it note.**
 
-In the wide shot, leave a little dark hull between his eyes and the stack so the yellow square reads even at phone size. Keep the sticker on his chest too small to read. The close view above is a reference for that background action. Scully still gets the last word on the page.
+In the wide shot, leave a little dark hull between his eyes and the stack so the yellow square reads even at phone size. The close view above is a reference for that background action. Scully still gets the last word on the page.
+
+**Page one correction.** In the [approved pencils](../notes/book-01-page-01.md#final-art-notes), the shoulder nearest the load has an extra block under his neck. Restore the rounded joint from the character sheet and check that each arm ends at a separate handle. Omit the name tag from the landing. We’ll introduce it later on Earth.
 
 ### The wheelbarrow
 
@@ -78,9 +80,9 @@ He has no appreciation whatsoever for Mulder’s obsession with Earth culture. H
 
 [![Clerk Kent holds a neat stack of tabbed folders under one arm. Both views show the same half-lidded amber stare, gold scales and oversized feet. On the right he wears a crooked red-and-white sticker reading “HELLO / My name is / Clerk Kent.”](../art/characters/clerk-kent.png)](../art/characters/clerk-kent.png)
 
-**Left** · Use this view for his usual finish and for the [naming flashback](#the-origin-of-clerk-kent). Mulder supplies the glasses in that scene.
+**Left** · Use this view for the landing and for the [naming flashback](#the-origin-of-clerk-kent). Mulder supplies the glasses in the flashback.
 
-**Right** · Use this view on Earth. Scully’s handwriting is legible here for reference. In [the landing panel](../notes/book-01-page-01.md#5--the-handshake), the sticker is too far away to read.
+**Right** · Use this view once the sticker appears later on Earth. Scully’s handwriting is legible here for reference.
 
 Picture the most serious professional on the team. He would be absolutely horrified to discover that he’s become Earth’s favorite extraterrestrial celebrity.
 
@@ -184,7 +186,8 @@ Scully writes the bottom line in black permanent marker. Keep her handwriting re
 | Shot | What the reader sees |
 |---|---|
 | Flashbacks before the Earth visit | No sticker. Scully has yet to write it, even in the scene where she gives him the name. |
-| Distant, including the landing | A subdued red-and-white rectangle with indistinct black strokes. Keep the handwriting illegible. Give the paperwork the laugh. |
+| Landing at the UN | No name tag. Give the paperwork the laugh. |
+| Distant, once he wears it | A subdued red-and-white rectangle with indistinct black strokes. Keep the handwriting illegible. |
 | Medium | Obviously a name tag. We still can’t read the name. |
 | Close-up | Completely legible, right down to Scully’s handwriting. |
 

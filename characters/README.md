@@ -55,7 +55,7 @@ Tekno approved both references for the UN Secretary-General. Use the [portrait a
 
 ## Clerk Kent
 
-Tekno approved [the side-by-side character sheet](clerk-kent.md#drawing-kent). On the left, Kent has the firm’s gold scales. On the right, he also wears Scully’s handwritten sticker for the Earth visit. Keep his name legible only in close-up. [Whether he keeps wearing it](clerk-kent.md#is-it-permanent) is open.
+Tekno approved [the side-by-side character sheet](clerk-kent.md#drawing-kent). Use the left view for the landing, with the firm’s gold scales and no name tag. The right view shows Scully’s handwritten sticker for later on Earth. Keep his name legible only in close-up. [Whether he keeps wearing it](clerk-kent.md#is-it-permanent) is open.
 
 Use [the approved ramp illustration](clerk-kent.md#down-the-ramp) for his skidding heels, fully extended neck and the hubless wheel. Follow his gaze to the one yellow Post-it drifting away.
 

@@ -69,11 +69,11 @@ He wears impeccably tailored charcoal suits, his signature United Nations blue t
 | Diplomatic composure | His everyday public expression. He can keep smiling while one eyebrow registers a formal objection. |
 | Childlike wonder | Watching the Class-7 descend. For a moment we can see the seven-year-old boy. |
 | Profound disbelief | Two Greys have dressed as Mulder and Scully. In 4A, his mouth is still trying to finish the word “to.” Let us see his face before we see what he sees. |
-| Tentative relief | *Oh, thank God, they speak English.* Let the beginnings of that relieved smile reach the handshake. |
+| Tentative relief | *Oh, thank God, they speak English.* Keep this earlier thought for the performance. The approved handshake uses lingering disbelief. |
 | The moment of realization | “You've been served.” Find the instant it sinks in, even if we hold that reaction for later. Scully gets the last word on page one. |
 | Exhausted resignation | We’re going to get considerable mileage out of this expression. He is still perfectly polite. |
 
-Use the top middle portrait for the moment he sees the saucer. Keep the top right for the silence in 4A and the bottom left for the handshake. Preserve the six balloons in the [script](../notes/book-01-page-01.md#reading-the-last-panel). The English line is a thought for the performance.
+Use the top middle portrait for the moment he sees the saucer. Keep the top right for the silence in 4A. In the [approved pencils](../notes/book-01-page-01.md#approved-pencil-sketch), that look lingers into the handshake. Now he’s trying to answer. For the final art, lower his gaze slightly so he looks directly into Mulder’s eyes. Preserve the six balloons in the [script](../notes/book-01-page-01.md#reading-the-last-panel).
 
 ## Coffee with the governor
 

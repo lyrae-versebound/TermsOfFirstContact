@@ -2,11 +2,11 @@
 
 ## Before the first numbered page
 
-The first four choices for the [one-page cold open](book-01-page-01.md) are settled. The ship lands at UN headquarters in New York. The [Secretary-General](CAST.md#the-un-secretary-general) receives the papers. The handshake keeps all four balloons and gets approximately 40% of the page. Mulder specifically requested the [Class-7 flying saucer](class-7.md).
+The [pencil sketch](book-01-page-01.md#approved-pencil-sketch) is approved. The ship lands at UN headquarters in New York. The [Secretary-General](CAST.md#the-un-secretary-general) receives the papers. The handshake keeps all four balloons and gets approximately 35% of the page. Mulder specifically requested the [Class-7 flying saucer](class-7.md).
 
 **Check at phone width.** Does the [approved emblem](../art/alien-scales.md) stay subtle on the ship and both lapels, leaving the reader something to discover on a second look?
 
-Before drawing, settle these details too.
+## Other design questions
 
 - Which traits of the [approved pair](../characters/README.md) should carry over to other costumes?
 - Which chapter title fits the landing? The [pool](OUTLINE.md#chapter-title-pool) is provisional.

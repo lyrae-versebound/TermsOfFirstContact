@@ -12,6 +12,12 @@ The hair guide pairs the reference photo with the stone wall portrait. It also l
 | [Standalone prologue](prologue/exhibit-earth.png) | Reader art. The revised heading is “Prologue.” A generative lettering pass also introduced small drawing and texture variations. |
 | [Illustrated reading copy](../story/prologue/exhibit-earth.md) | The full page with a searchable [panel transcript](../story/prologue/exhibit-earth.md#panel-transcript), dialogue and sound effects. |
 
+## Book One · Production art
+
+[Page one · Approved pencil sketch](book-01/page-01-pencils.png) · [Script and final art notes](../notes/book-01-page-01.md#final-art-notes)
+
+The 35% handshake layout is approved. Keep the original signed PNG intact. Apply the eye and shoulder corrections and omit Kent’s name tag when drawing the finished panel.
+
 ## Official character sheets
 
 [Compare the approved pair](../characters/README.md) · [Alien Mulder](characters/alien-mulder-50-50.png) · [Alien Scully](characters/alien-scully-50-50.png)
@@ -74,3 +80,4 @@ Keep archived originals intact. Skip compression-only updates to files already i
 - Benjamin Henry Otieno expression sheet PNG · 1536 × 1024 · `140f90e25131965d66d954eb099e3eb22dd2cce4373d381a627021f203a81f96`
 - Clerk Kent character sheet PNG · 1536 × 1024 · `8000592d718cbb7366acb243218e02634a90b15474a81e422c47bb7c0877b216`
 - Clerk Kent down the ramp PNG · 1672 × 941 · `8f5f10212a59cbeada09d75475dc3ae1891df7f01b9045f7405111de415e58ef`
+- Book One, page one · Approved pencil sketch PNG · 1024 × 1536 · `6301850b979d7969027cd82c6a2ed149564832345cb4ab4ef65fe8b258e1ba54`

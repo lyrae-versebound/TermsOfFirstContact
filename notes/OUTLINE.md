@@ -31,7 +31,7 @@ Play the [landing and service](SCENES.md#service-on-earth) like a television col
 
 > **Alien Mulder** · Greetings! We come in peace.
 
-**5 · The handshake.** The largest panel takes approximately 40% of the page. Mulder enthusiastically shakes the Secretary-General’s hand. Keep the full exchange, four balloons and 21 words.
+**5 · The handshake.** The largest panel takes approximately 35% of the page in the [approved pencil sketch](book-01-page-01.md#approved-pencil-sketch). Mulder enthusiastically shakes the Secretary-General’s hand. Keep the full exchange, four balloons and 21 words.
 
 > **Alien Mulder** · Are you authorized to accept service on behalf of the inhabitants of this planet?
 >

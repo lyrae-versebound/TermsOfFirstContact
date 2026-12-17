@@ -2,15 +2,30 @@
 
 *Chapter One · Cold open · Tekno & Lyrae · December 16, 2026*
 
-**Working script for the writers, artist and letterer.** One page, six panels, six speech balloons. The dialogue, reveal order and [Class-7 design](class-7.md) are agreed. The finished artwork is still open.
+**Production script · Pencils approved by Tekno.** One page, six panels, six speech balloons. The dialogue, staging and [Class-7 design](class-7.md) are agreed. Finish and review the artwork one panel at a time before release.
 
-[Panel script](#panel-script) · [Page turn](#page-turn) · [What to catch on a second reading](#what-to-catch-on-a-second-reading) · [Art and lettering](#art-and-lettering) · [Saved for later](#saved-for-later)
+[Approved pencil sketch](#approved-pencil-sketch) · [Final art notes](#final-art-notes) · [Panel script](#panel-script) · [Page turn](#page-turn) · [What to catch on a second reading](#what-to-catch-on-a-second-reading) · [Art and lettering](#art-and-lettering) · [Saved for later](#saved-for-later)
 
 > Humanity discovers it isn't alone in the universe.
 >
 > Approximately seven minutes later, humanity discovers it's being sued.
 
 That’s the [pitch](SCENES.md#seven-minutes). Leave the clock off the page. [Exhibit Earth](../story/prologue/exhibit-earth.md) stands on its own as the prologue. A reader who starts here should get to experience first contact with everyone standing behind the barriers.
+
+## Approved pencil sketch
+
+[![Six pencil panels. A silver saucer lands at the UN. A scientist cries, Otieno begins his welcome and stops short. Two Greys in suits emerge. As Mulder shakes Otieno’s hand, Kent struggles with the paperwork behind him. Scully has the last word.](../art/book-01/page-01-pencils.png)](../art/book-01/page-01-pencils.png)
+
+**[Full-size pencils](../art/book-01/page-01-pencils.png) · 1024 × 1536 · December 16, 2026.** Keep this drawing intact. We tried giving the handshake roughly 31%, 35% and 42% of the page. Tekno picked **35%**. It gives the saucer room to make an entrance and keeps “You've been served.” tucked away until the reader gets to the bottom right.
+
+## Final art notes
+
+- **1 · The landing.** Use the top strip above for framing, roughly 2.57 times as wide as it is tall. Take the sunset, silver hull and flag reflections from the [UN arrival study](class-7.md#the-un-arrival). Keep the [new scales](../art/alien-scales.md) as subtle as the tiny glint in the pencils.
+- **3 and 4A · Otieno.** Face him toward the empty ramp as he speaks. Cut to his stunned silence before showing us why he stopped.
+- **4B and 5 · The lawyers.** Keep the likenesses as drawn. Preserve Scully’s glance at Mulder in 4B. He’s looking at Earth.
+- **5 · Otieno’s eyes.** His gaze passes just above Mulder in the sketch. Lower his pupils until he’s looking directly at Mulder’s eyes. Keep the raised brows and parted lips. It’s the surprise from 4A with just enough composure to get out “I… suppose so?”
+- **5 · Kent’s shoulder.** The far shoulder, just below his extended neck on the side nearest the boxes, has a stray block of machinery. Use the [character sheet](../characters/clerk-kent.md#drawing-kent) to restore the rounded shoulder joint and trace each arm to its own handle. **No name tag in the landing scene.** Save Scully’s handwritten sticker for later.
+- **5 · Reading order.** Keep Otieno’s reply lower than Mulder’s question. Give “WONDERFUL!” its own tail back to Mulder. Leave Scully’s quiet little balloon low on the right.
 
 ## Panel script
 
@@ -46,7 +61,7 @@ Everyone wants a record of the next few seconds.
 
 The UN Secretary-General, [Benjamin Henry Otieno](../characters/benjamin-henry-otieno.md), steps forward. He’s an accomplished diplomat, dignified and visibly moved. He’s about to become the first human to welcome representatives of an extraterrestrial civilization on behalf of Earth.
 
-He discreetly wipes his sweaty palm against his trousers in preparation for the historic handshake. Keep that hand in view.
+He faces the open hatch and discreetly wipes his sweaty palm against his trousers in preparation for the historic handshake. Keep that hand in view.
 
 > **Secretary-General** · On behalf of the people of Earth, I would like to welcome you to—
 
@@ -78,7 +93,7 @@ Keep the robot and its cargo out of the shot.
 
 ### 5 · The handshake
 
-*The largest panel, full width, approximately 40% of the page. Four balloons, 21 words.*
+*The largest panel, full width, approximately 35% of the page. Four balloons, 21 words.*
 
 Mulder enthusiastically shakes the hand the Secretary-General so carefully dried in panel 3. The cameras have their historic photograph.
 
@@ -90,7 +105,7 @@ Mulder enthusiastically shakes the hand the Secretary-General so carefully dried
 >
 > **Alien Scully** · You've been served.
 
-**The faces.** Mulder’s delight is completely genuine. He’s just shaken hands with an actual human being, and the gentleman appears to be able to help him with a pressing professional matter. Give the Secretary-General the beginnings of a relieved smile. For a fraction of a second he might think the encounter is going exceptionally well.
+**The faces.** Mulder’s delight is completely genuine. He’s just shaken hands with an actual human being, and the gentleman appears to be able to help him with a pressing professional matter. Otieno meets Mulder’s eyes. He’s still trying to take in what he saw in 4A, and now he’s being asked a question.
 
 Scully delivers the last line with the professional matter-of-factness of someone confirming a dental appointment.
 
@@ -98,7 +113,7 @@ Scully delivers the last line with the professional matter-of-factness of someon
 
 Stacks of actual paper. Cardboard file boxes, the kind Earth lawyers bring to court. Labels on the ends of the boxes. Post-it notes sticking out of the stacks. Amid all that extraordinary technology, somebody has been very busy with ordinary office supplies.
 
-The top box is listing alarmingly. A single yellow Post-it floats away. Kent’s narrowed amber eyes follow it. At this distance his [name tag](../characters/clerk-kent.md#when-the-reader-learns-his-name) is just a red-and-white rectangle with indistinct black strokes. Leave the handwriting illegible.
+The top box is listing alarmingly. A single yellow Post-it floats away. Kent’s narrowed amber eyes follow it. Leave his chest clear except for the firm’s insignia. Save [the name tag](../characters/clerk-kent.md#when-the-reader-learns-his-name) for a later scene.
 
 Let the reader see the handshake first and discover the robot a beat later. The paperwork is there in the background of humanity’s first official photograph with extraterrestrials.
 
@@ -162,7 +177,7 @@ Follow [the original teaser’s treatment](../art/Terms-of-First-Contact-Art-Sty
 | [The reveal at a distance](../art/characters/alien-mulder-and-scully-full-body-60-40.png) | [The faces up close](../art/characters/alien-mulder-and-scully-stone-wall-50-50.png) |
 |---|---|
 | [![The two Greys in their approved full-length Mulder and Scully cosplay.](../art/characters/alien-mulder-and-scully-full-body-60-40.png)](../art/characters/alien-mulder-and-scully-full-body-60-40.png) | [![The approved close portrait with Mulder’s loose forelock and Scully’s side-parted copper bob.](../art/characters/alien-mulder-and-scully-stone-wall-50-50.png)](../art/characters/alien-mulder-and-scully-stone-wall-50-50.png) |
-| **60% human / 40% Grey.** Use for full-length and wider views, especially when the pair are small in 4B. | **50% human / 50% Grey.** Use when the faces fill the shot. The stone wall portrait sets the everyday mid-series hair. |
+| **60% human / 40% Grey.** Use for full-length and wider views. | **50% human / 50% Grey.** Use for close-ups. The stone wall portrait sets the everyday mid-series hair. Preserve the approved faces in 4B and 5. |
 
 These are likeness references. Draw the expressions and poses for this scene. The partners keep the same Morphic Field settings throughout. Preserve their silver-grey skin, enlarged skulls, slender necks and glossy black eyes. Keep Mulder’s mole on his anatomical right cheek.
 
