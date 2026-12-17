@@ -12,6 +12,8 @@ Read the [full page-one script](book-01-page-01.md) first. Open at UN headquarte
 
 Pair [Ben’s reaction in 4A](book-01-page-01.md#4a--the-reaction) with [the partners in 4B](book-01-page-01.md#4b--the-reveal). End with [the approved handshake](book-01-page-01.md#5--the-handshake) at full width. Scully has turned toward Ben. She’s smiling as she begins to say “You've been served.”
 
+The first full-page proof led to a [standing copyright rule](../art/Terms-of-First-Contact-Art-Style-Draft.md#page-copyright). Review the revised proof with Tekno before release. The notice sits in the paper margin below Scully’s balloon. The artwork and lettering are unchanged.
+
 Tekno approved [Clerk Kent’s character sheet](../characters/clerk-kent.md#drawing-kent) and [the wheelbarrow illustration](../characters/clerk-kent.md#down-the-ramp). In panel 5 the ramp starts at the hatch. Kent and the wheelbarrow sit farther back, with one yellow Post-it floating away. Save the name tag for later on Earth. **Whether he keeps wearing it is open.** If he stops, keep [the scene where he tenderly puts it away](../characters/clerk-kent.md#if-he-ever-takes-it-off).
 
 Tekno approved [Ben’s character sheet](../characters/benjamin-henry-otieno.md#drawing-ben) and [all six expressions](../characters/benjamin-henry-otieno.md#six-expressions). Preserve the silver mustache, blue tie, gold UN pin and the boyhood wonder in his eyes.

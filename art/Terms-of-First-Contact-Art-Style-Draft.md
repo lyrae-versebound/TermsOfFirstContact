@@ -76,12 +76,19 @@ Compare the ship to [both approved Class-7 drawings](../notes/class-7.md#approve
 
 Try the handshake as the brightest point. Behind it, give the robot a clear stretch of ramp so the stack of paper stands out against the ship. At phone size, can you see the handshake first and discover the paperwork a beat later?
 
+## Page copyright
+
+Set **© 2026, VerseBound Studios** once in the lower-right margin of each finished page. Align it with the right edge of the last panel. Use small, quiet type in a muted ink color on the warm paper. It should be easy to read at full size and easy to miss while reading the story.
+
+Add the line during page assembly. Leave the original panels untouched. On page one, keep it below the frame so Scully’s “You've been served.” gets the last word.
+
 ## Before a page goes to review
 
 - Read the panels at phone width.
 - Follow each balloon tail.
 - Check the faces against the right portrait for the shot.
 - Read every label aloud against the script.
+- Check the [copyright line](#page-copyright) at full size and the final balloon at phone width.
 - Cover the final line and see how much of the joke the picture tells on its own.
 
 [Artwork index](README.md) · [Voice and timing](../notes/STYLE.md) · [Writers’ desk](../notes/HANDOFF.md)
