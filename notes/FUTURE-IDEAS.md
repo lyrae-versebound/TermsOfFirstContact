@@ -20,6 +20,10 @@ Keep the [original wording](SCENES.md#the-inside-cover) too. This draft picks up
 
 The notice is part of the fiction. The [actual reading license](../LICENSE) stays separate.
 
+## If Clerk Kent ever takes off the sticker
+
+We’ll decide later whether he wears it permanently. **If he stops wearing it, we owe him [this quiet scene](../characters/clerk-kent.md#if-he-ever-takes-it-off).** He tenderly takes the sticker off and puts it away in a special place. It’s the one Scully wrote his name on.
+
 ## Other ideas to come back to
 
 - [The first paid receipt](PUBLISHING.md#the-first-receipt) gives the reader their own version of the last panel of *Exhibit Earth*.

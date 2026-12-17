@@ -134,6 +134,8 @@ Keep 1993 as a joke in this draft. We haven’t set his age or his personal time
 
 Tekno’s [“Why never Leia?”](CAST.md#why-never-leia) gives her the last reaction again. Luke gets Mara Jade. He knows all the lore and still thinks the problem is Leia’s looks. If we use Han and Leia too, keep the question specific to when he’s Luke.
 
+Pair that sigh with [the origin of Clerk Kent](../characters/clerk-kent.md#the-origin-of-clerk-kent). “I could kiss you!” / “You could.” Mulder is already looking for a telephone booth. The first time Kent offers a shoulder pat, she stops him. [The second time](../characters/clerk-kent.md#the-second-time), he gets to finish it.
+
 [Other possible pairings](../origins/Founding-Conversation.md#the-morphic-field-manipulators) include Gomez and Morticia, Indiana Jones and Marion, Neo and Trinity, Kirk and Rand, Superman and Lois, the Doctor and Rose, Roger and Jessica Rabbit, Kermit and Miss Piggy, Westley and Buttercup, and the fox Robin Hood and Maid Marian. A change can happen between panels while the conversation carries straight on.
 
 ## Three galaxies

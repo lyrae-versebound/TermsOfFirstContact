@@ -8,7 +8,9 @@
 
 Read the [full page-one script](book-01-page-01.md) first. Open at UN headquarters in New York City. Let the prepared landing area tell us the visitors were expected. [Benjamin Henry Otieno](../characters/benjamin-henry-otieno.md) receives the papers and later recruits DeVino. Save the [earlier two-page script](opening-draft.md) for later.
 
-Next up for discussion are the little robot and its wheelbarrow. Tekno approved [Ben’s character sheet](../characters/benjamin-henry-otieno.md#drawing-ben) and [all six expressions](../characters/benjamin-henry-otieno.md#six-expressions). Preserve the silver mustache, blue tie, gold UN pin and the boyhood wonder in his eyes.
+The little robot is [Clerk Kent](../characters/clerk-kent.md). Read [the wheelbarrow scene](../characters/clerk-kent.md#down-the-ramp) and [the design notes](../characters/clerk-kent.md#drawing-kent). When Tekno is ready for a character sheet, compare the same pose with and without the sticker. **Whether he keeps wearing it is open.** If he stops, keep [the scene where he tenderly puts it away](../characters/clerk-kent.md#if-he-ever-takes-it-off).
+
+Tekno approved [Ben’s character sheet](../characters/benjamin-henry-otieno.md#drawing-ben) and [all six expressions](../characters/benjamin-henry-otieno.md#six-expressions). Preserve the silver mustache, blue tie, gold UN pin and the boyhood wonder in his eyes.
 
 The welcome breaks off in panel 3. Hold the silent reaction in 4A. Reveal the Greys in 4B. Keep the original four balloons in panel 5, about 40% of the page, with the handshake in front and the robot struggling down the ramp behind Mulder.
 
@@ -19,6 +21,8 @@ Collaborate with Tekno on the scene and layout before generating new artwork. St
 Choose the [approved portrait by shot size](../characters/README.md#shot-size). If the ramp reveal shows the partners head to toe, use 60% human / 40% Grey. For a close-up, use 50/50. Check [continuity](CONTINUITY.md). Render and review the opening before adding pages to the [book](../story/book-01/README.md).
 
 ## Find a conversation again
+
+- [The origin of Clerk Kent](../characters/clerk-kent.md#the-origin-of-clerk-kent) goes back to a pair of glasses and a missed invitation. No name tag in that flashback. Save [the handwritten reveal](../characters/clerk-kent.md#when-the-reader-learns-his-name) for a close-up on Earth.
 
 - [Coffee with the governor](../characters/benjamin-henry-otieno.md#coffee-with-the-governor), [Ben and Mickey at the microphones](../characters/benjamin-henry-otieno.md#the-press-conferences) and [the childhood drawing](../characters/benjamin-henry-otieno.md#the-childhood-drawing) belong to the same character brief. Let the friendship show when they start answering for each other.
 - [Future ideas](FUTURE-IDEAS.md) includes the inside front cover. By opening the book to read the notice, the reader has already agreed on behalf of their descendants and their entire species.

@@ -94,9 +94,11 @@ Mulder enthusiastically shakes the hand the Secretary-General so carefully dried
 
 Scully delivers the last line with the professional matter-of-factness of someone confirming a dental appointment.
 
-**Behind Mulder.** A small robot is struggling to maneuver the alien equivalent of an enormous wheelbarrow down the ramp. Leave enough of the ramp clear to see what it’s carrying.
+**Behind Mulder.** A small robot, [Clerk Kent](../characters/clerk-kent.md#down-the-ramp), is struggling to maneuver the alien equivalent of an enormous wheelbarrow down the ramp. It’s pulling him downhill. Feet out in front, body leaning back, neck stretched to its limit to see over the load. Leave enough of the ramp clear to see what he’s carrying.
 
 Stacks of actual paper. Cardboard file boxes, the kind Earth lawyers bring to court. Labels on the ends of the boxes. Post-it notes sticking out of the stacks. Amid all that extraordinary technology, somebody has been very busy with ordinary office supplies.
+
+The top box is listing alarmingly. A single yellow Post-it floats away. Kent’s narrowed amber eyes follow it. At this distance his [name tag](../characters/clerk-kent.md#when-the-reader-learns-his-name) is just a red-and-white rectangle with indistinct black strokes. Leave the handwriting illegible.
 
 Let the reader see the handshake first and discover the robot a beat later. The paperwork is there in the background of humanity’s first official photograph with extraterrestrials.
 

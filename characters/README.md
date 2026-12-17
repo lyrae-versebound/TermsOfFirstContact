@@ -58,6 +58,7 @@ Tekno approved both references for the UN Secretary-General. Use the [portrait a
 | Character | Read at a glance | Keep open for design review |
 |---|---|---|
 | The partners | Use the sheets above in their default forms. | What carries across other transformations? |
+| [Clerk Kent](clerk-kent.md#drawing-kent) | Three feet of meticulously maintained silver machinery. Amber eyes, enormous feet, one very serious file clerk. | Compare the same pose with and without [Scully’s handwritten name tag](clerk-kent.md#the-name-tag). Only a close-up should give away his name. Permanence is open. |
 | [DeVino](../notes/CAST.md#michael-mickey-devino) | Older Ohioan, glasses, comfortable in a crowded hearing room. Recently retired governor. | Fictional features, personal effects, court clothes and retirement clothes. |
 | [Judge](../notes/CAST.md#the-presiding-judge) | Cropped recordings on an apparent throne, brief live calls from the golf course. | Anatomy from [larval attorney to judge](../notes/CAST.md#a-species-of-lawyers-and-judges). Save the full ceremonial figure for the first time he presides in person, late in the case. |
 

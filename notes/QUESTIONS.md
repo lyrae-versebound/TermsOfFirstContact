@@ -11,6 +11,12 @@ Before drawing, settle these details too.
 - Which traits of the [approved pair](../characters/README.md) should carry over to other costumes?
 - Which chapter title fits the landing? The [pool](OUTLINE.md#chapter-title-pool) is provisional.
 
+## Clerk Kent
+
+- Does his [first proper close-up](../characters/clerk-kent.md#when-the-reader-learns-his-name) give readers his name? When do we go back to the glasses and the telephone booth?
+- Does he keep wearing the sticker? We can decide later. If he stops, when do we see him [tenderly take it off](../characters/clerk-kent.md#if-he-ever-takes-it-off), and what special place has he chosen for it?
+- How long can we leave readers wondering whether he can speak?
+
 ## Before the legal argument
 
 - Who challenges Benjamin Henry Otieno’s authority to accept service? After [the coffee exchange](../characters/benjamin-henry-otieno.md#coffee-with-the-governor), what persuades DeVino to come out of retirement?

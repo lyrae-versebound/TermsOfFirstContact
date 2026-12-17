@@ -4,6 +4,7 @@
 |---|---|
 | [Alien Mulder](#the-young-attorney--alien-mulder) | To visit Earth. |
 | [Alien Scully](#his-business-partner--alien-scully) | To spend time with him. |
+| [Clerk Kent](#clerk-kent) | To get every last piece of paper down the ramp. |
 | [Benjamin Henry Otieno](#the-un-secretary-general) | To shake hands with someone from the stars. |
 | [Mickey DeVino](#michael-mickey-devino) | To enjoy his retirement. |
 | [The judge](#the-presiding-judge) | To finish a round of golf. |
@@ -73,11 +74,19 @@ Alien Mulder turns into Luke Skywalker. Alien Scully takes one look at him and t
 > **Him, genuinely puzzled**\
 > “Leia isn’t that bad looking, for a human.”
 
-She sighs and slowly shakes her head. End on her face.
+She sighs and slowly shakes her head. Stay on her face. [A little mechanical hand](../characters/clerk-kent.md#the-second-time) reaches into the frame and pats her shoulder.
 
 **For the writers only.** Leia is Luke’s twin sister. In [*Star Wars Legends*](https://www.penguinrandomhouse.com/series/NJO/star-wars-the-new-jedi-order---legends/), Mara is his wife. He knows both facts. He thinks she’s judging Leia’s looks. She’s trying to tell him which relationship she wants.
 
 If we use the [earlier Han Solo and Leia pairing](../origins/Founding-Conversation.md#the-morphic-field-manipulators) first, give him one extra clause. “How come you never turn into Leia **when I’m Luke**?”
+
+## Clerk Kent
+
+[The firm’s file clerk](../characters/clerk-kent.md) is a fully sentient, highly respected professional who actually enjoys being a file clerk. He can research millions of precedents at once. When we meet him, he’s trying to keep a wheelbarrow from running away with him. He’s just lost a Post-it.
+
+He’s Scully’s confidant. She can tell him “Don’t.” and he’ll know exactly what she means. See [the day she named him](../characters/clerk-kent.md#the-origin-of-clerk-kent) for the first time he tries to pat her on the shoulder.
+
+Mulder supplies [the Earth name tag](../characters/clerk-kent.md#the-name-tag). Scully writes his name. Kent takes exceptionally good care of it.
 
 ## The UN Secretary-General
 
