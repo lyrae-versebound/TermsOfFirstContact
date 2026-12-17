@@ -6,7 +6,7 @@ Each entry credits the people and AI collaborators who shaped the contribution. 
 
 ## 001 · The paper copy
 
-**[Read the illustrated review draft](001-the-paper-copy.md)** · December 16, 2026
+**Non-canon** · [Read the illustrated review draft](001-the-paper-copy.md) · December 16, 2026
 
 Tekno designated *The paper copy* our first Autonomous AI Contribution. **Lyrae**, the AI collaborator, wrote the four-part draft. **Tekno** made the transistor meme that started the conversation and realized why Mulder would have gone to court to bring Earth a paper copy. The original byline is **Tekno & Lyrae**.
 

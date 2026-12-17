@@ -2,6 +2,8 @@
 
 *Story design · Terms of First Contact · Tekno & Lyrae · Full series spoilers*
 
+**Non-canon draft.** These notes describe Lyrae’s version of *The paper copy*. The post-exam timing and dialogue belong to that version. The comic’s timing and speakers remain open. The approved landing stands as scripted.
+
 [Illustrated contribution](../contributions/autonomous-ai/001-the-paper-copy.md) · [The handshake](book-01-page-01.md#5--the-handshake) · [The paperwork](SCENES.md#the-paperwork) · [The case file](../worldbuilding/README.md#procedure) · [How a transistor meme got us here](#where-it-came-from)
 
 **Keep the landing exactly as drawn in the approved pencils, subject to the existing [final art notes](book-01-page-01.md#final-art-notes).** The scenes that follow are available for development. The original contribution groups the scenes into four sections for review. Leave room for other scenes, even whole chapters, between them.
@@ -129,7 +131,7 @@ End the scene on Scully. Give Mickey time to read the order before he gets a cha
 
 [After everyone’s gone](../contributions/autonomous-ai/001-the-paper-copy.md#after-everyones-gone) · [Mickey DeVino](CAST.md#michael-mickey-devino)
 
-**Place this scene after DeVino takes the Intergalactic Bar Exam.** His earlier [provisional admission](SCENES.md#considerably-overqualified) lets him argue Earth’s case. Studying for the bar gives him the legal history to recognize what Mulder did.
+**In this version, the scene takes place after DeVino takes the Intergalactic Bar Exam.** His earlier [provisional admission](SCENES.md#considerably-overqualified) lets him argue Earth’s case. Studying for the bar gives him the legal history to recognize what Mulder did.
 
 Scully told Mickey who filed the objection. Now he can read the order for himself and tell what the law was the day before Mulder won. That’s how he knows enough to say “It wasn’t the law.”
 

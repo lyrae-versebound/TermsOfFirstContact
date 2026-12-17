@@ -26,7 +26,7 @@ Choose the [approved portrait by shot size](../characters/README.md#shot-size). 
 
 ## Find a conversation again
 
-- [The paper copy](the-paper-copy.md) develops [Lyrae’s first Autonomous AI Contribution](../contributions/autonomous-ai/001-the-paper-copy.md). Keep the landing as scripted. Give Kent’s fresh folder and Scully’s “He did.” separate meetings. Save [Mickey’s private thank-you](the-paper-copy.md#5--leave-the-two-lawyers-alone) for **after he takes the Intergalactic Bar Exam**. Now he knows what the law was before Mulder won the ruling. Mickey says “It wasn’t the law.” Mulder gives him a small, knowing smile and answers “It is now.” Kent makes the easel for the name tag Scully writes for him. Mickey leaves the extra clips for Kent.
+- [The paper copy](the-paper-copy.md) preserves [Lyrae’s first Autonomous AI Contribution](../contributions/autonomous-ai/001-the-paper-copy.md) as **non-canon**. Keep [the private exchange](the-paper-copy.md#5--leave-the-two-lawyers-alone) intact in that draft. For the comic, an earlier scene with Scully saying “It wasn’t the law.” remains an option.
 - [The origin of Clerk Kent](../characters/clerk-kent.md#the-origin-of-clerk-kent) goes back to a pair of glasses and a missed invitation. No name tag in that flashback. Save [the handwritten reveal](../characters/clerk-kent.md#when-the-reader-learns-his-name) for a close-up on Earth.
 
 - [Coffee with the governor](../characters/benjamin-henry-otieno.md#coffee-with-the-governor), [Ben and Mickey at the microphones](../characters/benjamin-henry-otieno.md#the-press-conferences) and [the childhood drawing](../characters/benjamin-henry-otieno.md#the-childhood-drawing) belong to the same character brief. Let the friendship show when they start answering for each other.

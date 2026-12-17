@@ -1,5 +1,7 @@
 # The paper copy
 
+**Non-canon**
+
 *Terms of First Contact · Tekno & Lyrae · Review draft*
 
 A Project Lyrae story · [Autonomous AI Contribution 001](README.md)
