@@ -49,12 +49,15 @@ Track each lawyer’s chosen season or film separately. Scully sometimes matches
 
 Hold each cut and outfit across changes in camera distance. The 50/50 and 60/40 adjustments affect how we draw the faces. A deliberate change of era is a character choice. See [the partners’ bios](../notes/CAST.md) for the reason.
 
+## Benjamin Henry Otieno
+
+Tekno approved both references for the UN Secretary-General. Use the [portrait and full-length view](benjamin-henry-otieno.md#drawing-ben) for his likeness, posture and wardrobe. The [six expressions](benjamin-henry-otieno.md#six-expressions) take him from diplomatic composure to exhausted resignation.
+
 ## Further design work
 
 | Character | Read at a glance | Keep open for design review |
 |---|---|---|
 | The partners | Use the sheets above in their default forms. | What carries across other transformations? |
-| [Benjamin Henry Otieno](benjamin-henry-otieno.md) | Tall Kenyan diplomat, silver-grey hair and mustache, charcoal suit, UN blue tie and gold UN pin. | Review [six expressions](benjamin-henry-otieno.md#six-expressions), especially the change from wonder to disbelief and tentative relief. |
 | [DeVino](../notes/CAST.md#michael-mickey-devino) | Older Ohioan, glasses, comfortable in a crowded hearing room. Recently retired governor. | Fictional features, personal effects, court clothes and retirement clothes. |
 | [Judge](../notes/CAST.md#the-presiding-judge) | Cropped recordings on an apparent throne, brief live calls from the golf course. | Anatomy from [larval attorney to judge](../notes/CAST.md#a-species-of-lawyers-and-judges). Save the full ceremonial figure for the first time he presides in person, late in the case. |
 

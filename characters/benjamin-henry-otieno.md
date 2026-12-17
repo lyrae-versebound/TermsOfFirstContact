@@ -48,6 +48,10 @@ Give him time to think. Every so often let a pause run just long enough to make 
 
 ## Drawing Ben
 
+**Approved character sheet · December 16, 2026**
+
+[![Benjamin Henry Otieno, UN Secretary-General. A close portrait shows his raised brow and crooked smile. In the full-length view he walks the red carpet, speech in hand, looking up at the arriving ship.](../art/characters/benjamin-henry-otieno.png)](../art/characters/benjamin-henry-otieno.png)
+
 A tall, slender, athletic man with excellent posture and deep brown skin. Closely cropped silver-grey hair, slightly prominent ears, a long expressive face, warm intelligent eyes, expressive eyebrows and deep smile lines. Keep the neatly trimmed silver mustache. His slightly asymmetrical smile has a hint of mischief in it. Give him one of those faces that immediately inspires confidence.
 
 He wears impeccably tailored charcoal suits, his signature United Nations blue tie and a small gold UN lapel pin. The two visitors wear [their own firm’s gold insignia](../art/alien-scales.md). At the handshake, keep the three pins straight.
@@ -55,6 +59,10 @@ He wears impeccably tailored charcoal suits, his signature United Nations blue t
 **For the artist.** A passing resemblance to Barack Obama is intentional. Borrow a little of the measured cadence, the way a smile starts on one side and the pause before a dry observation. Let the mustache, the long face and Ben’s own expressions give him a recognizable silhouette. Keep the reference to his inspiration out of the dialogue and captions.
 
 ### Six expressions
+
+**Approved expression sheet · December 16, 2026** · Read left to right across each row.
+
+[![Ben’s six expressions. Top row shows composure, wonder and disbelief. Bottom row shows tentative relief, realization and exhausted resignation.](../art/characters/benjamin-henry-otieno-expressions.png)](../art/characters/benjamin-henry-otieno-expressions.png)
 
 | Expression | What to look for |
 |---|---|
@@ -65,7 +73,7 @@ He wears impeccably tailored charcoal suits, his signature United Nations blue t
 | The moment of realization | “You've been served.” Find the instant it sinks in, even if we hold that reaction for later. Scully gets the last word on page one. |
 | Exhausted resignation | We’re going to get considerable mileage out of this expression. He is still perfectly polite. |
 
-These are studies for the artist. Preserve the silence in 4A and the six balloons in the [script](../notes/book-01-page-01.md#reading-the-last-panel). The English line is a thought for the performance.
+Use the top middle portrait for the moment he sees the saucer. Keep the top right for the silence in 4A and the bottom left for the handshake. Preserve the six balloons in the [script](../notes/book-01-page-01.md#reading-the-last-panel). The English line is a thought for the performance.
 
 ## Coffee with the governor
 
