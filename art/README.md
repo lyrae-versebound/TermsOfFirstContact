@@ -18,9 +18,11 @@ The hair guide pairs the reference photo with the stone wall portrait. It also l
 
 **Benjamin Henry Otieno** · [Portrait and full-length view](characters/benjamin-henry-otieno.png) · [Six expressions](characters/benjamin-henry-otieno-expressions.png) · [Drawing Ben](../characters/benjamin-henry-otieno.md#drawing-ben)
 
+**Clerk Kent** · [With and without the Earth name tag](characters/clerk-kent.png) · [Drawing Kent](../characters/clerk-kent.md#drawing-kent) · [Name tag by shot size](../characters/clerk-kent.md#when-the-reader-learns-his-name)
+
 ## The firm’s insignia
 
-Use the [approved alien scales](alien-scales.md) for both lapel pins and the Class-7. The [full-size detail](references/alien-scales.png) supersedes the earlier scales in the portraits and ship studies. Keep those original images intact.
+Use the [approved alien scales](alien-scales.md) for both lapel pins, the Class-7 and Clerk Kent’s chest insignia. The [full-size detail](references/alien-scales.png) supersedes the earlier scales in the portraits and ship studies. Keep those original images intact.
 
 ## Approved portraits
 
@@ -70,3 +72,4 @@ Keep archived originals intact. Skip compression-only updates to files already i
 - Alien scales PNG · 1536 × 1024 · `9996fe3b03e81b052cf4f45e1d7c8c002d1540bb432ff299120b1dd241b714ba`
 - Benjamin Henry Otieno character sheet PNG · 1536 × 1024 · `fae02f817b922cb4d2bb59c429545d43fd86751c1e1878dee3edb1114693ee0d`
 - Benjamin Henry Otieno expression sheet PNG · 1536 × 1024 · `140f90e25131965d66d954eb099e3eb22dd2cce4373d381a627021f203a81f96`
+- Clerk Kent character sheet PNG · 1536 × 1024 · `8000592d718cbb7366acb243218e02634a90b15474a81e422c47bb7c0877b216`

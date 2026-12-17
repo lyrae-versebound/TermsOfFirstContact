@@ -6,7 +6,7 @@
 
 > The floating crescents suggest a civilization that mastered antigravity long before it invented billable hours.
 
-**One design in three places.** A. Mulder and A. Scully wear identical gold lapel pins. The same emblem sits on the dark navy stripe of the [Class-7](../notes/class-7.md#the-scales-on-the-actual-page).
+**One design in four places.** A. Mulder and A. Scully wear identical gold lapel pins. The same emblem sits on the dark navy stripe of the [Class-7](../notes/class-7.md#the-scales-on-the-actual-page) and on [Clerk Kent’s chest](../characters/clerk-kent.md#drawing-kent), opposite the spot for his name tag.
 
 ## Drawing the scales
 

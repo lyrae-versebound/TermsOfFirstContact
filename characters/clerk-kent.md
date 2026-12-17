@@ -68,6 +68,14 @@ He has no appreciation whatsoever for Mulder’s obsession with Earth culture. H
 
 ## Drawing Kent
 
+**Approved character sheet · December 16, 2026**
+
+[![Clerk Kent holds a neat stack of tabbed folders under one arm. Both views show the same half-lidded amber stare, gold scales and oversized feet. On the right he wears a crooked red-and-white sticker reading “HELLO / My name is / Clerk Kent.”](../art/characters/clerk-kent.png)](../art/characters/clerk-kent.png)
+
+**Left** · Use this view for his usual finish and for the [naming flashback](#the-origin-of-clerk-kent). Mulder supplies the glasses in that scene.
+
+**Right** · Use this view on Earth. Scully’s handwriting is legible here for reference. In [the landing panel](../notes/book-01-page-01.md#5--the-handshake), the sticker is too far away to read.
+
 Picture the most serious professional on the team. He would be absolutely horrified to discover that he’s become Earth’s favorite extraterrestrial celebrity.
 
 Keep the sophisticated machinery and the practical, mid-century retrofuturist shapes. The same oversized feet that make him endearing are doing their level best to keep him upright on that ramp. He’d be indignant at the suggestion that he’s cute.
@@ -184,7 +192,7 @@ For all his apparent indignation, Kent takes exceptionally good care of **that p
 
 ### Is it permanent?
 
-**We’ll decide later.** When we’re ready to try his character sheet, compare the same pose with and without the sticker. Does it add personality? Does it make him look a little too deliberately cute? He should look every bit as serious in both versions.
+**We’ll decide later.** The [approved sheet](#drawing-kent) keeps both versions side by side. Does the sticker add personality? Does it make him look a little too deliberately cute? He should look every bit as serious in both versions.
 
 It works beautifully as a piece of Earth etiquette Mulder discovered for this one assignment. Then again, Scully wrote it.
 

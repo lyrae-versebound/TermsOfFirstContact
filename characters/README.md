@@ -53,12 +53,15 @@ Hold each cut and outfit across changes in camera distance. The 50/50 and 60/40 
 
 Tekno approved both references for the UN Secretary-General. Use the [portrait and full-length view](benjamin-henry-otieno.md#drawing-ben) for his likeness, posture and wardrobe. The [six expressions](benjamin-henry-otieno.md#six-expressions) take him from diplomatic composure to exhausted resignation.
 
+## Clerk Kent
+
+Tekno approved [the side-by-side character sheet](clerk-kent.md#drawing-kent). On the left, Kent has the firm’s gold scales. On the right, he also wears Scully’s handwritten sticker for the Earth visit. Keep his name legible only in close-up. [Whether he keeps wearing it](clerk-kent.md#is-it-permanent) is open.
+
 ## Further design work
 
 | Character | Read at a glance | Keep open for design review |
 |---|---|---|
 | The partners | Use the sheets above in their default forms. | What carries across other transformations? |
-| [Clerk Kent](clerk-kent.md#drawing-kent) | Three feet of meticulously maintained silver machinery. Amber eyes, enormous feet, one very serious file clerk. | Compare the same pose with and without [Scully’s handwritten name tag](clerk-kent.md#the-name-tag). Only a close-up should give away his name. Permanence is open. |
 | [DeVino](../notes/CAST.md#michael-mickey-devino) | Older Ohioan, glasses, comfortable in a crowded hearing room. Recently retired governor. | Fictional features, personal effects, court clothes and retirement clothes. |
 | [Judge](../notes/CAST.md#the-presiding-judge) | Cropped recordings on an apparent throne, brief live calls from the golf course. | Anatomy from [larval attorney to judge](../notes/CAST.md#a-species-of-lawyers-and-judges). Save the full ceremonial figure for the first time he presides in person, late in the case. |
 
