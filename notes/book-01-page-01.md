@@ -22,10 +22,11 @@ That’s the [pitch](SCENES.md#seven-minutes). Leave the clock off the page. [Ex
 
 - **1 · The landing.** Use the [approved color panel](#1--the-landing) at full width. Preserve the gold scales, reflected flags and gradual fall into shadow toward the rear support.
 - **2 · Humanity.** Place the [approved color close-up](#2--humanity) on the left of the second row. Keep the scientist’s tear and the folded sheet between the reporter’s teeth clear at reading size.
-- **3 and 4A · Otieno.** Use the [approved color panel](#3--the-anticipation) on the right of the second row. Keep the gap between Ben’s hand and his trousers visible. Cut to his stunned silence before showing us why he stopped.
+- **3 · The anticipation.** Use the [approved color panel](#3--the-anticipation) on the right of the second row. Keep the gap between Ben’s hand and his trousers visible.
+- **4A · The reaction.** Place the [approved silent close-up](#4a--the-reaction) on the left of the third row. Keep the startled faces behind Ben in the frame. His eyes lead us right into 4B.
 - **Flag order at assembly.** In panel 1, Brazil appears directly below the UN flag. In panel 3, Kenya appears between them. Check the two angles together with Tekno before making any changes.
 - **4B and 5 · The lawyers.** Keep the likenesses as drawn. Preserve Scully’s glance at Mulder in 4B. He’s looking at Earth.
-- **5 · Otieno’s eyes.** His gaze passes just above Mulder in the sketch. Lower his pupils until he’s looking directly at Mulder’s eyes. Keep the raised brows and parted lips. It’s the surprise from 4A with just enough composure to get out “I… suppose so?”
+- **5 · Otieno’s eyes.** His gaze passes just above Mulder in the sketch. Lower his pupils until he’s looking directly at Mulder’s eyes. Keep the raised brows and parted lips. It’s [the surprise from 4A](#4a--the-reaction) with just enough composure to get out “I… suppose so?”
 - **5 · Kent’s shoulder.** The far shoulder, just below his extended neck on the side nearest the boxes, has a stray block of machinery. Use the [character sheet](../characters/clerk-kent.md#drawing-kent) to restore the rounded shoulder joint and trace each arm to its own handle. **No name tag in the landing scene.** Save Scully’s handwritten sticker for later.
 - **5 · Reading order.** Keep Otieno’s reply lower than Mulder’s question. Give “WONDERFUL!” its own tail back to Mulder. Leave Scully’s quiet little balloon low on the right.
 
@@ -86,6 +87,10 @@ End the balloon on the dash. Hold the visitors out of sight.
 ### 4A · The reaction
 
 *First of the two smaller panels. Complete silence.*
+
+[![Golden light catches Ben’s silver curls. His eyes widen and his lips stay parted mid-word. Behind him, the crowd stares up and to the right beneath the UN flag.](../art/book-01/page-01-panel-04a.png)](../art/book-01/page-01-panel-04a.png)
+
+**[Approved color artwork](../art/book-01/page-01-panel-04a.png) · Tekno · December 16, 2026 · 1423 × 1105**
 
 Stay on the Secretary-General. His mouth is still forming the last “to” of his welcome.
 

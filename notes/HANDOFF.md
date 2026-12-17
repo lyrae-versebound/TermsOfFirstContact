@@ -8,9 +8,9 @@
 
 Read the [full page-one script](book-01-page-01.md) first. Open at UN headquarters in New York City. Let the prepared landing area tell us the visitors were expected. [Benjamin Henry Otieno](../characters/benjamin-henry-otieno.md) receives the papers and later recruits DeVino. Save the [earlier two-page script](opening-draft.md) for later.
 
-**Pencils and color panels 1–3 approved.** Use [Tekno’s selected sketch](book-01-page-01.md#approved-pencil-sketch) for the layout. Match the sunset in [The landing](book-01-page-01.md#1--the-landing) and [Humanity](book-01-page-01.md#2--humanity). In [The anticipation](book-01-page-01.md#3--the-anticipation), Ben’s hand has just left his thigh. He’s already getting ready for the handshake.
+**Pencils and color panels 1, 2, 3 and 4A approved.** Use [Tekno’s selected sketch](book-01-page-01.md#approved-pencil-sketch) for the layout. Match the sunset in [The landing](book-01-page-01.md#1--the-landing) and [Humanity](book-01-page-01.md#2--humanity). In [The anticipation](book-01-page-01.md#3--the-anticipation), Ben’s hand has just left his thigh. He’s already getting ready for the handshake.
 
-Next, discuss [panel 4A · The reaction](book-01-page-01.md#4a--the-reaction) with Tekno before drawing. Cut to Ben’s face, his mouth still forming “to.” Use the top right of [his expression sheet](../characters/benjamin-henry-otieno.md#six-expressions). Complete silence. Keep the visitors out of sight until 4B.
+Next, discuss [panel 4B · The reveal](book-01-page-01.md#4b--the-reveal) with Tekno before drawing. Follow [Ben’s gaze in 4A](book-01-page-01.md#4a--the-reaction) to the two Greys. Mulder finally gets to say “Greetings! We come in peace.” Scully watches his face when he says it. Save Kent and the paperwork for 5.
 
 Tekno approved [Clerk Kent’s character sheet](../characters/clerk-kent.md#drawing-kent) and [the wheelbarrow illustration](../characters/clerk-kent.md#down-the-ramp). Use the left-hand view for the landing. Fix the far shoulder and keep the escaping yellow Post-it clear of the load. Save the name tag for later on Earth. **Whether he keeps wearing it is open.** If he stops, keep [the scene where he tenderly puts it away](../characters/clerk-kent.md#if-he-ever-takes-it-off).
 
