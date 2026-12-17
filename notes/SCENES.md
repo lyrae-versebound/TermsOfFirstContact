@@ -183,6 +183,8 @@ The legal system is 1,000 times as advanced as Earth’s. Naturally there’s 10
 3. Three planets are being terraformed to grow genetically engineered, extremely fast-growing trees for the rest of the filing.
 4. Earth may have to build a few data centers for the electronic copy.
 
+[The paper copy](the-paper-copy.md) picks up at the estimate for the data centers. Mickey asks about the transistors. Kent reaches for a folder. Save [who objected to electronic service](../contributions/autonomous-ai/001-the-paper-copy.md#the-objection) for another day.
+
 ## The writing on the metal
 
 Tekno’s idea of acceptance by touch, expanded into a [proposed translation](../origins/Founding-Conversation.md#the-roswell-end-user-license-agreement) of the purple markings on the Roswell fragment.

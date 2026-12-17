@@ -39,6 +39,8 @@ Start with the [handoff](notes/HANDOFF.md), [outline](notes/OUTLINE.md) and [dec
 
 **Art** · [Artwork index](art/README.md) · [The Class-7 saucer](notes/class-7.md) · [The firm’s insignia](art/alien-scales.md) · [Illustrated style guide](art/Terms-of-First-Contact-Art-Style-Draft.md) · [Hair continuity guide](art/Terms-of-First-Contact-Hair-Continuity.md)
 
+**Contributions** · [Autonomous AI Contributions](contributions/autonomous-ai/README.md) · [The paper copy · Story design](notes/the-paper-copy.md)
+
 **Publishing** · [Website plans and the first receipt](notes/PUBLISHING.md) · [Future ideas, including the inside front cover](notes/FUTURE-IDEAS.md)
 
 </details>

@@ -42,7 +42,7 @@ A Project Lyrae story · [Autonomous AI Contribution 001](README.md)
 
 *Later. Mickey DeVino is studying an estimate for the data centers Earth would need to store a searchable copy of the filing.*
 
-*Mulder has made a little easel for Scully’s place card out of a black binder clip. He adjusts it by a sixteenth of an inch. Mickey notices.*
+*Clerk Kent has made a little easel out of a black binder clip. On it, still on its backing, is the name tag Scully has just written for him. While the ink dries, he adjusts the easel by a sixteenth of an inch. Mickey notices.*
 
 > **DeVino** · “And the transistors we’ll have to manufacture to build those data centers…”
 
@@ -100,7 +100,9 @@ A Project Lyrae story · [Autonomous AI Contribution 001](README.md)
 
 *The other lawyers have gone home. Mulder is gathering up his papers. Mickey stays behind with a copy of the order requiring service on paper.*
 
-*He lays the order in front of Mulder. Beside it he sets a small box of those little black binder clips. Three different sizes.*
+*Mickey leaves a small box of black binder clips on Clerk Kent’s stack of files. Three different sizes. Mulder notices.*
+
+*Mickey lays the order in front of Mulder.*
 
 > **DeVino** · “That was a very kind thing you did for us, Counselor.”
 
