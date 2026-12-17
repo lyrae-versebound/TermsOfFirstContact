@@ -207,7 +207,14 @@ Tekno’s [reporter exchange](../origins/Founding-Conversation.md#15--tekno), li
 >
 > **DeVino** · Rebuilding Together? Why, yes I am, one of the top donors!
 
-Keep the [third interruption](#the-porch) for somebody who’s earned the right to call him Michael.
+In [Ben’s first exchange](../characters/benjamin-henry-otieno.md#the-first-attempt) Mickey turns the calculator around. Let Ben study that number. Give [the demographer](../characters/benjamin-henry-otieno.md#the-second-attempt) a separate outing.
+
+Save [the day they answer for each other](../characters/benjamin-henry-otieno.md#they-start-doing-it-for-each-other) until we know both men well enough to expect them to answer for themselves. Hold on the polite smile before “Next question.” Leave the [last interruption](#the-porch) to somebody who’s earned the right to call him Michael.
+
+### More from Ben
+
+- [Coffee with the governor](../characters/benjamin-henry-otieno.md#coffee-with-the-governor) · How “our” speech became “mine” in the time it took Ben to walk back.
+- [The childhood drawing](../characters/benjamin-henry-otieno.md#the-childhood-drawing) · One yellowed sheet of paper. The Class-7 in crayon. No dialogue.
 
 ## Considerably overqualified
 

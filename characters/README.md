@@ -54,6 +54,7 @@ Hold each cut and outfit across changes in camera distance. The 50/50 and 60/40 
 | Character | Read at a glance | Keep open for design review |
 |---|---|---|
 | The partners | Use the sheets above in their default forms. | What carries across other transformations? |
+| [Benjamin Henry Otieno](benjamin-henry-otieno.md) | Tall Kenyan diplomat, silver-grey hair and mustache, charcoal suit, UN blue tie and gold UN pin. | Review [six expressions](benjamin-henry-otieno.md#six-expressions), especially the change from wonder to disbelief and tentative relief. |
 | [DeVino](../notes/CAST.md#michael-mickey-devino) | Older Ohioan, glasses, comfortable in a crowded hearing room. Recently retired governor. | Fictional features, personal effects, court clothes and retirement clothes. |
 | [Judge](../notes/CAST.md#the-presiding-judge) | Cropped recordings on an apparent throne, brief live calls from the golf course. | Anatomy from [larval attorney to judge](../notes/CAST.md#a-species-of-lawyers-and-judges). Save the full ceremonial figure for the first time he presides in person, late in the case. |
 

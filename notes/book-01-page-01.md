@@ -44,7 +44,7 @@ Everyone wants a record of the next few seconds.
 
 *The [broad ramp](class-7.md#the-exterior-and-open-ramp) descends. Brilliant golden-white light spills through the opening.*
 
-The [Secretary-General](CAST.md#the-un-secretary-general) steps forward. He’s an accomplished diplomat, dignified and visibly moved. He’s about to become the first human to welcome representatives of an extraterrestrial civilization on behalf of Earth.
+The UN Secretary-General, [Benjamin Henry Otieno](../characters/benjamin-henry-otieno.md), steps forward. He’s an accomplished diplomat, dignified and visibly moved. He’s about to become the first human to welcome representatives of an extraterrestrial civilization on behalf of Earth.
 
 He discreetly wipes his sweaty palm against his trousers in preparation for the historic handshake. Keep that hand in view.
 
@@ -136,6 +136,8 @@ He stays with the story. He helps organize Earth’s defense and personally recr
 
 The Secretary-General has spent his career preparing for historic negotiations. Mulder has spent a good part of his life imagining, in exquisite detail, the moment he gets to visit Earth. Both men mean every word of their greetings. Only one of them gets to finish.
 
+Ben wanted to be an astronaut. Both men have been waiting their entire lives for this handshake. Give Ben’s [expression](../characters/benjamin-henry-otieno.md#six-expressions) a little of the boy’s wonder. Keep [what he drew at seven](../characters/benjamin-henry-otieno.md#the-childhood-drawing) for much later.
+
 Scully considers this assignment a colossal waste of time. She came for him. The glance in 4B and the effortless return to business in 5 tell us a great deal about [their partnership](CAST.md#playing-the-pair) before either one has said a word to the other.
 
 ### The label we can’t quite read yet
@@ -150,6 +152,8 @@ All that paper, and they haven’t even delivered the introduction. The intergal
 Space out the [later discoveries](SCENES.md#the-paperwork). Three planets are being terraformed to grow genetically engineered, extremely fast-growing trees for the rest of the filing. Earth may have to build a few data centers for the electronic copy. Nobody needs to explain any of this during the handshake.
 
 ## Art and lettering
+
+Ben wears a charcoal suit, a UN blue tie and a small gold UN pin. His closely cropped silver-grey hair, neat silver mustache and expressive brows should carry from the interrupted welcome through the handshake. Keep the UN pin distinct from the partners’ scales.
 
 Follow [the original teaser’s treatment](../art/Terms-of-First-Contact-Art-Style-Draft.md#the-look-of-exhibit-earth). Rich painted color under crisp ink, black panel borders, narrow warm-paper gutters and a fine grain. Use white oval balloons with italic serif lettering. Let the light spilling from the hatch lead us to the visitors. Try the joined hands as the brightest point in the last panel.
 

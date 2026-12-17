@@ -4,6 +4,7 @@
 |---|---|
 | [Alien Mulder](#the-young-attorney--alien-mulder) | To visit Earth. |
 | [Alien Scully](#his-business-partner--alien-scully) | To spend time with him. |
+| [Benjamin Henry Otieno](#the-un-secretary-general) | To shake hands with someone from the stars. |
 | [Mickey DeVino](#michael-mickey-devino) | To enjoy his retirement. |
 | [The judge](#the-presiding-judge) | To finish a round of golf. |
 
@@ -80,7 +81,9 @@ If we use the [earlier Han Solo and Leia pairing](../origins/Founding-Conversati
 
 ## The UN Secretary-General
 
-*Recurring character · Fictional · Name open*
+**[Benjamin Henry “Ben” Otieno](../characters/benjamin-henry-otieno.md)** · Recurring fictional character · Kenyan diplomat of Luo heritage, from Kisumu
+
+As a boy he wanted to be an astronaut. Much later, a [slightly yellowed crayon drawing](../characters/benjamin-henry-otieno.md#the-childhood-drawing) will tell us exactly how close Mulder came to giving him the first contact he imagined. Save that panel for after the Class-7 flashback.
 
 He’s a dignified, intelligent, accomplished diplomat. He’s spent his whole career preparing for historic negotiations. Now he gets to be the first human to welcome extraterrestrials on behalf of Earth. It means as much to him as the handshake means to Mulder.
 
@@ -92,11 +95,15 @@ Everyone listening hears a historic greeting. Mulder hears those seven words and
 
 For the first several chapters the Secretary-General keeps coming back to the precise authority he was given. He was authorized to **welcome** extraterrestrials on behalf of humanity. Whether that extended to **accepting service** for the entire species is very much in dispute.
 
-He helps organize Earth’s initial legal defense. **He’s the one who recruits [Michael “Mickey” DeVino](#michael-mickey-devino).** How he persuades a man who’s just retired to take the case is still open.
+He helps organize Earth’s initial legal defense. **He’s the one who recruits [Michael “Mickey” DeVino](#michael-mickey-devino).** Save the [two sips of coffee](../characters/benjamin-henry-otieno.md#coffee-with-the-governor) for that conversation. How he persuades a man who’s just retired to take the case is still open.
+
+Ben can negotiate a ceasefire between bitter enemies. He can also spend several seconds looking at Mickey’s calculator before answering a reporter with “Yes.” See [his expressions](../characters/benjamin-henry-otieno.md#six-expressions) and [the press conferences](../characters/benjamin-henry-otieno.md#the-press-conferences).
 
 ## Michael “Mickey” DeVino
 
-He had **just** retired from politics as governor of Ohio. He was assured this assignment would be temporary. Michael “Mickey” DeVino is fictional, with an affectionate nod to Mike DeWine. Leave his party unstated, even in narration. Let a reporter try twice. [Save the third try for the judge.](SCENES.md#the-porch)
+He had **just** retired from politics as governor of Ohio. He was assured this assignment would be temporary. Michael “Mickey” DeVino is fictional, with an affectionate nod to Mike DeWine. Leave his party unstated, even in narration. Let a reporter try twice. Save the [last, personal attempt for the judge](SCENES.md#the-porch).
+
+Ben and Mickey quickly recognize that political affiliation means very little to either of them. Neither says a word about it. Watch who answers whose question when [they start doing it for each other](../characters/benjamin-henry-otieno.md#they-start-doing-it-for-each-other). Mickey builds the defense. Ben gets the world to sit down together long enough to hear it.
 
 Some people who’ve never been to Ohio are sure it’s corn. Nothing but corn. Give Mickey a town, a family and somewhere he’d much rather be this afternoon. He’s grandfatherly, dry, occasionally cantankerous and patient right up to the minute he runs out of patience. No display of technological superiority will distract him from a bad premise.
 

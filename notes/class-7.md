@@ -96,6 +96,10 @@ Despite the purpose of his visit.
 
 When we eventually see this exchange, we’ve already seen [the scientist with tears streaming down their face](book-01-page-01.md#2--humanity). Mulder got it right. We’ve also seen Scully turn to watch him get his first words out. Now we know a little more about that glance.
 
+### A little boy from Kenya
+
+Later, let us find [Benjamin Henry Otieno’s childhood drawing](../characters/benjamin-henry-otieno.md#the-childhood-drawing). The little boy in the spacesuit is standing beside a silver saucer with three landing supports, a central dome and a boarding ramp. Drawn in crayon at seven, it looks almost exactly like the Class-7. Hold the panel in silence. The man who shook Mulder’s hand was one of the children he had in mind.
+
 ### The parking lot
 
 Much later, we finally see the law firm's parking facility.

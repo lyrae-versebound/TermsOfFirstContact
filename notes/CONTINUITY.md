@@ -19,8 +19,8 @@ The prologue does not establish who owned the system in 1947. Keep the later acq
 | Young lawyer | The client buys obsolete patents. He knows the brief and which version of Scully his partner chose. | The hidden commercial objective and the feelings behind her fondness for later years |
 | Partner | The stated terms of the engagement, his enthusiasm and her own hopes for the partnership | Why the company insists on total coverage |
 | Public on Earth | A crowd has gathered at UN headquarters in New York for the first official welcome. | The visitors’ profession, the suit and its scale |
-| [Secretary-General](CAST.md#the-un-secretary-general) | His mandate covers welcoming the visitors on behalf of humanity. | How often he’ll have to explain those first seven words after receiving the papers |
-| DeVino | He has retired | The Secretary-General will recruit him to represent Earth. |
+| [Benjamin Henry Otieno](../characters/benjamin-henry-otieno.md) | His mandate covers welcoming the visitors on behalf of humanity. | How often he’ll have to explain those first seven words after receiving the papers |
+| DeVino | He has retired | Otieno will recruit him to represent Earth. |
 | Judge | Lawsuits like this are generally tedious | What the human advocate will bring to this one |
 
 ## Track these across scenes
@@ -36,7 +36,9 @@ The prologue does not establish who owned the system in 1947. Keep the later acq
 | The settlement | He welcomes protection for future generations. She follows the demand for universal coverage. | She discovers the motive first. Let him struggle to believe her before [Mickey advises him](CAST.md#michael-mickey-devino). |
 | The judge’s species | Every hatchling aspires to reach the [final stage](CAST.md#a-species-of-lawyers-and-judges). | Let the audience notice that nobody ever says what happens to those who don’t. |
 | The judge | Playground disputes belong to his first days as a hatchling. By his last courtroom appearance he was an experienced attorney handling major cases, still a larva. He chose remote hearings when he became a judge. | Keep the throne tightly framed at first. Watch [his attention change](CAST.md#how-devino-gets-his-attention). Even live hearings are remote until he walks into court on Earth for the rights argument. |
-| The retirees | The reporter gets as far as “Re—” twice. The judge learns to respect opposing arguments. | Only after the case do Mickey and the judge become best friends. The judge gets the third try [over lemonade](SCENES.md#the-porch). |
+| Seven-year-old Ben | Let us see his wonder at the landing. Later, Mulder explains [why he requested a flying saucer](class-7.md#the-flashback). | Only then show [Ben’s crayon drawing](../characters/benjamin-henry-otieno.md#the-childhood-drawing). Three landing supports, a central dome, a boarding ramp and a little boy in a spacesuit. Keep it silent. |
+| Ben and Mickey | Each quickly realizes party affiliation matters very little to either of them. They never discuss it. Let each deflect the press on his own first. | [They answer for each other](../characters/benjamin-henry-otieno.md#they-start-doing-it-for-each-other). Give the two men a polite smile before Ben calls for the next question. |
+| The retirees | A reporter gets as far as “Re—” twice with Mickey. Ben handles a later attempt. The judge learns to respect opposing arguments. | Only after the case do Mickey and the judge become best friends. The judge gets the last try [over lemonade](SCENES.md#the-porch). |
 | Temporary government | The charter is for this lawsuit alone. | Other worlds ask for help. [The name lasts](SCENES.md#a-hundred-thousand-years-later). |
 
 These are plans. Move facts into the release record only after publication. Note the page, panel, witness and consequence.

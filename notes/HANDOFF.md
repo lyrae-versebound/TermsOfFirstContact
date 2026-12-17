@@ -6,7 +6,9 @@
 
 ## Start here
 
-Read the [full page-one script](book-01-page-01.md) first. Open at UN headquarters in New York City. Let the prepared landing area tell us the visitors were expected. The [Secretary-General](CAST.md#the-un-secretary-general) receives the papers and later recruits DeVino. Save the [earlier two-page script](opening-draft.md) for later.
+Read the [full page-one script](book-01-page-01.md) first. Open at UN headquarters in New York City. Let the prepared landing area tell us the visitors were expected. [Benjamin Henry Otieno](../characters/benjamin-henry-otieno.md) receives the papers and later recruits DeVino. Save the [earlier two-page script](opening-draft.md) for later.
+
+Review [Ben’s character study](../characters/benjamin-henry-otieno.md#drawing-ben) together before choosing a reference. Preserve the silver mustache, blue tie, gold UN pin and the boyhood wonder in his eyes. Next up for discussion are the little robot and its wheelbarrow.
 
 The welcome breaks off in panel 3. Hold the silent reaction in 4A. Reveal the Greys in 4B. Keep the original four balloons in panel 5, about 40% of the page, with the handshake in front and the robot struggling down the ramp behind Mulder.
 
@@ -18,6 +20,7 @@ Choose the [approved portrait by shot size](../characters/README.md#shot-size). 
 
 ## Find a conversation again
 
+- [Coffee with the governor](../characters/benjamin-henry-otieno.md#coffee-with-the-governor), [Ben and Mickey at the microphones](../characters/benjamin-henry-otieno.md#the-press-conferences) and [the childhood drawing](../characters/benjamin-henry-otieno.md#the-childhood-drawing) belong to the same character brief. Let the friendship show when they start answering for each other.
 - [Future ideas](FUTURE-IDEAS.md) includes the inside front cover. By opening the book to read the notice, the reader has already agreed on behalf of their descendants and their entire species.
 - [Saved scenes and dialogue](SCENES.md) gathers the original pitch, alternate lines, visual jokes and courtroom exchanges. Start with [seven minutes](SCENES.md#seven-minutes), [the 1978 Ford Pinto](SCENES.md#the-1978-ford-pinto) or [the Tuesday argument](SCENES.md#we-received-our-translation-tuesday).
 - [Cast](CAST.md) covers the partners, DeVino, [the judge’s life cycle](CAST.md#a-species-of-lawyers-and-judges) and the client. Every member of his species aspires to the final stage, Judge. Leave the rest unsaid. His long larval career took him from playground disputes as a hatchling to major cases as an experienced attorney. The [rights hearing](SCENES.md#all-rise) is his first time presiding in person. The [continuity ledger](CONTINUITY.md#track-these-across-scenes) tracks who knows what and when a joke can pay off.

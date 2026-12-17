@@ -53,13 +53,17 @@ The rest of the case can unfold in stages. Only the opening is assigned to Book 
 
 ## Longer arc · proposed sequence
 
-1. **Every country for itself.** Governments blame the United States for Roswell and seek individual exemptions. The prodigy takes their arguments apart jurisdiction by jurisdiction. The Secretary-General helps organize a common defense and recruits Michael DeVino while his own authority to accept service is under scrutiny.
+1. **Every country for itself.** Governments blame the United States for Roswell and seek individual exemptions. The prodigy takes their arguments apart jurisdiction by jurisdiction. While his own authority to accept service is under scrutiny, Benjamin Henry Otieno helps organize a common defense and [goes to see Michael DeVino](../characters/benjamin-henry-otieno.md#coffee-with-the-governor).
 2. **Who speaks for Earth?** Recently retired Ohio governor Michael DeVino [tests the plaintiff’s standard for representation](SCENES.md#considerably-overqualified). In that draft the plaintiff says a rancher bound Earth in 1947. After saying “No” three times in a row, opposing counsel happily withdraws the objection. Mickey wins provisional admission. He later sits the exam anyway.
 3. **The small print.** Test the license, translation, chain of title and patents separately. The [Tuesday argument](SCENES.md#we-received-our-translation-tuesday) could cost the judge an afternoon of golf. For the first time, that’s his idea.
-4. **The Earth Convention.** Mulder finds a procedure that could reduce Earth’s exposure, win recognition for the planet and give him a single defendant. He helps the defense understand how to use it. Everyone agrees the Provisional United Earth Government is temporary, solely for the lawsuit. [At the signing](SCENES.md#the-signing), he’s watching one of humanity’s oldest science-fiction dreams come true. She takes his hand.
+4. **The Earth Convention.** Mulder finds a procedure that could reduce Earth’s exposure, win recognition for the planet and give him a single defendant. He helps the defense understand how to use it. Mickey handles the legal argument. Ben gets the governments to the table. Everyone agrees the Provisional United Earth Government is temporary, solely for the lawsuit. [At the signing](SCENES.md#the-signing), Mulder is watching one of humanity’s oldest science-fiction dreams come true. She takes his hand.
 5. **The settlement.** The same clause that he thinks protects future generations makes her suspicious. She traces the [client’s business plan](../worldbuilding/README.md#what-the-settlement-would-buy). His finest legal work has put the people he adores at risk. Once he believes the evidence, DeVino gives him the advice he would give his own child.
 6. **In person.** Very late in the case, the judge [walks into the courtroom on Earth](SCENES.md#all-rise). He hasn’t set foot in any courtroom since he was a larval attorney. Can a government empowered to defend its people sign away their individual rights? The ruling and the lawyers’ next move remain open.
 7. **One more outstanding matter.** After the case, another civilization sued by the same corporation asks Earth for help. The [dissolution clause](../worldbuilding/README.md#long-view) keeps the temporary government alive. Assistance grows into a benevolent alliance that eventually unites all the galaxies. Meanwhile, two retirees become best friends.
+
+## Scenes to place along the way
+
+Let both men field their own questions before [Ben and Mickey start answering for each other](../characters/benjamin-henry-otieno.md#the-press-conferences). Save [the childhood drawing](../characters/benjamin-henry-otieno.md#the-childhood-drawing) for after the audience knows [why Mulder chose the Class-7](class-7.md#the-flashback). The drawing needs no words.
 
 ## Two possible closing beats
 

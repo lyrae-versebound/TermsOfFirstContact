@@ -25,6 +25,8 @@ The notice is part of the fiction. The [actual reading license](../LICENSE) stay
 - [The first paid receipt](PUBLISHING.md#the-first-receipt) gives the reader their own version of the last panel of *Exhibit Earth*.
 - [Inside the ship](opening-draft.md), she straightens his tie. “How do I look?” / “Season four.”
 - [Why a flying saucer?](class-7.md#the-flashback) A. Scully knows they could have had a significantly newer model. Wait for the rest of his answer.
+- [The childhood drawing](../characters/benjamin-henry-otieno.md#the-childhood-drawing) · Seven-year-old Ben, a spacesuit and a silver saucer in crayon. Save the silent panel until after Mulder’s explanation.
+- [The joint press conference](../characters/benjamin-henry-otieno.md#they-start-doing-it-for-each-other) · Listen to which man answers which question. Give their polite smile a moment.
 - [The firm’s parking lot](class-7.md#the-parking-lot) · Hundreds of nearly identical saucers. **BWEEP-BWEEP!** Two little amber lights flash about thirty rows away.
 - [Why never Leia?](CAST.md#why-never-leia) He knows exactly who Mara Jade is. He still has to ask.
 

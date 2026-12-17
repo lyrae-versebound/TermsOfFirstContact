@@ -13,7 +13,7 @@ Before drawing, settle these details too.
 
 ## Before the legal argument
 
-- Who challenges the Secretary-General’s authority to accept service? How does he persuade DeVino to come out of retirement?
+- Who challenges Benjamin Henry Otieno’s authority to accept service? After [the coffee exchange](../characters/benjamin-henry-otieno.md#coffee-with-the-governor), what persuades DeVino to come out of retirement?
 - Who first touched the fragment in the fictional account? Which language could they understand? When was a usable translation delivered?
 - What authority supports a single hearing across jurisdictions? What does Earth actually authorize DeVino to do?
 - What rights did the client buy, when, and how much of the claim survives cancellation of a license?
@@ -28,7 +28,7 @@ Before drawing, settle these details too.
 
 ## Later
 
-- Where do we hear [why he chose the saucer](class-7.md#the-flashback)? How long do we wait before showing [the firm’s parking lot](class-7.md#the-parking-lot)?
+- Where do we hear [why he chose the saucer](class-7.md#the-flashback)? Later, do we find [Ben’s drawing](../characters/benjamin-henry-otieno.md#the-childhood-drawing) on a visit home or among family photographs? How long do we wait before showing [the firm’s parking lot](class-7.md#the-parking-lot)?
 - Is this the judge’s last case? How does the hearing on personal rights affect the outcome without deciding every future case for every species?
 - Does the porch close the final book, with the Alliance as a postscript, or does the vote get the final page?
 - Before a commercial edition, which creative contributions and third-party references need clearance or replacement?

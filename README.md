@@ -35,7 +35,7 @@ Start with the [handoff](notes/HANDOFF.md), [outline](notes/OUTLINE.md) and [dec
 
 **Story** · [Book One, page one script](notes/book-01-page-01.md) · [Saved scenes and dialogue](notes/SCENES.md) · [Case file](worldbuilding/README.md) · [Canon](notes/CANON.md) · [Continuity](notes/CONTINUITY.md) · [Open questions](notes/QUESTIONS.md)
 
-**Characters** · [Bios](notes/CAST.md) · [Approved portraits](characters/README.md#shot-size) · [Hair and costume notes](characters/README.md#hair-and-costume-continuity)
+**Characters** · [Bios](notes/CAST.md) · [Benjamin Henry Otieno](characters/benjamin-henry-otieno.md) · [Approved portraits](characters/README.md#shot-size) · [Hair and costume notes](characters/README.md#hair-and-costume-continuity)
 
 **Art** · [Artwork index](art/README.md) · [The Class-7 saucer](notes/class-7.md) · [The firm’s insignia](art/alien-scales.md) · [Illustrated style guide](art/Terms-of-First-Contact-Art-Style-Draft.md) · [Hair continuity guide](art/Terms-of-First-Contact-Hair-Continuity.md)
 
