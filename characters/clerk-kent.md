@@ -10,6 +10,10 @@ He possesses more computational power than every computer on Earth combined. Heâ
 
 ## Down the ramp
 
+**Approved action reference Â· December 16, 2026**
+
+[![Clerk Kent digs in his heels on the Class-7 ramp. His neck stretches over an overloaded, single-wheeled barrow. A cardboard box tips as he fixes both amber eyes on one escaping yellow Post-it.](../art/characters/clerk-kent-down-the-ramp.png)](../art/characters/clerk-kent-down-the-ramp.png)
+
 His first appearance is in the background of [Book One, page one, panel 5](../notes/book-01-page-01.md#5--the-handshake). Keep him and his cargo inside the ship through 4B. Let us see the handshake first.
 
 The wheelbarrow is pulling him downhill.
@@ -23,6 +27,8 @@ And a single yellow Post-it note has come loose and is floating away.
 Nobody acknowledges any of this. The most historically significant diplomatic event in human history is occurring approximately fifteen feet away.
 
 **He is deeply concerned about that Post-it note.**
+
+In the wide shot, leave a little dark hull between his eyes and the stack so the yellow square reads even at phone size. Keep the sticker on his chest too small to read. The close view above is a reference for that background action. Scully still gets the last word on the page.
 
 ### The wheelbarrow
 

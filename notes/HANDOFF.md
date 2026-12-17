@@ -8,7 +8,7 @@
 
 Read the [full page-one script](book-01-page-01.md) first. Open at UN headquarters in New York City. Let the prepared landing area tell us the visitors were expected. [Benjamin Henry Otieno](../characters/benjamin-henry-otieno.md) receives the papers and later recruits DeVino. Save the [earlier two-page script](opening-draft.md) for later.
 
-Tekno approved [Clerk Kent’s character sheet](../characters/clerk-kent.md#drawing-kent). Use the right-hand view for [the wheelbarrow scene](../characters/clerk-kent.md#down-the-ramp). Keep the sticker too small to read on the ramp. The left-hand view shows him before the Earth visit. **Whether he keeps wearing it is open.** If he stops, keep [the scene where he tenderly puts it away](../characters/clerk-kent.md#if-he-ever-takes-it-off).
+Tekno approved [Clerk Kent’s character sheet](../characters/clerk-kent.md#drawing-kent) and [the wheelbarrow illustration](../characters/clerk-kent.md#down-the-ramp). Use the right-hand view on Earth. In panel 5 keep the sticker too small to read and the escaping yellow Post-it clear of the load. The left-hand view shows him before the Earth visit. **Whether he keeps wearing it is open.** If he stops, keep [the scene where he tenderly puts it away](../characters/clerk-kent.md#if-he-ever-takes-it-off).
 
 Tekno approved [Ben’s character sheet](../characters/benjamin-henry-otieno.md#drawing-ben) and [all six expressions](../characters/benjamin-henry-otieno.md#six-expressions). Preserve the silver mustache, blue tie, gold UN pin and the boyhood wonder in his eyes.
 
